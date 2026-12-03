@@ -23,6 +23,8 @@ Abra https://www.instagram.com/g4.business/ no navegador embutido (ferramentas `
 
 Decida quantos fazer hoje, de 3 a 5, conforme os bons temas disponíveis. O padrão é 4.
 
+**Modelo aprovado pelo dono:** use `posts/2026-12-03/pauta.json` (carrossel de vendas) como referência de tom, tamanho dos textos, estrutura e legenda. Mantenha esse padrão.
+
 Cada carrossel tem de **6 a 8 slides**, nesta estrutura:
 
 1. **capa** (`dark`): gancho forte, uma pergunta ou afirmação provocativa, com 2 faixas de apoio.
