@@ -1,0 +1,4 @@
+_html/
+.DS_Store
+__pycache__/
+.env
