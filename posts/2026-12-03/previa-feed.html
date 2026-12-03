@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="pt-br"><head><meta charset="utf-8"><title>Prévia no feed</title>
+<style>
+body{margin:0;background:#e9e9e9;font-family:-apple-system,Helvetica,Arial,sans-serif;display:flex;justify-content:center;padding:30px 0}
+.phone{width:390px;background:#fff;border-radius:44px;border:10px solid #111;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 8px;font-weight:700;font-size:22px;font-family:Georgia,serif}
+.hdr{display:flex;align-items:center;gap:10px;padding:8px 12px}
+.av{width:34px;height:34px;border-radius:50%;background:#0c0c0c;color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;letter-spacing:.5px;outline:2px solid #fff;box-shadow:0 0 0 4px #d62976}
+.hdr b{font-size:14px} .hdr span{font-size:12px;color:#555;display:block} .hdr .m{margin-left:auto;font-size:20px}
+.car{position:relative;width:390px;height:487.5px;overflow:hidden}
+.track{display:flex;transition:transform .3s;height:100%} .track img{width:390px;height:487.5px;flex:none}
+.cnt{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:4px 9px;border-radius:12px}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.85);border:0;font-size:16px;cursor:pointer}
+.prev{left:8px} .next{right:8px}
+.act{display:flex;align-items:center;gap:14px;padding:10px 14px;font-size:22px} .act .s{margin-left:auto}
+.dots{position:absolute;left:0;right:0;text-align:center;margin-top:-30px;pointer-events:none}
+.dots i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#c7c7c7;margin:0 2px} .dots i.on{background:#0095f6}
+.txt{padding:0 14px 18px;font-size:14px;line-height:1.4} .txt .h{color:#00376b}
+.mut{color:#777;font-size:12px;margin-top:6px}
+</style></head><body><div class="phone">
+<div class="top">Feed <span style="font-size:20px">♡ ✉</span></div>
+<div class="hdr"><div class="av">VE</div><div><b>viverempreender</b><span>Prévia do post</span></div><div class="m">⋯</div></div>
+<div class="car"><div class="track" id="t"><img src="01/slide-01.png"><img src="01/slide-02.png"><img src="01/slide-03.png"><img src="01/slide-04.png"><img src="01/slide-05.png"><img src="01/slide-06.png"><img src="01/slide-07.png"></div><div class="cnt" id="c">1/7</div>
+<button class="nav prev" onclick="go(-1)">‹</button><button class="nav next" onclick="go(1)">›</button></div>
+<div class="act">♡ <span>💬</span> <span>➤</span><div style="position:relative;flex:1"><div class="dots" style="margin-top:0;position:static"><i data-i="0"></i><i data-i="1"></i><i data-i="2"></i><i data-i="3"></i><i data-i="4"></i><i data-i="5"></i><i data-i="6"></i></div></div><span class="s">🔖</span></div>
+<div class="txt"><b>viverempreender</b> Quase nenhuma venda se perde no preço.<br><br>Ela se perde antes: quando a gente fala demais, pergunta de menos e some depois do primeiro &quot;vou pensar&quot;.<br><br>Vender bem não é ter o melhor argumento. É entender o problema do cliente melhor do que ele mesmo.<br><br>Qual desses erros você comete? Comenta o número 👇<br><br>#ViverEmpreender #vendas #empreendedorismo #pequenasempresas #gestao<div class="mut">Agendado para 19:00 · 3 de dezembro</div></div>
+</div><script>
+let i=0,n=7;function go(d){i=Math.max(0,Math.min(n-1,i+d));document.getElementById('t').style.transform='translateX('+(-390*i)+'px)';
+document.getElementById('c').textContent=(i+1)+'/'+n;document.querySelectorAll('.dots i').forEach((e,k)=>e.className=k==i?'on':'')}go(0);
+document.addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(1);if(e.key=='ArrowLeft')go(-1)});
+</script></body></html>

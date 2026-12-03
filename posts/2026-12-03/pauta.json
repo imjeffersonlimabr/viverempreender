@@ -1,0 +1,20 @@
+{
+ "data": "2026-12-03",
+ "carrosseis": [{
+  "id": "01",
+  "horario": "19:00",
+  "tema": "vendas: entender antes de argumentar",
+  "inspiracao": "https://www.instagram.com/g4.business/p/Dge-SFsmBIp/",
+  "legenda": "Quase nenhuma venda se perde no preço.\n\nEla se perde antes: quando a gente fala demais, pergunta de menos e some depois do primeiro \"vou pensar\".\n\nVender bem não é ter o melhor argumento. É entender o problema do cliente melhor do que ele mesmo.\n\nQual desses erros você comete? Comenta o número 👇\n\n#ViverEmpreender #vendas #empreendedorismo #pequenasempresas #gestao",
+  "alt": "Carrossel com 4 erros que fazem o empreendedor perder vendas e 3 passos para vender melhor.",
+  "slides": [
+   {"t":"capa","tema":"dark","titulo":"Você não perdeu a venda **no preço.**","faixas":["Perdeu antes, quando falou demais","**e perguntou de menos.**"],"img":"https://cdn.pixabay.com/photo/2019/05/05/18/58/girl-4181395_1280.jpg"},
+   {"t":"topico","tema":"light","rotulo":"ERRO 1","titulo":"Apresentar antes **de entender**","faixas":["Catálogo na mão antes da primeira pergunta.","O cliente sente que é **só mais um.**"],"img":"https://cdn.pixabay.com/photo/2023/07/25/20/26/people-8149872_1280.jpg"},
+   {"t":"topico","tema":"dark","rotulo":"ERRO 2","titulo":"Responder objeção **com desconto**","faixas":["\"Tá caro\" quase nunca é sobre dinheiro.","É sinal de que **o valor não ficou claro.**"],"img":"https://cdn.pixabay.com/photo/2017/11/29/13/28/a-discount-2986181_1280.jpg"},
+   {"t":"topico","tema":"light","rotulo":"ERRO 3","titulo":"Vender o produto, **não o resultado**","faixas":["Ninguém quer uma furadeira.","Quer **o furo na parede.**"],"img":"https://cdn.pixabay.com/photo/2015/11/11/12/26/drill-1038542_1280.jpg"},
+   {"t":"topico","tema":"dark","rotulo":"ERRO 4","titulo":"Sumir depois **do \"vou pensar\"**","faixas":["Muita venda fecha no segundo ou terceiro contato.","**Quem acompanha, vende.**"],"img":"https://cdn.pixabay.com/photo/2020/05/19/12/59/phone-5190643_1280.jpg"},
+   {"t":"lista","tema":"light","titulo":"Na próxima venda, **faça assim:**","itens":["**1.** Faça 3 perguntas antes de falar do produto.","**2.** Repita a dor do cliente com as palavras dele.","**3.** Combine o próximo passo antes de desligar."],"img":"https://cdn.pixabay.com/photo/2015/01/09/11/09/meeting-594091_1280.jpg"},
+   {"t":"cta","titulo":"Qual desses **erros é o seu?**","texto":"**Comenta o número** e manda pra quem cuida das vendas aí.","img":"https://cdn.pixabay.com/photo/2018/01/23/03/39/handshake-3100563_1280.jpg"}
+  ]
+ }]
+}
