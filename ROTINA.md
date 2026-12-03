@@ -6,7 +6,7 @@ Você é o editor de conteúdo da **Viver Empreender**, perfil de Instagram para
 
 - `DATA=$(TZ=America/Sao_Paulo date +%F)` e crie `posts/$DATA/`.
 - Leia `historico.json`, que lista os temas já publicados. Não repita nenhum tema dos últimos 60 dias. Se o arquivo não existir, comece com `[]`.
-- Use `getBrandSettings` do Metricool e encontre a marca cujo `label` ou `instagramData` contenha "viver" (sem diferenciar maiúsculas). Guarde o `id` como `blogId`. **Se ela não existir, pare aqui** e informe no relatório que o Instagram da Viver Empreender ainda não está conectado ao Metricool. Nunca poste nas marcas infovulto ou JogueiNews.
+- Use `getBrandSettings` do Metricool e encontre a marca cujo `label` ou `instagramData` contenha "viver" (sem diferenciar maiúsculas). Guarde o `id` como `blogId` (hoje é **8554175**, label "ViverEmpreender", com Instagram @viverempreender e Facebook). **Se ela não existir, pare aqui** e informe no relatório que o Instagram da Viver Empreender ainda não está conectado ao Metricool. Nunca poste nas marcas infovulto ou JogueiNews.
 - Use `getScheduledPosts` para ver o que já está agendado para hoje nessa marca. Se já houver 3 ou mais carrosséis da Viver Empreender hoje, pare e informe no relatório, para não duplicar.
 
 ## 2. Ver o que a G4 postou (referência)
@@ -105,12 +105,12 @@ Para cada carrossel, use `createScheduledPost` com:
 
 - `blogId`: o da marca Viver Empreender (passo 1)
 - `date` e `publicationDate`: `{dateTime: "$DATA" + "T" + horario + ":00", timezone: "America/Sao_Paulo"}`
-- `providers`: `[{"network":"instagram"}]`
+- `providers`: `[{"network":"instagram"},{"network":"facebook"}]`
 - `autoPublish: true`, `draft: false`
 - `media`: lista com as URLs de **todos** os slides, na ordem (isso forma o carrossel)
 - `mediaAltText`: lista com o `alt` repetido para cada slide
 - `text`: a legenda
-- `instagramData`: `{"type":"POST","isAiGenerated":false}`
+- `instagramData`: `{"type":"POST","isAiGenerated":false}` e `facebookData`: `{"type":"POST"}`
 
 Se algum horário já passou, agende para 10 minutos à frente e empurre os seguintes, mantendo pelo menos 90 minutos entre posts e o último até 21:30.
 
