@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-04",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "18:00",
+   "tema": "empresa que depende do dono",
+   "inspiracao": "https://www.instagram.com/g4.business/p/DgiZ9xwGMy4/",
+   "legenda": "Se toda decisão precisa passar por você, sua empresa só cresce até onde a sua agenda aguenta.\n\nO problema quase nunca é falta de dedicação da equipe. É falta de critério claro para ela decidir sozinha.\n\nDelegar não é largar: é combinar como decidir e acompanhar.\n\nQuantas decisões hoje só você toma? Comenta o número 👇\n\n#ViverEmpreender #gestao #lideranca #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 sinais de que a empresa depende demais do dono e 3 passos para sair da operação.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sua empresa cresce **até onde você aguenta.**",
+     "faixas": [
+      "Se toda decisão depende de você,",
+      "**o teto do negócio é a sua agenda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/24/07/13/stress-2883638_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Venda só fecha **com o seu ok**",
+     "faixas": [
+      "Desconto, prazo, condição: tudo espera você.",
+      "Enquanto isso, **o cliente esfria.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/06/04/26/cash-register-1885558_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "A equipe pergunta **em vez de decidir**",
+     "faixas": [
+      "Não é falta de vontade. É falta de critério.",
+      "**Ninguém decide o que nunca foi combinado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/30/entrepreneur-593371_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Férias viram **home office na praia**",
+     "faixas": [
+      "Você viaja, mas o celular não para.",
+      "Isso não é descanso. **É gestão remota.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/02/16/07/55/beach-4852830_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece a sair **da operação:**",
+     "itens": [
+      "**1.** Liste as 5 decisões que mais chegam até você.",
+      "**2.** Escreva o critério de cada uma e delegue.",
+      "**3.** Revise com a equipe 1x por semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/06/03/04/21/instructions-7239369_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quantas decisões **só você toma?**",
+     "texto": "**Comenta o número** e marca quem precisa ler isso.",
+     "img": "https://cdn.pixabay.com/photo/2015/04/20/06/46/office-730681_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "19:30",
+   "tema": "caixa antes de expandir",
+   "inspiracao": "https://www.instagram.com/g4.business/p/DgiFW-hlWZy/",
+   "legenda": "Quando o cenário melhora, dá vontade de abrir loja, contratar, crescer.\n\nMas expansão consome caixa por meses antes de dar retorno. E custo sobe sem pedir licença.\n\nAntes de expandir, responda 3 perguntas com honestidade. Se alguma resposta te deixar desconfortável, ainda não é a hora.\n\nVocê expandiria hoje? Responde sim ou não 👇\n\n#ViverEmpreender #financas #fluxodecaixa #gestao #empreendedorismo",
+   "alt": "Carrossel com 3 perguntas sobre caixa e margem para responder antes de expandir a empresa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Cenário melhorou? **Não saia gastando.**",
+     "faixas": [
+      "Expandir com o caixa no limite",
+      "**é apostar o negócio inteiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/21/57/apparel-1850804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PERGUNTA 1",
+     "titulo": "A margem aguenta **se o custo subir?**",
+     "faixas": [
+      "Dólar, insumo, imposto: o custo muda sem avisar.",
+      "Faça a conta **no cenário ruim**, não no bom."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/23/10/41/money-2168003_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PERGUNTA 2",
+     "titulo": "Quanto tempo o caixa **segura sem vender?**",
+     "faixas": [
+      "Loja nova ou contratação leva meses para se pagar.",
+      "Sem reserva, **um mês fraco vira crise.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/10/03/22/14/cash-box-6679069_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PERGUNTA 3",
+     "titulo": "A operação de hoje **já está redonda?**",
+     "faixas": [
+      "Expandir multiplica o que já existe.",
+      "**Inclusive a bagunça.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/02/13/10/18/stop-634941_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de expandir, **faça assim:**",
+     "itens": [
+      "**1.** Guarde uma reserva para meses de custo fixo.",
+      "**2.** Simule o pior cenário de custos e vendas.",
+      "**3.** Cresça em etapas, medindo cada uma."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/26/16/14/savings-2789153_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você expandiria **hoje?**",
+     "texto": "**Responde sim ou não** e conta o porquê nos comentários.",
+     "img": "https://cdn.pixabay.com/photo/2017/09/07/08/54/money-2724241_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "21:00",
+   "tema": "conteúdo que vende vs visualizações",
+   "inspiracao": "https://www.instagram.com/g4.business/p/DghwzzQmOVt/",
+   "legenda": "Muita visualização e pouca venda é um dos sinais mais comuns de conteúdo sem estratégia.\n\nAlcance só vale quando chega em quem pode comprar. E quem pode comprar quer respostas: preço, prazo, garantia, como funciona.\n\nCada dúvida do seu cliente é um post pronto.\n\nSeu conteúdo gera venda? Comenta sim ou não 👇\n\n#ViverEmpreender #marketing #vendas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 erros de conteúdo que gera visualização e não gera venda, e 3 passos para corrigir.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Visualização não **paga boleto.**",
+     "faixas": [
+      "Post viral com zero venda",
+      "**é só barulho.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/22/19/04/crowd-1056764_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Falar com **todo mundo**",
+     "faixas": [
+      "Conteúdo genérico atrai curioso, não comprador.",
+      "Fale com **quem pode comprar de você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/07/18/21/29/darts-8905121_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Ignorar as dúvidas **antes da compra**",
+     "faixas": [
+      "Preço, prazo, garantia, como funciona.",
+      "**Cada dúvida é um post que vende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/13/17/26/ecommerce-2140603_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Medir curtida, **não oportunidade**",
+     "faixas": [
+      "Quantos pediram orçamento esta semana?",
+      "**Esse é o número que importa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/10/04/44/analytics-2618277_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Conteúdo que vende, **em 3 passos:**",
+     "itens": [
+      "**1.** Liste as 10 perguntas que todo cliente faz.",
+      "**2.** Transforme cada uma em um post.",
+      "**3.** Meça mensagens e orçamentos, não só views."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/07/29/21/27/filming-4371566_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Seu conteúdo **gera venda?**",
+     "texto": "**Comenta sim ou não** e salva pra revisar seu próximo post.",
+     "img": "https://cdn.pixabay.com/photo/2015/11/05/09/52/touch-screen-1023966_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
