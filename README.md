@@ -1,8 +1,10 @@
 # Viver Empreender — carrosséis diários
 
-Arquivos dos carrosséis do @viverempreender (Instagram e Facebook).
+Arquivos dos carrosséis do @viverempreender (Instagram e Facebook). A rotina roda todo dia na nuvem (tarefa agendada do Claude) seguindo `ROTINA.md`.
 
-- As instruções e os scripts ficam na skill `viver-empreender-carrosseis` (`~/.claude/skills/viver-empreender-carrosseis/`).
-- `posts/AAAA-MM-DD/`: pauta e slides de cada dia (as imagens são servidas daqui para o Metricool).
+- `ROTINA.md`: o passo a passo diário.
+- `render.py`: gera os slides PNG a partir de `posts/AAAA-MM-DD/pauta.json` (Python + Pillow, fonte em `fonts/`).
+- `imagens.json`: banco de fotos do Pixabay por tema.
+- `posts/AAAA-MM-DD/`: pauta e slides de cada dia (servidos daqui para o Metricool).
 - `historico.json`: temas já publicados.
 - `fotos-minhas/`: fotos do dono para o último slide.
