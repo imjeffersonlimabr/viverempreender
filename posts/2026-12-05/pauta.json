@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-05",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "pró-labore: separar o dinheiro do dono e da empresa",
+   "inspiracao": "banco de temas",
+   "legenda": "Se o dinheiro da empresa paga a sua vida sem regra, você não sabe se o negócio dá lucro.\n\nPró-labore é o seu salário. Lucro é o que sobra depois dele. Misturar os dois esconde o problema até o caixa apertar.\n\nDefina um valor fixo, pague todo mês e deixe a empresa mostrar a verdade.\n\nQual desses erros você comete? Comenta o número 👇\n\n#ViverEmpreender #prolabore #financas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros de quem mistura o dinheiro pessoal com o da empresa e 3 passos para definir o pró-labore.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sua empresa dá lucro **ou só paga suas contas?**",
+     "faixas": [
+      "Sem pró-labore definido, você não sabe.",
+      "**E decide no escuro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/06/04/17/money-1885540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Tirar dinheiro **quando precisa**",
+     "faixas": [
+      "Hoje R$ 500, amanhã R$ 3 mil, sem critério.",
+      "O caixa vira **conta pessoal.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/06/13/55/calculator-385506_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Pagar contas pessoais **no CNPJ**",
+     "faixas": [
+      "Mercado, parcela do carro, escola dos filhos.",
+      "Seu **lucro real some** no meio disso."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/05/10/21/28/accounting-761599_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não ter **um valor fixo**",
+     "faixas": [
+      "Sem salário combinado, sem limite.",
+      "Quem não tem limite **gasta o capital de giro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/15/17/38/piggy-bank-1595992_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Achar que **lucro é salário**",
+     "faixas": [
+      "Salário é custo da empresa. Lucro é o que sobra.",
+      "Misturar os dois **maquia o resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/30/07/56/clock-2696234_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Organize seu **pró-labore:**",
+     "itens": [
+      "**1.** Defina um valor fixo que a empresa aguenta pagar.",
+      "**2.** Transfira todo mês, na mesma data.",
+      "**3.** Só retire lucro depois de fechar o mês."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/02/09/27/income-tax-4097292_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual desses **erros é o seu?**",
+     "texto": "**Comenta o número** e salva pra revisar suas retiradas.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/08/office-620817_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "follow-up: a venda fecha depois do primeiro contato",
+   "inspiracao": "banco de temas",
+   "legenda": "Muita venda não fecha no primeiro contato. Ela fecha no segundo, no terceiro, no quinto.\n\nO problema é que a maioria desiste antes, por vergonha de incomodar. Follow-up bem feito não é insistência: é ajudar o cliente a decidir.\n\nTenha um processo simples e use todo contato para trazer algo novo.\n\nQual desses erros você comete? Comenta o número 👇\n\n#ViverEmpreender #vendas #followup #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros de follow-up em vendas e 3 passos para acompanhar melhor os clientes.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você não perdeu a venda. **Você parou de acompanhar.**",
+     "faixas": [
+      "O cliente não disse não.",
+      "**Só disse \"depois\".**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/14/10/56/people-1979261_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Mandar **\"e aí, fechamos?\"**",
+     "faixas": [
+      "Mensagem vazia cobra decisão sem dar motivo.",
+      "Traga **algo novo** a cada contato."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/01/15/15/43/writing-3934298_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Desistir **no primeiro silêncio**",
+     "faixas": [
+      "Quase todo cliente atrasa a resposta.",
+      "Silêncio quase nunca é **um não.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/09/business-1850085_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não anotar **o combinado**",
+     "faixas": [
+      "Sem data de retorno, ninguém retorna.",
+      "Marque o próximo contato **na hora.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/08/03/23/36/marketing-3582974_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Falar só **de preço**",
+     "faixas": [
+      "Preço sem contexto vira comparação.",
+      "Lembre a **dor que o cliente contou.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/11/laptops-593296_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Crie seu **follow-up:**",
+     "itens": [
+      "**1.** Anote a data do próximo contato em toda venda aberta.",
+      "**2.** Em cada retorno, traga uma informação útil.",
+      "**3.** Depois de 4 tentativas, feche o ciclo com educação."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/07/04/19/51/cash-3516803_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual desses **erros é o seu?**",
+     "texto": "**Comenta o número** e manda pra quem cuida das suas vendas.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/11/11/15/workplace-2303851_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "contratar devagar",
+   "inspiracao": "banco de temas",
+   "legenda": "Contratar com pressa parece resolver o problema de hoje. Mas o custo de errar aparece depois: tempo, dinheiro e clima do time.\n\nContratar devagar não é demorar sem critério. É saber o que a vaga precisa entregar antes de abrir o processo.\n\nO erro de contratação mais barato é aquele que você evita na entrevista.\n\nQual desses erros você comete? Comenta o número 👇\n\n#ViverEmpreender #contratacao #gestaodepessoas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao contratar com pressa e 3 passos para contratar melhor.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Contratou com pressa? **Vai pagar duas vezes.**",
+     "faixas": [
+      "Vaga aberta dói.",
+      "**O erro de contratação dói mais.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/05/09/31/erwinbosman-job-interview-10559064_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Abrir a vaga **sem definir a entrega**",
+     "faixas": [
+      "\"Preciso de ajuda\" não é descrição de cargo.",
+      "Defina **o que precisa mudar** em 90 dias."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/27/10/58/expert-5442081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Contratar por **simpatia**",
+     "faixas": [
+      "Gostar da pessoa não prova que ela entrega.",
+      "Peça **exemplos reais** do que já fez."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/27/11/22/business-deal-7954355_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Pular **a checagem**",
+     "faixas": [
+      "Uma ligação evita meses de problema.",
+      "Converse com **quem já trabalhou** com ela."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/05/11/05/business-people-1572059_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Não ter **período de teste claro**",
+     "faixas": [
+      "Sem metas, ninguém sabe se deu certo.",
+      "Combine **o que será avaliado** no começo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/17/10/05/job-2860035_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Contrate **com método:**",
+     "itens": [
+      "**1.** Escreva a entrega esperada antes de abrir a vaga.",
+      "**2.** Faça uma tarefa prática na seleção.",
+      "**3.** Combine metas e prazo para os primeiros 90 dias."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/21/12/08/consulting-3031678_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual desses **erros é o seu?**",
+     "texto": "**Comenta o número** e marque quem está contratando agora.",
+     "img": "https://cdn.pixabay.com/photo/2017/08/01/23/51/apple-2568755_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "indicadores semanais",
+   "inspiracao": "banco de temas",
+   "legenda": "Empresa sem número é empresa no achismo. Mas ninguém precisa de 30 indicadores.\n\nEscolha poucos, olhe toda semana e decida com base neles. O que não é medido vira sensação, e sensação engana.\n\nUma reunião de 20 minutos por semana vale mais que um painel que ninguém abre.\n\nQual desses erros você comete? Comenta o número 👇\n\n#ViverEmpreender #indicadores #gestao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao acompanhar números da empresa e 3 passos para criar indicadores semanais.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você dirige a empresa **sem painel?**",
+     "faixas": [
+      "Sensação não é indicador.",
+      "**Número, toda semana, é.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/02/27/14/05/planner-4884740_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Medir **tudo ao mesmo tempo**",
+     "faixas": [
+      "Trinta números viram nenhum.",
+      "Escolha de **3 a 5** que mudam decisões."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/04/10/05/checklist-2470549_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Olhar só **o faturamento**",
+     "faixas": [
+      "Vender muito com margem baixa quebra.",
+      "Acompanhe também **margem e caixa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/03/11/03/chart-6765401_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Revisar **uma vez por mês**",
+     "faixas": [
+      "No fim do mês já é tarde para corrigir.",
+      "A semana é **o ritmo certo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/18/17/52/calendar-1990453_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Ver o número **e não agir**",
+     "faixas": [
+      "Painel sem decisão é decoração.",
+      "Todo número precisa de **um responsável.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/09/14/14/31/feedback-3677258_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Monte sua **rotina semanal:**",
+     "itens": [
+      "**1.** Escolha 3 a 5 indicadores e anote todo dia útil.",
+      "**2.** Reserve 20 minutos fixos na semana para revisar.",
+      "**3.** Defina uma ação e um responsável por número."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/40/strategy-1080527_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual desses **erros é o seu?**",
+     "texto": "**Comenta o número** e salva pra montar seu painel.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/07/06/laptop-3087585_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
