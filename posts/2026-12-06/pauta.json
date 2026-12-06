@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-06",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "delegar sem perder o controle",
+   "inspiracao": "banco de temas",
+   "legenda": "Delegar não é largar a tarefa e torcer.\n\nÉ explicar o resultado esperado, combinar quando você vai olhar e deixar a pessoa decidir o caminho.\n\nQuem entrega sem acompanhar perde o controle. Quem acompanha demais vira gargalo.\n\nQual dessas armadilhas você mais cai? Comenta o número 👇\n\n#ViverEmpreender #lideranca #delegar #empreendedorismo #gestao",
+   "alt": "Carrossel com 4 erros ao delegar tarefas na empresa e 3 passos para delegar sem perder o controle.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Delegar não é **largar a tarefa.**",
+     "faixas": [
+      "Quem larga perde o controle.",
+      "Quem **acompanha** ganha tempo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/19/18/46/company-5064997_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Delegar sem **dizer o resultado**",
+     "faixas": [
+      "\"Resolve isso aí\" não é uma instrução.",
+      "Diga **o que é um bom resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/01/10/16/22/team-8499965_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Mandar o passo a passo **inteiro**",
+     "faixas": [
+      "Se tem que ser do seu jeito, você não delegou.",
+      "Dê o destino. Deixe **o caminho com a pessoa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/15/17/40/executive-532448_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Nunca combinar **quando vai olhar**",
+     "faixas": [
+      "Sem data de checagem, ou você some ou vira fiscal.",
+      "Combine **o dia da revisão.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/28/17/58/calendar-3045826_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Tomar a tarefa **de volta**",
+     "faixas": [
+      "Errou? Você assume e a equipe aprende que não precisa decidir.",
+      "**Corrija junto**, não por cima."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/04/05/11/40/chess-316657_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de delegar, **faça assim:**",
+     "itens": [
+      "**1.** Escreva em uma frase o resultado esperado.",
+      "**2.** Combine o prazo e o dia da checagem.",
+      "**3.** Pergunte: \"o que você precisa de mim?\""
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/10/12/00/teamwork-3213924_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **armadilha é a sua?**",
+     "texto": "**Comenta o número** e manda pra quem ainda faz tudo sozinho.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849825_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "precificação: preço não é custo mais chute",
+   "inspiracao": "banco de temas",
+   "legenda": "Muita empresa vende bastante e ainda assim não sobra dinheiro.\n\nO problema costuma estar no preço: ele foi copiado do concorrente ou chutado, sem contar impostos, comissão e o seu tempo.\n\nPreço certo paga todos os custos e ainda deixa lucro.\n\nVocê sabe a margem do seu produto principal? Conta nos comentários 👇\n\n#ViverEmpreender #precificacao #financas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros comuns na precificação de pequenas empresas e 3 passos para calcular o preço certo.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Vende muito e **não sobra nada?**",
+     "faixas": [
+      "Olhe o preço antes de olhar",
+      "**o movimento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/15/09/27/calculator-1044173_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Copiar o preço **do concorrente**",
+     "faixas": [
+      "Ele tem outro custo, outro volume, outra margem.",
+      "Seu preço tem que **caber nas suas contas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/05/20/00/accountant-1238598_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Esquecer os custos **escondidos**",
+     "faixas": [
+      "Imposto, taxa de cartão, frete, comissão.",
+      "O que você não soma, **sai do seu lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/31/08/50/coins-1015125_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não pagar **o seu tempo**",
+     "faixas": [
+      "Se o seu trabalho entra de graça no preço,",
+      "a empresa **só funciona enquanto você se esgota.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/09/01/17/07/calculator-178127_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Ter medo de **subir o preço**",
+     "faixas": [
+      "Cliente bom paga por resultado, não só por preço baixo.",
+      "Teste **um reajuste pequeno.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para precificar, **faça assim:**",
+     "itens": [
+      "**1.** Some todos os custos de um produto.",
+      "**2.** Defina a margem de lucro que você quer.",
+      "**3.** Compare com o mercado só no final."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/08/09/14/25/business-5475664_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual a sua **margem hoje?**",
+     "texto": "**Comenta aqui** se você sabe e salva pra refazer suas contas.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/08/41/apple-1868496_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "inadimplência e cobrança",
+   "inspiracao": "banco de temas",
+   "legenda": "Vender e não receber é trabalhar de graça.\n\nA maior parte da inadimplência nasce antes: prazo solto, combinado só de boca e cobrança tímida.\n\nCobrar cedo e com educação preserva o cliente e o seu caixa.\n\nVocê já deu calote sem querer por não cobrar? Conta nos comentários 👇\n\n#ViverEmpreender #inadimplencia #fluxodecaixa #financas #empreendedorismo",
+   "alt": "Carrossel com 4 erros que geram inadimplência e 3 passos para cobrar sem perder o cliente.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Vender e não receber é **trabalhar de graça.**",
+     "faixas": [
+      "O calote começa antes",
+      "**da cobrança.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/01/18/00/money-256312_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Prazo **sem regra**",
+     "faixas": [
+      "\"Paga quando puder\" vira \"nunca paguei\".",
+      "Defina **data e forma de pagamento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/09/20/18/31/coins-948603_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Combinado **só de boca**",
+     "faixas": [
+      "Sem registro, ninguém lembra do que foi dito.",
+      "Mande por **escrito**, mesmo no WhatsApp."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/11/21/27/desk-3076954_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Vergonha **de cobrar**",
+     "faixas": [
+      "Cobrar é parte da venda, não um favor.",
+      "Quanto mais tarde, **mais difícil receber.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/05/12/07/dollars-6771227_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Vender de novo **a quem deve**",
+     "faixas": [
+      "Cliente em atraso não deveria levar mais fiado.",
+      "Resolva **o antigo antes do novo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/23/10/10/dollars-499481_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para receber em dia, **faça assim:**",
+     "itens": [
+      "**1.** Lembre o cliente 2 dias antes do vencimento.",
+      "**2.** Cobre no primeiro dia de atraso, com educação.",
+      "**3.** Ofereça uma saída: pix hoje ou parcela."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/26/13/09/workspace-1280538_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você **cobra em dia?**",
+     "texto": "**Comenta sim ou não** e salva pra montar sua régua de cobrança.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/12/08/29/coffee-2306471_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "reter os melhores profissionais",
+   "inspiracao": "banco de temas",
+   "legenda": "Os melhores profissionais raramente saem só por dinheiro.\n\nSaem quando não são ouvidos, não veem futuro e não recebem retorno sobre o trabalho que fazem.\n\nReter bem custa menos do que contratar de novo.\n\nO que faria o seu melhor funcionário ficar? Comenta aí 👇\n\n#ViverEmpreender #pessoas #lideranca #gestaodepessoas #empreendedorismo",
+   "alt": "Carrossel com 4 motivos pelos quais bons profissionais saem da empresa e 3 passos para reter os melhores.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu melhor funcionário **já pensou em sair.**",
+     "faixas": [
+      "E quase nunca foi",
+      "**só por salário.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/12/10/45/man-597178_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "MOTIVO 1",
+     "titulo": "Ninguém **escuta ele**",
+     "faixas": [
+      "Ideia que nunca vira resposta cansa.",
+      "Ouça e **diga sim ou não com motivo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/16/17/42/business-woman-2756210_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "MOTIVO 2",
+     "titulo": "Não vê **futuro**",
+     "faixas": [
+      "Sem caminho de crescimento, ele olha o mercado.",
+      "Mostre **o próximo passo** dele aqui."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/02/26/15/21/team-7035901_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "MOTIVO 3",
+     "titulo": "Feedback **só quando erra**",
+     "faixas": [
+      "Elogio raro e crítica frequente desgastam.",
+      "Reconheça **o que deu certo também.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/15/01/17/stickies-2852375_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "MOTIVO 4",
+     "titulo": "Faz o dobro, **ganha igual**",
+     "faixas": [
+      "Quem entrega mais percebe quando nada muda.",
+      "Pague e promova **por resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/02/03/17/38/coffee-break-1177540_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para reter os melhores, **faça assim:**",
+     "itens": [
+      "**1.** Converse 1 a 1 com cada um todo mês.",
+      "**2.** Pergunte o que o faria ficar e o que o faria sair.",
+      "**3.** Combine uma meta de crescimento para 6 meses."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/12/17/17/09/woman-4702060_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "O que faria o seu **melhor ficar?**",
+     "texto": "**Comenta aqui** e manda pra um líder que precisa ouvir isso.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/09/office-620822_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
