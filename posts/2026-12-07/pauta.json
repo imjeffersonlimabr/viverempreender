@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-07",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "reunião que vira decisão",
+   "inspiracao": "banco de temas",
+   "legenda": "Reunião sem decisão é só uma conversa cara.\n\nTodo mundo sai cansado, ninguém sabe quem faz o quê e na semana seguinte o mesmo assunto volta à pauta.\n\nReunião boa termina com três coisas: o que ficou decidido, quem é o responsável e até quando.\n\nQual desses erros acontece na sua empresa? Comenta o número 👇\n\n#ViverEmpreender #reuniao #lideranca #gestao #empreendedorismo",
+   "alt": "Carrossel com 4 erros que transformam reuniões em perda de tempo e 3 passos para reuniões que geram decisão.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sua reunião termina **sem decisão?**",
+     "faixas": [
+      "Então ela não foi uma reunião.",
+      "Foi **uma conversa que custou horas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/27/16/31/team-2894828_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Reunião **sem pauta**",
+     "faixas": [
+      "Sem pauta, cada um fala do que lembra.",
+      "O assunto importante **fica pro final.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/08/startup-594090_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Gente demais **na sala**",
+     "faixas": [
+      "Quem não decide só escuta e consome tempo.",
+      "Convide **só quem precisa estar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/02/00/49/people-2569234_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Ninguém **assume a tarefa**",
+     "faixas": [
+      "\"A gente vê isso\" não tem dono.",
+      "Sem nome e prazo, **nada anda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Nunca **registrar o combinado**",
+     "faixas": [
+      "Cada um lembra uma versão diferente.",
+      "Duas linhas escritas **evitam a próxima reunião.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/08/10/47/team-386673_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na próxima reunião, **faça assim:**",
+     "itens": [
+      "**1.** Defina antes qual decisão precisa sair dali.",
+      "**2.** Termine repetindo: o quê, quem e até quando.",
+      "**3.** Mande o resumo por escrito no mesmo dia."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/17/03/15/business-idea-534228_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **erro é o seu?**",
+     "texto": "**Comenta o número** e manda pra quem marca reunião demais aí.",
+     "img": "https://cdn.pixabay.com/photo/2020/08/25/18/28/workplace-5517744_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "feedback difícil",
+   "inspiracao": "banco de temas",
+   "legenda": "Feedback que você adia vira problema que você paga.\n\nQuase todo dono sabe o que precisa ser dito. O difícil é dizer sem virar briga e sem esperar o erro se repetir dez vezes.\n\nFeedback bom é sobre o fato, é rápido e termina em um combinado.\n\nVocê já adiou uma conversa assim? Conta nos comentários 👇\n\n#ViverEmpreender #feedback #lideranca #gestaodepessoas #empreendedorismo",
+   "alt": "Carrossel com 4 sinais de que você está evitando um feedback difícil e 3 passos para dar um bom feedback.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Tem uma conversa que você **adia?**",
+     "faixas": [
+      "Cada semana sem falar, o problema cresce.",
+      "**E a conta chega no seu caixa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/04/25/22/28/despaired-2261021_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Você **corrige por conta**",
+     "faixas": [
+      "Refaz a tarefa em vez de apontar o erro.",
+      "Assim a pessoa **nunca aprende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/04/06/20/54/man-7116367_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Você **espera o dia ideal**",
+     "faixas": [
+      "Ele não existe.",
+      "Feedback tarde demais **vira desabafo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/06/17/13/59/office-5309654_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Você **fala em generalidades**",
+     "faixas": [
+      "\"Você precisa ser mais proativo\" não ensina.",
+      "Cite **o fato e a situação.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/06/07/12/28/target-group-3460039_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Você só fala **do que errou**",
+     "faixas": [
+      "Quem só ouve crítica se protege.",
+      "Reconheça o que vai bem e **a conversa abre.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/10/14/08/35/woman-7520773_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para dar feedback, **faça assim:**",
+     "itens": [
+      "**1.** Descreva o fato, sem rótulo nem julgamento.",
+      "**2.** Diga o impacto no time ou no cliente.",
+      "**3.** Combine o que muda e quando você confere."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/11/09/59/09-59-08-166_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual conversa **você adia?**",
+     "texto": "**Comenta aqui** sem citar nomes e salva pra se preparar.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849821_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "capital de giro",
+   "inspiracao": "banco de temas",
+   "legenda": "Empresa que vende bem também pode quebrar.\n\nQuando você paga os fornecedores antes de receber dos clientes, o dinheiro some no meio do caminho. Isso é falta de capital de giro, não de vendas.\n\nO primeiro passo é enxergar o prazo: em quantos dias o dinheiro volta para o caixa?\n\nVocê sabe esse número da sua empresa? Responde aqui 👇\n\n#ViverEmpreender #capitaldegiro #fluxodecaixa #financas #pequenasempresas",
+   "alt": "Carrossel explicando por que empresas que vendem bem ficam sem caixa e 3 passos para cuidar do capital de giro.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Vendeu muito e **está sem caixa?**",
+     "faixas": [
+      "Isso tem nome: falta de capital de giro.",
+      "**Lucro no papel não paga boleto.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/02/06/19/37/cash-register-78741_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Você paga **antes de receber**",
+     "faixas": [
+      "Fornecedor em 15 dias, cliente em 45.",
+      "São **30 dias bancados por você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/02/03/09/51/geralt-bulletin-board-3127287_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "O PROBLEMA",
+     "titulo": "Crescer **piora a conta**",
+     "faixas": [
+      "Mais venda exige mais estoque e mais custo.",
+      "Antes de entrar dinheiro, **sai mais ainda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O ERRO",
+     "titulo": "Misturar **caixa e lucro**",
+     "faixas": [
+      "Lucro é o que sobra no fim.",
+      "Caixa é **o que existe hoje na conta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/04/14/businessman-3087395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Olhe o **prazo, não só o preço**",
+     "faixas": [
+      "Negocie prazo com fornecedor, não só desconto.",
+      "Cada dia ganho **é caixa que fica com você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/25/22/52/control-427510_1280.png"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para proteger o caixa, **faça assim:**",
+     "itens": [
+      "**1.** Calcule em quantos dias o dinheiro volta.",
+      "**2.** Projete o caixa das próximas 8 semanas.",
+      "**3.** Guarde uma reserva de pelo menos 1 mês de custos."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/08/20/30/haruudu-planning-10563357_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você sabe **seu prazo?**",
+     "texto": "**Comenta quantos dias** o dinheiro leva pra voltar e salva este post.",
+     "img": "https://cdn.pixabay.com/photo/2023/05/25/08/03/glass-facade-8016589_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "pós-venda e recompra",
+   "inspiracao": "banco de temas",
+   "legenda": "Vender de novo para quem já comprou custa menos do que conquistar um cliente novo.\n\nMesmo assim, muita empresa some depois que o pagamento cai. O pós-venda é o jeito mais barato de aumentar o faturamento.\n\nUma mensagem simples, na hora certa, já muda o jogo.\n\nVocê tem um pós-venda hoje? Conta nos comentários 👇\n\n#ViverEmpreender #posvenda #vendas #clientes #pequenasempresas",
+   "alt": "Carrossel com 4 lições sobre pós-venda e recompra e 3 passos para começar a acompanhar clientes depois da compra.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu cliente comprou **e depois?**",
+     "faixas": [
+      "Se você some depois da venda,",
+      "**outro vai ocupar o seu lugar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/15/40/clothes-1839935_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 1",
+     "titulo": "Cliente novo **custa mais**",
+     "faixas": [
+      "Atrair quem não te conhece exige anúncio e tempo.",
+      "Quem já comprou **confia mais em você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/15/05/25/boutique-6796399_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 2",
+     "titulo": "Pergunte **como foi**",
+     "faixas": [
+      "Uma mensagem uma semana depois da compra.",
+      "Mostra cuidado e **revela problemas cedo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/25/11/49/stairs-906720_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 3",
+     "titulo": "Lembre **na hora certa**",
+     "faixas": [
+      "Todo produto tem um ciclo de uso.",
+      "Fale com o cliente **antes de ele acabar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/30/18/38/shopping-mall-509536_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 4",
+     "titulo": "Peça **uma indicação**",
+     "faixas": [
+      "Cliente satisfeito indica, se alguém pedir.",
+      "A melhor venda é **a que chega recomendada.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/04/19/13/39/store-1338629_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece o pós-venda **assim:**",
+     "itens": [
+      "**1.** Anote data e produto de cada compra.",
+      "**2.** Mande uma mensagem 7 dias depois.",
+      "**3.** Volte a falar quando o produto estiver acabando."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/07/16/07/shopping-879498_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual seu **pós-venda hoje?**",
+     "texto": "**Comenta como você acompanha** seus clientes e compartilha com quem vende.",
+     "img": "https://cdn.pixabay.com/photo/2017/04/19/13/03/coffee-2242213_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
