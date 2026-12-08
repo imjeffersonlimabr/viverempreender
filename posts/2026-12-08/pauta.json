@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-08",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "processos documentados: a empresa não pode depender da sua cabeça",
+   "inspiracao": "banco de temas",
+   "legenda": "Se você tira uma semana de férias e a empresa para, o problema não é a equipe.\n\nÉ que o jeito de fazer as coisas só existe na sua cabeça.\n\nProcesso escrito não engessa: libera você, acelera o treinamento e reduz erro.\n\nQual tarefa só você sabe fazer? Comenta aqui 👇\n\n#ViverEmpreender #gestao #processos #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao não documentar processos e 3 passos para começar um passo a passo na empresa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Se você sair de férias, **a empresa para?**",
+     "faixas": [
+      "Quando tudo mora na sua cabeça,",
+      "**ninguém sabe o que fazer.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/11/office-594132_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "O processo existe **só na sua cabeça**",
+     "faixas": [
+      "Você faz de cabeça e explica de improviso.",
+      "Cada pessoa faz **do seu jeito.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/26/man-593333_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Treinar **cada novato do zero**",
+     "faixas": [
+      "Toda contratação vira semanas de explicação.",
+      "Um passo a passo **economiza esse tempo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/09/17/yes-3100993_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Documentar **tudo de uma vez**",
+     "faixas": [
+      "Manual de 50 páginas ninguém lê.",
+      "Comece pelo que **mais dá erro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/06/18/home-office-1867761_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Escrever e **nunca atualizar**",
+     "faixas": [
+      "Processo velho vira desculpa.",
+      "Revise **a cada trimestre.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/42/chess-1080533_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para começar, **faça assim:**",
+     "itens": [
+      "**1.** Liste as 3 tarefas que mais se repetem.",
+      "**2.** Escreva cada uma em até 10 passos.",
+      "**3.** Peça a alguém para executar só com o texto."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/01/00/38/man-2562325_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual tarefa **só você sabe fazer?**",
+     "texto": "**Comenta aqui** e salva pra montar seu primeiro passo a passo.",
+     "img": "https://cdn.pixabay.com/photo/2020/04/01/12/46/city-4991094_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "margem por produto",
+   "inspiracao": "banco de temas",
+   "legenda": "Vender muito não significa lucrar muito.\n\nMuitas vezes o produto campeão de vendas é justamente o que deixa menos dinheiro no caixa.\n\nQuando você conhece a margem real de cada item, sabe o que empurrar, o que reajustar e o que cortar.\n\nVocê sabe sua margem real? Comenta SIM ou NÃO 👇\n\n#ViverEmpreender #financas #margem #precificacao #pequenasempresas",
+   "alt": "Carrossel com 4 sinais de que o produto mais vendido pode não dar lucro e 3 passos para calcular a margem.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu produto mais vendido **dá lucro?**",
+     "faixas": [
+      "Vender muito não prova nada.",
+      "**Margem é o que conta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/03/14/21/14-21-29-633_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Faturamento sobe, **caixa não**",
+     "faixas": [
+      "Você vende mais e sobra o mesmo.",
+      "Algum produto **está comendo o lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/05/31/13/45/working-791849_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Você não sabe **o custo real**",
+     "faixas": [
+      "Esqueceu imposto, taxa e frete?",
+      "Custo real é **tudo que sai por unidade.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/32/concept-1868728_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Dá desconto **igual em tudo**",
+     "faixas": [
+      "Margem baixa não aguenta desconto.",
+      "Cortar 10% pode **zerar o lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/42/startup-849804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Vive de **um produto-estrela**",
+     "faixas": [
+      "O campeão de vendas pode ser o de menor margem.",
+      "Descubra **quem paga as contas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/02/16/08/07/design-8576920_1280.png"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Calcule a margem: preço menos custo total.",
+      "**2.** Ordene do que mais ao que menos dá lucro.",
+      "**3.** Empurre os de margem alta e reajuste os baixos."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/22/11/38/u_c48rf6ybx8-business-10186537_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você sabe **sua margem real?**",
+     "texto": "**Comenta SIM ou NÃO** e salva pra fazer o cálculo hoje.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/17/buildings-1850129_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "primeiro gerente: promover vendedor",
+   "inspiracao": "banco de temas",
+   "legenda": "Promover o melhor vendedor para gerente parece lógico. Mas vender bem e liderar pessoas são trabalhos diferentes.\n\nSem preparo, você perde um ótimo vendedor e ganha um gerente apagando incêndio.\n\nPrepare antes, combine metas e acompanhe de perto nos primeiros 90 dias.\n\nQuem você promoveria hoje? Comenta o cargo 👇\n\n#ViverEmpreender #lideranca #gestaodepessoas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 lições sobre promover o primeiro gerente e 3 passos para fazer isso com segurança.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu melhor vendedor **virou gerente?**",
+     "faixas": [
+      "Boa chance de ter perdido um bom vendedor",
+      "**e ganhado um gerente fraco.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/28/07/16/man-7956041_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 1",
+     "titulo": "Gerir é **outro trabalho**",
+     "faixas": [
+      "Vender bem não ensina a liderar gente.",
+      "É **outra habilidade**, e se aprende."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/08/15/06/hierarchy-261985_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 2",
+     "titulo": "Promover **sem preparar**",
+     "faixas": [
+      "O cargo muda na segunda; o preparo, não.",
+      "Treine **antes** da promoção."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/05/09/16/setting-2473880_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 3",
+     "titulo": "Dar meta **sem rotina**",
+     "faixas": [
+      "Gerente novo precisa de reunião semanal fixa.",
+      "Sem rotina, vira **apagador de incêndio.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/27/21/46/21-46-17-518_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 4",
+     "titulo": "Continuar **mandando por cima**",
+     "faixas": [
+      "Se você desfaz as decisões dele, ele não gerencia.",
+      "Dê **autonomia** e combine limites."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/19/05/47/05-47-35-539_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de promover, **faça assim:**",
+     "itens": [
+      "**1.** Teste com um projeto pequeno por 30 dias.",
+      "**2.** Defina 3 metas claras para o cargo.",
+      "**3.** Marque 1:1 semanal nos primeiros 90 dias."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/04/04/16/24/technology-7111763_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quem **você promoveria hoje?**",
+     "texto": "**Comenta o cargo** e manda pra outro dono de empresa.",
+     "img": "https://cdn.pixabay.com/photo/2026/11/22/15/51/15-51-04-674_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "posicionamento e nicho",
+   "inspiracao": "banco de temas",
+   "legenda": "Quem tenta vender para todo mundo acaba sem ser lembrado por ninguém.\n\nEscolher um público não afasta clientes: afasta só quem nunca ia comprar de você.\n\nUma frase clara de posicionamento já muda perfil, conversa de venda e preço.\n\nPra quem você vende? Comenta sua frase 👇\n\n#ViverEmpreender #posicionamento #nicho #marketing #empreendedorismo",
+   "alt": "Carrossel com 4 sinais de falta de posicionamento e 3 passos para definir seu nicho.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Vende pra todo mundo? **Ninguém te lembra.**",
+     "faixas": [
+      "Quem fala com todos",
+      "**não fala com ninguém.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/06/09/34/people-2590685_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Cliente **não entende o que você faz**",
+     "faixas": [
+      "Precisa de 3 frases pra explicar?",
+      "Clareza **vende** mais que variedade."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/02/02/02/34/cafe-5972490_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Compete **só por preço**",
+     "faixas": [
+      "Sem nicho, a comparação é pelo mais barato.",
+      "Quem é **especialista** cobra mais."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/10/04/05/42/workshop-4524838_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Posta **de tudo um pouco**",
+     "faixas": [
+      "Conteúdo solto não constrói reputação.",
+      "Repita **um assunto** até virar referência."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/11/12/23/00/artist-4622221_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Tem medo **de perder clientes**",
+     "faixas": [
+      "Escolher um público não afasta o resto.",
+      "Afasta **só quem nunca ia comprar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/25/10/47/marketing-strategies-3105875_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para definir seu nicho, **faça assim:**",
+     "itens": [
+      "**1.** Liste seus 5 melhores clientes e o que têm em comum.",
+      "**2.** Complete: ajudo [quem] a [resultado].",
+      "**3.** Use essa frase no perfil e nas vendas."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/10/09/08/32/digital-marketing-1725340_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Pra quem **você vende?**",
+     "texto": "**Comenta sua frase** de posicionamento e salva pra revisar.",
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/58/architect-1080592_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
