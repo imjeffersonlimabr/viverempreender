@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-09",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "ticket médio",
+   "inspiracao": "banco de temas",
+   "legenda": "Muita gente luta por cliente novo e esquece do que já está dentro de casa.\n\nSubir o ticket médio é a forma mais rápida de aumentar o faturamento sem aumentar o custo de aquisição.\n\nOfereça o complemento certo, na hora certa.\n\nVocê sabe qual é o seu ticket médio? Comenta aqui 👇\n\n#ViverEmpreender #vendas #ticketmedio #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre ticket médio: o que é, sinais de que você ignora e 3 passos para aumentá-lo.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Quer faturar mais? **Talvez não precise de mais clientes.**",
+     "faixas": [
+      "Veja quanto cada cliente deixa hoje",
+      "**e quanto poderia deixar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/07/18/15/37/15-37-54-811_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Ticket médio é **vendas ÷ pedidos**",
+     "faixas": [
+      "Faturamento do mês dividido pelo número de vendas.",
+      "Simples de calcular e **quase ninguém acompanha.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/13/04/30/thecrmagency-start-up-10170982_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 1",
+     "titulo": "Só buscar **cliente novo**",
+     "faixas": [
+      "Conquistar cliente novo custa mais caro.",
+      "**O cliente atual já confia em você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/07/bricks-2181920_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 2",
+     "titulo": "Oferta que **ninguém faz**",
+     "faixas": [
+      "O cliente não pede o que não sabe que existe.",
+      "**Sugerir o complemento** é atendimento."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/11/02/06/37/beautiful-2910260_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Subir **10% no ticket**",
+     "faixas": [
+      "Vale mais que 10% de clientes novos, sem gasto extra.",
+      "**É lucro que já estava na mesa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/12/01/14/36/men-5794501_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para subir o ticket, **faça assim:**",
+     "itens": [
+      "**1.** Calcule o ticket médio dos últimos 3 meses.",
+      "**2.** Crie um combo ou complemento natural.",
+      "**3.** Treine a equipe para sugerir antes de fechar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/07/17/11/02/neon-sign-4343663_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você sabe o seu **ticket médio?**",
+     "texto": "**Comenta o valor** (ou \"não sei\") e salva pra calcular hoje.",
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/09/meeting-594091_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "poucas prioridades",
+   "inspiracao": "banco de temas",
+   "legenda": "Quem quer fazer tudo ao mesmo tempo acaba entregando pouco de cada coisa.\n\nPoucas prioridades, com número, prazo e revisão semanal, valem mais que uma lista infinita.\n\nO fim do ano é um bom momento para escolher o que realmente importa no próximo trimestre.\n\nQuais são as suas 3 metas? Comenta 👇\n\n#ViverEmpreender #planejamento #gestao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre foco: erros ao definir metas e 3 passos para planejar o trimestre com poucas prioridades.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Tudo é prioridade? **Então nada é.**",
+     "faixas": [
+      "Empresa que persegue dez metas",
+      "**não entrega nenhuma.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/21/17/50/king-1846807_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "O dia some em **urgências**",
+     "faixas": [
+      "Apagar incêndio dá sensação de trabalho feito.",
+      "Mas **não move a empresa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/31/22/56/balls-407081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 1",
+     "titulo": "Meta **sem número**",
+     "faixas": [
+      "\"Crescer\" e \"melhorar\" não são metas.",
+      "**Meta boa tem prazo e valor.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/01/14/02/light-bulbs-1875384_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 2",
+     "titulo": "Dizer **sim a tudo**",
+     "faixas": [
+      "Cada sim para uma ideia é um não para outra.",
+      "**Foco também é saber recusar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/12/08/21/25/innovation-561388_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Escolha **três por trimestre**",
+     "faixas": [
+      "Poucas metas, revisadas toda semana.",
+      "**O que se acompanha, acontece.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/12/27/15/40/office-581131_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para planejar o trimestre, **faça assim:**",
+     "itens": [
+      "**1.** Liste tudo e escolha só 3 metas que movem o caixa.",
+      "**2.** Dê um número e uma data para cada uma.",
+      "**3.** Revise toda segunda, em 15 minutos."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/19/06/06/geralt-office-10181740_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quais são as **suas 3 metas?**",
+     "texto": "**Comenta aqui** e compartilha com seu sócio.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/07/06/laptop-3087585_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "cultura da empresa",
+   "inspiracao": "banco de temas",
+   "legenda": "Cultura é o que acontece quando o dono não está olhando.\n\nSe um comportamento é tolerado, ele vira regra, mesmo que não esteja escrito em lugar nenhum.\n\nDefina o que espera, reconheça quem faz certo e corrija cedo.\n\nQue comportamento você tolera demais? Comenta 👇\n\n#ViverEmpreender #cultura #lideranca #empreendedorismo #gestaodepessoas",
+   "alt": "Carrossel sobre cultura de empresa: sinais de que ela é definida pelo que se tolera e 3 passos para fortalecê-la.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Cultura não é o que está **na parede.**",
+     "faixas": [
+      "É o que você tolera todo dia",
+      "**sem dizer nada.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/17/05/50/businesswoman-4133404_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Cultura é **comportamento**",
+     "faixas": [
+      "Valores bonitos no quadro não decidem nada.",
+      "**O que o dono faz, o time copia.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/31/11/21/people-2557399_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 1",
+     "titulo": "Atraso **sempre perdoado**",
+     "faixas": [
+      "Quem cumpre combinado vê o exemplo contrário.",
+      "**Tolerar também é ensinar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/10/23/14/55/woman-5679001_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 2",
+     "titulo": "Só se fala **do que deu errado**",
+     "faixas": [
+      "Time que só ouve cobrança esconde problema.",
+      "**Reconhecer acerto reforça o padrão.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/20/08/01/craftsmen-3094035_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Contrate e **desligue** pelo valor",
+     "faixas": [
+      "Habilidade se ensina, atitude é bem mais difícil.",
+      "**Cultura se protege nas escolhas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/21/19/06/woman-2773007_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para fortalecer a cultura, **faça assim:**",
+     "itens": [
+      "**1.** Escolha 3 comportamentos esperados e escreva.",
+      "**2.** Elogie em público quem os pratica.",
+      "**3.** Corrija rápido quem foge do combinado."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/44/student-849828_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Que comportamento você **tolera demais?**",
+     "texto": "**Comenta aqui** e manda pra quem lidera com você.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/11/11/15/workplace-2303851_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "prova social",
+   "inspiracao": "banco de temas",
+   "legenda": "Ninguém acredita só no que você diz sobre o seu negócio. Acredita no que os clientes dizem.\n\nDepoimentos específicos, com antes e depois, vendem mais do que qualquer promessa.\n\nPeça logo depois da entrega, com autorização, e publique sempre.\n\nQual cliente merece aparecer? Comenta 👇\n\n#ViverEmpreender #provasocial #marketing #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre prova social: erros ao usar depoimentos e 3 passos para juntar e publicar a opinião de clientes.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu cliente fala bem de você? **Mostre isso.**",
+     "faixas": [
+      "Ninguém compra de quem se elogia",
+      "**compra de quem é elogiado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/03/26/04/30/influencer-4081842_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Confiança vem **de terceiros**",
+     "faixas": [
+      "Antes de comprar, o cliente procura quem já comprou.",
+      "**Opinião de cliente pesa mais que anúncio.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 1",
+     "titulo": "Resultado bom **guardado**",
+     "faixas": [
+      "Cliente satisfeito elogia no WhatsApp e some.",
+      "**Aquele elogio vale ouro no perfil.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/03/22/22/15/social-media-292988_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 2",
+     "titulo": "Depoimento **genérico**",
+     "faixas": [
+      "\"Recomendo!\" convence pouco.",
+      "**Convence o antes e depois, com número.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/06/02/17/33/woman-4246954_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Peça no **momento certo**",
+     "faixas": [
+      "Logo após a entrega, o cliente está mais feliz.",
+      "**Quem pede com jeito, recebe.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/05/10/27/iphone-410311_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para juntar prova social, **faça assim:**",
+     "itens": [
+      "**1.** Peça um depoimento após cada entrega.",
+      "**2.** Pergunte: qual era o problema e o que mudou?",
+      "**3.** Peça autorização e publique com regularidade."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/05/24/20/00/mockup-5215946_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual cliente **merece aparecer?**",
+     "texto": "**Comenta aqui** e salva pra pedir depoimento hoje.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/08/office-620817_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
