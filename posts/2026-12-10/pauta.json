@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-10",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "funil de vendas simples",
+   "inspiracao": "banco de temas",
+   "legenda": "Funil de vendas não precisa de software caro.\n\nPrecisa de uma lista, uma regra e um dia da semana para olhar tudo.\n\nQuem sabe em que etapa cada cliente está, para de vender no improviso.\n\nEm que etapa o seu funil trava? Comenta aí 👇\n\n#ViverEmpreender #vendas #funildevendas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel mostrando como montar um funil de vendas simples com 3 etapas e 3 passos práticos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sabe quantos clientes **estão quase fechando?**",
+     "faixas": [
+      "Sem funil, a venda vive na sua memória",
+      "**e na sua boa vontade.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/07/23/11/search-engine-optimization-4111000_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ETAPA 1",
+     "titulo": "Contato: **quem apareceu**",
+     "faixas": [
+      "Anote todo mundo que pediu preço ou perguntou.",
+      "Lead esquecido é **dinheiro parado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/09/02/03/26/iphone-5537230_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ETAPA 2",
+     "titulo": "Proposta: **quem está avaliando**",
+     "faixas": [
+      "Orçamento enviado não é venda fechada.",
+      "Defina **a data do próximo contato.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/27/electronics-1868708_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ETAPA 3",
+     "titulo": "Fechamento: **quem decide**",
+     "faixas": [
+      "Aqui você remove a última dúvida.",
+      "Pergunte: **o que falta para fechar?**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/04/27/03/51/technology-3353701_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "dark",
+     "titulo": "Monte o seu **em 10 minutos:**",
+     "itens": [
+      "**1.** Crie 3 colunas: contato, proposta, fechado.",
+      "**2.** Coloque cada cliente na coluna certa.",
+      "**3.** Toda sexta, mova os cards e cobre os parados."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/13/53/apple-1839363_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Onde o seu **funil trava?**",
+     "texto": "**Comenta a etapa** e salve este post para montar o seu funil hoje.",
+     "img": "https://cdn.pixabay.com/photo/2021/02/21/17/00/freelance-6037031_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "13:00",
+   "tema": "planejamento trimestral",
+   "inspiracao": "banco de temas",
+   "legenda": "Planejar o ano inteiro quase nunca funciona. Três meses é um prazo que dá para enxergar.\n\nEscolha uma meta, divida em passos e revise todo mês.\n\nO resto do tempo, a rotina engole o plano.\n\nQual é a sua meta para os próximos 90 dias? Escreve nos comentários 👇\n\n#ViverEmpreender #gestao #planejamento #empreendedorismo #metas",
+   "alt": "Carrossel sobre planejamento trimestral com 3 lições e 3 passos para definir a meta dos próximos 90 dias.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você planeja a empresa ou **só apaga incêndio?**",
+     "faixas": [
+      "Sem plano, a urgência manda no seu dia",
+      "**e o importante fica pra depois.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/26/07/45/stress-4156956_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 1",
+     "titulo": "Ano é longo **demais**",
+     "faixas": [
+      "Meta de 12 meses vira promessa de janeiro.",
+      "Em 90 dias você **ainda sente a urgência.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/12/03/11/00/stress-3853148_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 2",
+     "titulo": "Meta demais **não sai do papel**",
+     "faixas": [
+      "Três objetivos já é muito para um trimestre.",
+      "Escolha **o que muda o resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/29/10/24/10-24-18-172_1280.png"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 3",
+     "titulo": "Plano sem revisão **morre**",
+     "faixas": [
+      "A rotina engole qualquer plano esquecido.",
+      "Revise **todo mês, por 30 minutos.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/11/chairs-2181960_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "dark",
+     "titulo": "Planeje o trimestre **assim:**",
+     "itens": [
+      "**1.** Escolha 1 a 3 metas com número e prazo.",
+      "**2.** Quebre cada meta em passos por mês.",
+      "**3.** Marque a revisão na agenda hoje mesmo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/10/21/49/blogger-2838945_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual é a sua **meta de 90 dias?**",
+     "texto": "**Escreve nos comentários** e salve para planejar o próximo trimestre.",
+     "img": "https://cdn.pixabay.com/photo/2016/03/26/13/09/workspace-1280538_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "19:00",
+   "tema": "demitir rápido",
+   "inspiracao": "banco de temas",
+   "legenda": "Contratar devagar é só metade da regra.\n\nA outra metade é corrigir rápido: conversar cedo, dar clareza e, se não mudar, decidir.\n\nManter quem não encaixa custa caro para o time inteiro.\n\nVocê já adiou uma decisão dessas? Conta nos comentários 👇\n\n#ViverEmpreender #pessoas #lideranca #gestao #empreendedorismo",
+   "alt": "Carrossel sobre a decisão de desligar um colaborador a tempo, com 3 sinais de alerta e 3 passos práticos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você sabe que precisa decidir, **e adia?**",
+     "faixas": [
+      "Todo mundo no time já percebeu",
+      "**menos você, que ainda espera.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/05/09/36/application-1883452_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "O erro **se repete**",
+     "faixas": [
+      "Já conversou, já explicou, já deu prazo.",
+      "Mesmo erro de novo é **falta de mudança.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/10/05/17/34/cv-3726428_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "O time **compensa por ele**",
+     "faixas": [
+      "Os melhores assumem o trabalho de quem falha.",
+      "Você paga com **a motivação de quem rende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/08/07/27/07-27-28-778_1280.png"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Você **evita a conversa**",
+     "faixas": [
+      "Medo de conflito não resolve o problema.",
+      "Adiar só deixa **a conta maior.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/14/10/56/people-1979261_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "dark",
+     "titulo": "Antes de decidir, **faça assim:**",
+     "itens": [
+      "**1.** Diga com clareza o que precisa mudar.",
+      "**2.** Combine prazo e como medir a melhora.",
+      "**3.** Sem mudança, decida com respeito e rapidez."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/01/15/15/43/writing-3934298_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Que decisão **você adia?**",
+     "texto": "**Conta nos comentários** e mande para quem lidera um time com você.",
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/09/meeting-594091_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
