@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-11",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "lucro não é dinheiro no caixa",
+   "inspiracao": "banco de temas",
+   "legenda": "Lucro no papel não paga boleto.\n\nA empresa pode vender bem, mostrar resultado positivo e mesmo assim ficar sem dinheiro no dia 5. A diferença está no prazo: você paga antes e recebe depois.\n\nQuem olha só o lucro toma decisão no escuro. Quem olha o caixa dorme melhor.\n\nQual desses sinais você já viveu? Comenta o número 👇\n\n#ViverEmpreender #fluxodecaixa #financas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel explicando por que lucro não é o mesmo que dinheiro em caixa e 3 passos para controlar o fluxo de caixa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Lucro **não é dinheiro** em caixa.",
+     "faixas": [
+      "Você vende, a conta fecha no azul",
+      "e **mesmo assim falta dinheiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/07/08/54/money-2724241_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Vende bem e **vive apertado**",
+     "faixas": [
+      "Faturamento sobe, saldo no banco não acompanha.",
+      "O dinheiro **está parado em prazos.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/06/13/55/calculator-385506_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Paga **antes** de receber",
+     "faixas": [
+      "Fornecedor e folha vencem em 30 dias.",
+      "O cliente paga em 60. **Alguém financia essa conta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/05/10/21/28/accounting-761599_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Estoque **parado** é caixa preso",
+     "faixas": [
+      "Cada item na prateleira é dinheiro que não gira.",
+      "**Comprar demais** também quebra empresa."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/03/11/03/chart-6765401_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Só olha o saldo **de hoje**",
+     "faixas": [
+      "Saldo bom hoje esconde o buraco da semana que vem.",
+      "**Quem enxerga o futuro, decide melhor.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/15/17/38/piggy-bank-1595992_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para enxergar o caixa, **faça assim:**",
+     "itens": [
+      "**1.** Liste tudo que entra e sai nas próximas 8 semanas.",
+      "**2.** Atualize a lista toda segunda-feira.",
+      "**3.** Negocie prazo antes de o buraco aparecer."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/30/07/56/clock-2696234_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **sinal** é o seu?",
+     "texto": "**Comenta o número** e salva este post pra revisar o caixa na segunda.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/03/39/handshake-3100563_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "dizer não a cliente ruim",
+   "inspiracao": "banco de temas",
+   "legenda": "Nem todo cliente vale a venda.\n\nTem cliente que paga mal, pede demais e consome o tempo que você daria aos bons. Ele aparece no faturamento, mas some do lucro.\n\nDizer não com educação é uma decisão de gestão, não de arrogância.\n\nQual tipo de cliente mais te custa caro? Comenta aqui 👇\n\n#ViverEmpreender #vendas #gestao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre 4 tipos de cliente que custam mais do que pagam e 3 passos para escolher melhor quem atender.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Todo cliente é **bom** cliente?",
+     "faixas": [
+      "Tem cliente que entra no faturamento",
+      "e **sai do seu lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/21/57/apparel-1850804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "TIPO 1",
+     "titulo": "O que **só quer desconto**",
+     "faixas": [
+      "Compra pelo menor preço e some quando muda.",
+      "Ele **não cria relação, só pressão.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/09/business-1850085_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "TIPO 2",
+     "titulo": "O que **paga atrasado**",
+     "faixas": [
+      "Todo mês tem uma desculpa nova.",
+      "Você vira **o banco dele, sem juros.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/08/03/23/36/marketing-3582974_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "TIPO 3",
+     "titulo": "O que **pede o mundo**",
+     "faixas": [
+      "Escopo que cresce sem preço novo.",
+      "O tempo que sobra pra ele **falta pros bons.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/11/laptops-593296_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "TIPO 4",
+     "titulo": "O que **desrespeita o time**",
+     "faixas": [
+      "Grita, cobra fora de hora, humilha.",
+      "Cliente assim **faz sua equipe pedir demissão.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/07/04/19/51/cash-3516803_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para escolher melhor, **faça assim:**",
+     "itens": [
+      "**1.** Some o lucro real de cada cliente do último ano.",
+      "**2.** Reajuste o preço ou o escopo dos que custam caro.",
+      "**3.** Se nada mudar, encerre com respeito."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/04/25/22/28/despaired-2261021_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual cliente **mais custa?**",
+     "texto": "**Comenta o número** e manda pra quem toca o comercial com você.",
+     "img": "https://cdn.pixabay.com/photo/2017/08/01/23/51/apple-2568755_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "meta que vira rotina",
+   "inspiracao": "banco de temas",
+   "legenda": "Meta sem rotina é desejo.\n\nQuase todo dono tem um número em mente para o ano. Poucos transformam esse número em tarefa da semana. Aí dezembro chega e a meta virou lembrança.\n\nO que não está na agenda não acontece.\n\nQual desses erros você comete? Comenta o número 👇\n\n#ViverEmpreender #metas #gestao #planejamento #empreendedorismo",
+   "alt": "Carrossel com 4 motivos pelos quais metas não saem do papel e 3 passos para transformar meta em rotina semanal.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sua meta **não sai do papel?**",
+     "faixas": [
+      "Provavelmente ela nunca",
+      "**entrou na sua agenda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/40/strategy-1080527_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Meta **vaga demais**",
+     "faixas": [
+      "\"Crescer mais\" não é meta.",
+      "Sem número e prazo, **ninguém sabe se bateu.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/04/10/05/checklist-2470549_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Meta **sem dono**",
+     "faixas": [
+      "Se é de todo mundo, não é de ninguém.",
+      "Cada meta precisa de **um nome responsável.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/09/14/14/31/feedback-3677258_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Meta **sem acompanhamento**",
+     "faixas": [
+      "Olhar só no fim do ano é tarde.",
+      "O que se mede toda semana **muda de rumo a tempo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/02/27/14/05/planner-4884740_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Meta **sem ação semanal**",
+     "faixas": [
+      "O número está na parede, a rotina continua igual.",
+      "**Meta sem tarefa é só enfeite.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/18/17/52/calendar-1990453_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para a meta andar, **faça assim:**",
+     "itens": [
+      "**1.** Escreva a meta com número e prazo.",
+      "**2.** Quebre em uma ação por semana.",
+      "**3.** Revise toda segunda, em 15 minutos."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/04/05/11/40/chess-316657_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **erro** é o seu?",
+     "texto": "**Comenta o número** e salva pra montar o plano de 2027.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849825_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "onboarding: primeiros 90 dias",
+   "inspiracao": "banco de temas",
+   "legenda": "Contratar é só o começo.\n\nMuita demissão precoce nasce nas primeiras semanas: pessoa nova sem saber o que se espera, sem ninguém para perguntar e sem feedback.\n\nOs primeiros 90 dias decidem se o contratado vira peça-chave ou rotatividade.\n\nComo foi a chegada do seu último funcionário? Conta aqui 👇\n\n#ViverEmpreender #pessoas #lideranca #gestao #empreendedorismo",
+   "alt": "Carrossel sobre 4 falhas na chegada de um novo funcionário e 3 passos para estruturar os primeiros 90 dias.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Contratou e **largou** a pessoa?",
+     "faixas": [
+      "Os primeiros 90 dias decidem",
+      "**se ela fica ou vai embora.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/05/09/31/erwinbosman-job-interview-10559064_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "FALHA 1",
+     "titulo": "Ninguém **explicou o esperado**",
+     "faixas": [
+      "A pessoa chega sem saber o que é um bom resultado.",
+      "Ela passa semanas **adivinhando.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/27/10/58/expert-5442081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "FALHA 2",
+     "titulo": "Sem **um guia** por perto",
+     "faixas": [
+      "Dúvida boba vira erro caro.",
+      "Um colega de referência **encurta a curva.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/27/11/22/business-deal-7954355_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "FALHA 3",
+     "titulo": "Treino **só no improviso**",
+     "faixas": [
+      "\"Vai vendo como a gente faz\" não é treinamento.",
+      "Sem processo, **cada um ensina de um jeito.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/21/12/08/consulting-3031678_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "FALHA 4",
+     "titulo": "Feedback **só quando dá errado**",
+     "faixas": [
+      "Silêncio parece aprovação, até o dia da bronca.",
+      "**Conversa curta toda semana evita surpresa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/05/11/05/business-people-1572059_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Nos primeiros 90 dias, **faça assim:**",
+     "itens": [
+      "**1.** Defina 3 metas claras para o 30º, 60º e 90º dia.",
+      "**2.** Escolha um colega para acompanhar a pessoa.",
+      "**3.** Faça 15 minutos de feedback toda semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/17/10/05/job-2860035_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Como foi **a chegada?**",
+     "texto": "**Conta nos comentários** e manda pra quem está contratando agora.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/09/office-620822_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
