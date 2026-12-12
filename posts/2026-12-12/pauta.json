@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-12",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "fluxo de caixa projetado",
+   "inspiracao": "banco de temas",
+   "legenda": "Saber quanto tem no banco hoje é só metade da história.\n\nQuem sobrevive é quem sabe quanto vai ter daqui a 30, 60 e 90 dias, e se prepara antes de apertar.\n\nUma planilha simples, atualizada toda semana, já muda o jogo.\n\nHoje você sabe seu saldo de daqui a 60 dias? Comenta SIM ou NÃO 👇\n\n#ViverEmpreender #fluxodecaixa #financas #empreendedorismo #gestao",
+   "alt": "Carrossel com 4 sinais de que o empreendedor não projeta o caixa e 3 passos para começar.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você sabe quanto terá **no caixa mês que vem?**",
+     "faixas": [
+      "Saldo de hoje não diz nada sobre amanhã.",
+      "**Quem não projeta, se assusta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/06/04/17/money-1885540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Só olha **o saldo do banco**",
+     "faixas": [
+      "Saldo mostra o passado e o presente.",
+      "Não mostra **o boleto que vence na semana que vem.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/02/09/27/income-tax-4097292_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Mistura **conta pessoal e da empresa**",
+     "faixas": [
+      "Sem separar, ninguém sabe o que sobra.",
+      "O caixa vira **uma conta só, e confusa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/05/20/00/accountant-1238598_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Descobre o aperto **em cima da hora**",
+     "faixas": [
+      "Folha, imposto e fornecedor chegam juntos.",
+      "Quem avisa cedo **negocia melhor.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Conta com **a venda que ainda não entrou**",
+     "faixas": [
+      "Venda fechada não é dinheiro na conta.",
+      "Projete pelo **dia em que o dinheiro cai.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/08/09/14/25/business-5475664_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece **ainda esta semana:**",
+     "itens": [
+      "**1.** Liste tudo que entra e sai nos próximos 60 dias.",
+      "**2.** Marque o dia real de cada recebimento e pagamento.",
+      "**3.** Atualize toda sexta e ajuste antes de apertar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/15/09/27/calculator-1044173_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você sabe seu **caixa de 60 dias?**",
+     "texto": "**Comenta SIM ou NÃO** e salva este post pra montar sua planilha.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/12/08/29/coffee-2306471_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "aumentar preço sem perder cliente",
+   "inspiracao": "banco de temas",
+   "legenda": "Muito dono tem medo de aumentar o preço e acaba segurando um negócio que não se paga.\n\nO cliente costuma aceitar bem quando enxerga o valor e quando você comunica com antecedência e clareza.\n\nPreço parado, com custo subindo, é prejuízo disfarçado.\n\nHá quanto tempo você não revisa seus preços? Conta aqui 👇\n\n#ViverEmpreender #precificacao #vendas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao reajustar preços e 3 passos para aumentar preço sem perder clientes.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Medo de reajustar? **Seu custo não tem.**",
+     "faixas": [
+      "Seu fornecedor reajusta sem pedir licença.",
+      "**Você também precisa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/31/08/50/coins-1015125_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Decidir **pelo seu medo**",
+     "faixas": [
+      "Você acha que o cliente não aceita.",
+      "Quase nunca **testou de verdade.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/23/10/10/dollars-499481_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Reajustar **sem avisar**",
+     "faixas": [
+      "Preço novo na surpresa gera irritação.",
+      "Avise antes e **explique o motivo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/15/05/25/boutique-6796399_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Pedir desculpa **pelo aumento**",
+     "faixas": [
+      "Quem pede desculpa passa insegurança.",
+      "Comunique com **calma e firmeza.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/04/19/13/39/store-1338629_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Aumentar **sem melhorar nada**",
+     "faixas": [
+      "Valor percebido sustenta o preço.",
+      "Reforce o que o cliente **já ganha com você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/07/16/07/shopping-879498_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para reajustar **do jeito certo:**",
+     "itens": [
+      "**1.** Calcule o novo preço pela margem, não pelo palpite.",
+      "**2.** Avise com 15 a 30 dias de antecedência.",
+      "**3.** Mostre o valor que o cliente recebe, não só o número."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/02/06/19/37/cash-register-78741_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quando foi seu **último reajuste?**",
+     "texto": "**Conta nos comentários** e manda pra quem tem medo de cobrar mais.",
+     "img": "https://cdn.pixabay.com/photo/2017/04/19/13/03/coffee-2242213_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "sociedade: combinar regras antes",
+   "inspiracao": "banco de temas",
+   "legenda": "Sociedade sem regras escritas costuma azedar quando a empresa começa a dar certo.\n\nQuem faz o quê, quanto cada um retira, o que acontece se um quiser sair: tudo isso se combina no começo, quando a amizade ainda está leve.\n\nConversa difícil antes custa menos que briga depois.\n\nSua sociedade tem regras combinadas? Comenta aqui 👇\n\n#ViverEmpreender #socios #gestao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 combinados que todo sócio deve fazer e 3 passos para organizar a sociedade.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sócio é amigo hoje. **E amanhã?**",
+     "faixas": [
+      "Quando o dinheiro aparece, o combinado vira briga.",
+      "**Escreva antes de precisar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/04/14/businessman-3087395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "COMBINADO 1",
+     "titulo": "Quem faz **o quê**",
+     "faixas": [
+      "Papéis claros evitam dois mandando e ninguém entregando.",
+      "Cada área tem **um responsável.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/06/18/home-office-1867761_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "COMBINADO 2",
+     "titulo": "Quanto cada um **retira**",
+     "faixas": [
+      "Retirada sem regra come o caixa.",
+      "Defina valor e **data fixa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/11/office-594132_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "COMBINADO 3",
+     "titulo": "Como se **decide**",
+     "faixas": [
+      "Quem decide o quê, e até que valor.",
+      "Sem regra, **decide o mais teimoso.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/02/03/09/51/geralt-bulletin-board-3127287_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "COMBINADO 4",
+     "titulo": "E se alguém **quiser sair?**",
+     "faixas": [
+      "Saída sem regra paralisa a empresa.",
+      "Combine **como calcular e pagar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/09/17/yes-3100993_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Organize **a sociedade:**",
+     "itens": [
+      "**1.** Sente com seu sócio e escreva papéis e retiradas.",
+      "**2.** Registre as regras de decisão e de saída.",
+      "**3.** Revise a cada 6 meses e formalize com um advogado."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/26/man-593333_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Suas regras **estão escritas?**",
+     "texto": "**Comenta SIM ou NÃO** e marca seu sócio pra conversarem.",
+     "img": "https://cdn.pixabay.com/photo/2020/08/25/18/28/workplace-5517744_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "velocidade de resposta ao cliente",
+   "inspiracao": "banco de temas",
+   "legenda": "Cliente interessado não espera para sempre.\n\nQuem responde primeiro, com clareza, sai na frente. Demorar um dia para dar um preço é entregar a venda ao concorrente.\n\nNão precisa de sistema caro: precisa de rotina, respostas prontas e um responsável.\n\nEm quanto tempo você responde um cliente novo? Conta nos comentários 👇\n\n#ViverEmpreender #vendas #atendimento #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre a importância de responder rápido ao cliente com 4 erros comuns e 3 passos práticos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você responde antes **do concorrente?**",
+     "faixas": [
+      "Quem demora, perde a atenção.",
+      "**Quem responde primeiro, vende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/05/12/07/dollars-6771227_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Deixar o cliente **esperando**",
+     "faixas": [
+      "Interesse esfria em horas, não em dias.",
+      "Responda **no mesmo dia.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/15/40/clothes-1839935_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Resposta **sem resposta**",
+     "faixas": [
+      "\"Vou ver e te retorno\" não resolve nada.",
+      "Dê **preço, prazo e próximo passo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Ninguém é **o responsável**",
+     "faixas": [
+      "Mensagem que é de todos não é de ninguém.",
+      "Defina **quem responde cada canal.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/30/18/38/shopping-mall-509536_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Escrever tudo **do zero**",
+     "faixas": [
+      "Perguntas se repetem toda semana.",
+      "Tenha **respostas prontas e personalizáveis.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/25/11/49/stairs-906720_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Monte sua **rotina de resposta:**",
+     "itens": [
+      "**1.** Defina um prazo máximo, como 1 hora no horário comercial.",
+      "**2.** Crie 5 respostas prontas para as dúvidas mais comuns.",
+      "**3.** Aponte um responsável e confira as mensagens todo dia."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/08/41/apple-1868496_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quanto tempo **você leva?**",
+     "texto": "**Comenta seu prazo médio** e salva pra montar sua rotina.",
+     "img": "https://cdn.pixabay.com/photo/2023/05/25/08/03/glass-facade-8016589_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
