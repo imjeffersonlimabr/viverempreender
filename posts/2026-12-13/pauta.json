@@ -1,0 +1,248 @@
+{
+ "data": "2026-12-13",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "caixa de janeiro: preparar o início de ano",
+   "inspiracao": "banco de temas",
+   "legenda": "Dezembro vende, janeiro cobra.\n\nIPVA, material, impostos, salários e férias coletivas chegam juntos, justo quando a venda costuma desacelerar.\n\nQuem olha o caixa de janeiro agora, em dezembro, não precisa correr atrás de dinheiro depois.\n\nQual conta de janeiro mais pesa no seu negócio? Comenta aqui 👇\n\n#ViverEmpreender #fluxodecaixa #empreendedorismo #pequenasempresas #gestao",
+   "alt": "Carrossel com 4 sinais de que o caixa de janeiro está em risco e 3 passos para se preparar ainda em dezembro.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Dezembro vendeu. **E janeiro?**",
+     "faixas": [
+      "Janeiro cobra tudo o que dezembro escondeu.",
+      "**Olhe o caixa agora.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/28/17/58/calendar-3045826_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Você gasta **o que entrou hoje**",
+     "faixas": [
+      "Dinheiro do mês está pagando conta do mês.",
+      "Ninguém separou **a reserva de janeiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/09/20/18/31/coins-948603_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Contas de janeiro **sem data**",
+     "faixas": [
+      "Impostos, salários e fornecedores se acumulam.",
+      "**Se não está no papel, surpreende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/09/01/17/07/calculator-178127_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Venda de janeiro **é um chute**",
+     "faixas": [
+      "Muitos clientes seguram compra no começo do ano.",
+      "Planeje com **o pior cenário, não o ideal.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/01/18/00/money-256312_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Cliente deve **e ninguém cobra**",
+     "faixas": [
+      "Dezembro é a hora de receber o que ficou pendente.",
+      "**Dinheiro parado no cliente** não paga conta."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/07/04/19/51/cash-3516803_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Ainda em dezembro, **faça assim:**",
+     "itens": [
+      "**1.** Liste tudo o que vence em janeiro, com valor e data.",
+      "**2.** Separe uma reserva dessa soma antes de gastar.",
+      "**3.** Cobre agora quem ainda deve para você."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/08/20/30/haruudu-planning-10563357_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual conta **mais pesa?**",
+     "texto": "**Comenta aqui** a maior conta de janeiro e salve para fazer a lista.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/11/21/27/desk-3076954_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "13:00",
+   "tema": "pedir indicação a clientes satisfeitos",
+   "inspiracao": "banco de temas",
+   "legenda": "Seu melhor vendedor pode ser um cliente satisfeito.\n\nO problema é que quase ninguém pede. Cliente feliz não indica sozinho: ele esquece, ou acha que você não precisa.\n\nPedir indicação não é pedir favor. É dar ao cliente a chance de ajudar quem ele gosta.\n\nVocê já pediu indicação esta semana? Comenta sim ou não 👇\n\n#ViverEmpreender #vendas #indicacao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros que impedem o empreendedor de receber indicações e 3 passos para pedir indicação.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu melhor vendedor **já é seu cliente.**",
+     "faixas": [
+      "Ele só não sabe que você quer indicação.",
+      "**Falta pedir.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/05/05/18/58/girl-4181395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Esperar a indicação **chegar sozinha**",
+     "faixas": [
+      "Cliente satisfeito não lembra de indicar.",
+      "**Quem não pede, não recebe.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/02/03/17/38/coffee-break-1177540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Pedir **na hora errada**",
+     "faixas": [
+      "Pedir antes da entrega soa como pressão.",
+      "O melhor momento é **logo após o resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/02/26/15/21/team-7035901_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Pedir de forma **vaga**",
+     "faixas": [
+      "\"Me indica pra alguém\" não leva a lugar nenhum.",
+      "Diga **quem é o cliente ideal.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/22/15/51/15-51-04-674_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Não agradecer **quem indicou**",
+     "faixas": [
+      "Quem indica coloca o nome na reta por você.",
+      "**Um agradecimento sincero** gera a próxima."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/17/14/43/camera-5055461_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para pedir indicação, **faça assim:**",
+     "itens": [
+      "**1.** Peça logo após uma entrega bem-sucedida.",
+      "**2.** Diga o perfil de cliente que você atende melhor.",
+      "**3.** Agradeça quem indicou, mesmo se não fechar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/25/10/47/marketing-strategies-3105875_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você já **pediu hoje?**",
+     "texto": "**Comenta sim ou não** e manda pra quem vende no seu time.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849821_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "19:00",
+   "tema": "dono apagando incêndio: urgente vs importante",
+   "inspiracao": "banco de temas",
+   "legenda": "Se todo dia você apaga incêndio, quem está construindo a empresa?\n\nO dono que só reage ao urgente nunca tem tempo para o importante: processo, equipe, estratégia.\n\nO incêndio quase sempre volta porque a causa nunca foi tratada.\n\nQual incêndio se repete na sua empresa? Conta nos comentários 👇\n\n#ViverEmpreender #gestao #lideranca #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 sinais de que o dono vive apagando incêndio e 3 passos para sair do modo urgência.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu dia é **só apagar incêndio?**",
+     "faixas": [
+      "Então ninguém está construindo a empresa.",
+      "**E o incêndio volta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/19/18/46/company-5064997_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Sua agenda **é dos outros**",
+     "faixas": [
+      "Você responde mensagens e pedidos o dia todo.",
+      "O que é seu **nunca cabe no dia.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/15/17/40/executive-532448_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "O mesmo problema **volta toda semana**",
+     "faixas": [
+      "Você resolve o sintoma, mas não a causa.",
+      "**Problema que repete é processo faltando.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/16/17/42/business-woman-2756210_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "A equipe **espera você decidir**",
+     "faixas": [
+      "Cada dúvida pequena sobe até o dono.",
+      "Ninguém decide **porque ninguém sabe o limite.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/12/17/17/09/woman-4702060_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Importante **fica para depois**",
+     "faixas": [
+      "Planejamento e treinamento sempre perdem para o urgente.",
+      "**O depois nunca chega.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para sair do modo urgência, **faça assim:**",
+     "itens": [
+      "**1.** Anote por 1 semana cada incêndio e a causa.",
+      "**2.** Resolva a causa que mais se repete.",
+      "**3.** Reserve 2 horas fixas por semana para o importante."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/42/chess-1080533_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual incêndio **se repete?**",
+     "texto": "**Conta nos comentários** e salve para organizar sua semana.",
+     "img": "https://cdn.pixabay.com/photo/2020/04/01/12/46/city-4991094_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
