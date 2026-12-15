@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-15",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "ponto de equilíbrio: quanto vender para não perder",
+   "inspiracao": "banco de temas",
+   "legenda": "Faturar bem e sobrar pouco é mais comum do que parece.\n\nO motivo quase sempre é o mesmo: o dono não sabe o mínimo que precisa vender para cobrir todos os custos.\n\nEsse número se chama ponto de equilíbrio. Abaixo dele, você paga para trabalhar. Acima, começa o lucro.\n\nVocê sabe o seu número? Comenta aqui 👇\n\n#ViverEmpreender #financas #pontodeequilibrio #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel que explica o ponto de equilíbrio e como calcular o mínimo que a empresa precisa vender.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Quanto você precisa vender **pra não perder?**",
+     "faixas": [
+      "Antes de pensar em lucro,",
+      "**descubra o seu ponto de equilíbrio.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/05/20/00/accountant-1238598_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Você vende muito e **sobra pouco**",
+     "faixas": [
+      "Faturamento alto não paga conta sozinho.",
+      "Sem saber o mínimo, **você corre no escuro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/02/09/27/income-tax-4097292_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Ponto de equilíbrio é **o piso**",
+     "faixas": [
+      "É o quanto vender para cobrir todos os custos.",
+      "Abaixo dele, **você paga para trabalhar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/15/09/27/calculator-1044173_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "A CONTA",
+     "titulo": "Custos fixos ÷ **margem por venda**",
+     "faixas": [
+      "Some o que você paga todo mês, venda ou não.",
+      "Divida pelo que **sobra de cada venda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/31/08/50/coins-1015125_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Toda meta nasce **desse número**",
+     "faixas": [
+      "Vendeu abaixo do piso? Corte custo ou venda mais.",
+      "Vendeu acima? **Aí começa o lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para calcular hoje, **faça assim:**",
+     "itens": [
+      "**1.** Some todos os custos fixos do mês.",
+      "**2.** Descubra a margem média por venda, em %.",
+      "**3.** Divida o custo fixo pela margem. Esse é o seu piso."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/05/12/07/dollars-6771227_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você sabe o **seu número?**",
+     "texto": "**Comenta o seu piso mensal** (ou \"descobrir\") e salva pra fazer a conta hoje.",
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/58/architect-1080592_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: reduzir o risco percebido da compra",
+   "inspiracao": "banco de temas",
+   "legenda": "O cliente raramente trava no preço. Ele trava no medo de se arrepender.\n\nQuando você deixa a garantia clara, mostra resultado de quem já comprou e oferece um primeiro passo pequeno, o risco sai de cima dele.\n\nE quando o risco sai, a venda entra.\n\nQual é a sua garantia hoje? Conta nos comentários 👇\n\n#ViverEmpreender #vendas #empreendedorismo #pequenasempresas #atendimento",
+   "alt": "Carrossel com 3 erros que aumentam o medo do cliente na compra e 3 passos para reduzir esse risco.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "O cliente não compra por **medo de errar.**",
+     "faixas": [
+      "A dúvida não é o preço.",
+      "**É o risco de se arrepender.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/13/04/30/thecrmagency-start-up-10170982_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Prometer muito e **não provar nada**",
+     "faixas": [
+      "Elogio próprio não convence ninguém.",
+      "Mostre **resultado de cliente real.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/11/laptops-593296_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Esconder as **regras do jogo**",
+     "faixas": [
+      "Prazo, troca e garantia na letra miúda.",
+      "Cliente que desconfia **não fecha.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/21/57/apparel-1850804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Cobrar tudo **antes de entregar**",
+     "faixas": [
+      "Pedir 100% adiantado aumenta a dúvida.",
+      "Divida em etapas e **divida o risco.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/15/40/clothes-1839935_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Quem **assume o risco** vende",
+     "faixas": [
+      "Garantia clara, teste curto ou entrega em etapas.",
+      "O risco sai do cliente e **a venda entra.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Reduza o risco **assim:**",
+     "itens": [
+      "**1.** Escreva sua garantia em uma frase simples.",
+      "**2.** Mostre 1 resultado real de cliente.",
+      "**3.** Ofereça um primeiro passo pequeno."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/07/16/07/shopping-879498_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual é a sua **garantia?**",
+     "texto": "**Comenta como você reduz o risco** do cliente e manda pra quem vende aí.",
+     "img": "https://cdn.pixabay.com/photo/2016/03/26/13/09/workspace-1280538_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "marketing: perguntar aos clientes por que compraram",
+   "inspiracao": "banco de temas",
+   "legenda": "Muito dono de negócio decide o que comunicar na base do palpite.\n\nA fonte mais barata de ideia está na sua base: o cliente que já comprou. Pergunte por que escolheu você e o que quase o fez desistir.\n\nAs palavras dele viram seu melhor anúncio.\n\nQuando foi a última vez que você perguntou? Comenta 👇\n\n#ViverEmpreender #marketing #clientes #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre como perguntar aos clientes por que compraram e usar as respostas na comunicação.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você sabe **por que** te escolheram?",
+     "faixas": [
+      "Não adivinhe. Pergunte.",
+      "**A resposta vale mais que um anúncio.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/10/09/08/32/digital-marketing-1725340_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Achar que sabe **o que o cliente quer**",
+     "faixas": [
+      "O dono vive dentro da empresa, não do cliente.",
+      "Suposição **custa caro** e parece certeza."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/03/26/04/30/influencer-4081842_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Perguntar **só quando dá problema**",
+     "faixas": [
+      "Só ouvir reclamação distorce o quadro.",
+      "Pergunte também a quem **comprou e voltou.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 3",
+     "titulo": "A resposta **vira seu anúncio**",
+     "faixas": [
+      "As palavras do cliente convencem mais.",
+      "Copie o jeito dele falar, **não o seu.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/06/02/17/33/woman-4246954_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Três perguntas **mudam tudo**",
+     "faixas": [
+      "Por que nos escolheu? O que quase fez desistir?",
+      "**O que diria a um amigo sobre nós?**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/03/22/22/15/social-media-292988_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece **esta semana:**",
+     "itens": [
+      "**1.** Escolha 5 clientes recentes.",
+      "**2.** Mande as 3 perguntas por WhatsApp.",
+      "**3.** Anote as palavras que mais se repetem."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/05/10/27/iphone-410311_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quando foi a **última vez?**",
+     "texto": "**Comenta a pergunta** que você faria ao seu cliente hoje e salva pra usar.",
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/09/meeting-594091_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "pessoas: reconhecimento específico da equipe",
+   "inspiracao": "banco de temas",
+   "legenda": "\"Bom trabalho\" some em cinco minutos.\n\nReconhecimento que motiva diz o que a pessoa fez, qual foi o efeito e vem perto do acontecimento, não no fim do ano.\n\nÉ a forma mais barata de repetir o que dá certo no seu time.\n\nQuem merece um elogio seu hoje? Comenta 👇\n\n#ViverEmpreender #lideranca #gestaodepessoas #empreendedorismo #equipe",
+   "alt": "Carrossel sobre como elogiar a equipe de forma específica e perto do acontecimento.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Elogio **vago** não motiva ninguém.",
+     "faixas": [
+      "\"Bom trabalho\" some em cinco minutos.",
+      "**Reconhecer de verdade é específico.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/11/09/59/09-59-08-166_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Falar só com **quem erra**",
+     "faixas": [
+      "Se só ouvem você na crítica, o time teme.",
+      "Acerto passa a ser **obrigação.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/17/03/15/business-idea-534228_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Elogiar **sem dizer o quê**",
+     "faixas": [
+      "\"Mandou bem\" não ensina o que repetir.",
+      "Cite **o fato e o efeito.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/10/14/08/35/woman-7520773_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Deixar o reconhecimento pro fim do ano",
+     "faixas": [
+      "Quem acertou em março já esqueceu.",
+      "Reconheça **perto do acontecimento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/27/16/31/team-2894828_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "O que é reconhecido **se repete**",
+     "faixas": [
+      "Elogio específico vira padrão da equipe.",
+      "É a forma **mais barata** de melhorar resultado."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/08/10/47/team-386673_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Elogie assim **hoje:**",
+     "itens": [
+      "**1.** Diga o que a pessoa fez, com o fato.",
+      "**2.** Diga o efeito disso no cliente ou no time.",
+      "**3.** Faça na hora, em público ou a sós."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/08/startup-594090_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quem merece um **elogio hoje?**",
+     "texto": "**Comenta quem vai receber** seu elogio de hoje e manda pra outro gestor.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849825_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
