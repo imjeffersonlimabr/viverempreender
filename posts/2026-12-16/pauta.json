@@ -1,0 +1,285 @@
+{
+ "data": "2026-12-16",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "finanças: reserva de emergência da empresa",
+   "inspiracao": "banco de temas",
+   "legenda": "Empresa sem reserva vive no susto.\n\nUm cliente grande atrasa, uma máquina quebra, e o dono pega empréstimo caro ou paga com o próprio bolso.\n\nReserva não é luxo: é o que te dá tempo para decidir sem desespero.\n\nQuantos meses a sua empresa aguenta sem faturar? Comenta aqui 👇\n\n#ViverEmpreender #financas #empreendedorismo #pequenasempresas #gestao",
+   "alt": "Carrossel com 3 sinais de que a empresa não tem reserva de emergência e 3 passos para começar a construir uma.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Quantos meses sua empresa **aguenta sem faturar?**",
+     "faixas": [
+      "Se a resposta é \"não sei\",",
+      "**você já está no risco.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/23/10/10/dollars-499481_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Todo imprevisto vira **empréstimo**",
+     "faixas": [
+      "Máquina quebrou? Cliente atrasou?",
+      "Sem reserva, **o juro paga a conta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/08/09/14/25/business-5475664_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "O dono **cobre o buraco** do próprio bolso",
+     "faixas": [
+      "A empresa falha e a família paga.",
+      "Isso mistura as contas e **esconde o problema.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/06/04/17/money-1885540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Decisão tomada **no desespero**",
+     "faixas": [
+      "Aceita cliente ruim e dá desconto sem pensar.",
+      "Quem tem caixa **negocia de cabeça fria.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/09/20/18/31/coins-948603_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece a reserva **assim:**",
+     "itens": [
+      "**1.** Calcule seu custo fixo mensal.",
+      "**2.** Separe 5% do faturamento toda semana.",
+      "**3.** Meta inicial: 3 meses de custo fixo guardados."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/09/01/17/07/calculator-178127_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quantos meses você **aguenta?**",
+     "texto": "**Comenta o número** e salva este post para montar sua reserva.",
+     "img": "https://cdn.pixabay.com/photo/2017/08/01/23/51/apple-2568755_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: qualificar o lead antes de gastar tempo",
+   "inspiracao": "banco de temas",
+   "legenda": "Nem todo contato é uma oportunidade.\n\nQuem atende todo mundo do mesmo jeito gasta horas com quem nunca ia comprar e deixa esfriar quem estava pronto.\n\nQualificar é perguntar cedo: tem necessidade, orçamento e urgência?\n\nQual dessas perguntas você já faz? Comenta aqui 👇\n\n#ViverEmpreender #vendas #empreendedorismo #pequenasempresas #comercial",
+   "alt": "Carrossel com 3 erros ao atender clientes em potencial e 3 perguntas para qualificar antes de vender.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você gasta tempo com quem **nunca ia comprar?**",
+     "faixas": [
+      "Atender todo mundo igual",
+      "**custa caro e fecha pouco.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/02/06/19/37/cash-register-78741_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Mandar proposta **sem conversar**",
+     "faixas": [
+      "Preço sem contexto vira comparação.",
+      "Quem só vê o valor **só compara valor.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/15/05/25/boutique-6796399_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Tratar todo lead **com a mesma pressa**",
+     "faixas": [
+      "O que está pronto esfria na fila.",
+      "O curioso rouba **o seu melhor horário.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/30/18/38/shopping-mall-509536_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não saber **quem decide**",
+     "faixas": [
+      "Você convence quem não assina.",
+      "Descubra cedo **quem fecha a compra.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/25/11/49/stairs-906720_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Qualifique com **3 perguntas:**",
+     "itens": [
+      "**1.** O que você quer resolver agora?",
+      "**2.** Até quando precisa disso resolvido?",
+      "**3.** Quem mais participa dessa decisão?"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/04/19/13/39/store-1338629_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual pergunta **você já faz?**",
+     "texto": "**Comenta o número** e manda pra quem atende seus clientes.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/09/office-620822_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "gestão: funções claras, quem é dono de quê",
+   "inspiracao": "banco de temas",
+   "legenda": "Quando todo mundo é responsável, ninguém é.\n\nTarefa que fica no \"alguém vê isso aí\" atrasa, gera retrabalho e acaba na mesa do dono.\n\nFunção clara tem nome, resultado esperado e prazo.\n\nTem alguma tarefa na sua empresa sem dono? Comenta aqui 👇\n\n#ViverEmpreender #gestao #lideranca #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 sinais de funções mal definidas na equipe e 3 passos para dar um dono a cada tarefa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Se todo mundo é responsável, **ninguém é.**",
+     "faixas": [
+      "Tarefa sem dono",
+      "**sempre volta pro dono da empresa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/08/15/06/hierarchy-261985_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "O mesmo erro **se repete**",
+     "faixas": [
+      "Ninguém sabe a quem cobrar.",
+      "Sem dono, **ninguém aprende com o erro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/28/07/16/man-7956041_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Dois fazem a mesma coisa. **Outros, nada.**",
+     "faixas": [
+      "Retrabalho e coisa esquecida.",
+      "Isso é **função mal desenhada.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/19/05/47/05-47-35-539_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Tudo **escala para você**",
+     "faixas": [
+      "Sua equipe pergunta antes de agir.",
+      "Falta clareza do que **cada um decide.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/06/17/13/59/office-5309654_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Dê um dono a cada tarefa:",
+     "itens": [
+      "**1.** Liste as 5 entregas mais importantes.",
+      "**2.** Escreva um nome ao lado de cada uma.",
+      "**3.** Defina o que ele decide sem te consultar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/01/00/38/man-2562325_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual tarefa está **sem dono?**",
+     "texto": "**Comenta aqui** e salva para revisar com a equipe.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/08/41/apple-1868496_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: explicar a oferta em uma frase",
+   "inspiracao": "banco de temas",
+   "legenda": "Se o cliente não entende o que você vende em 5 segundos, ele passa para o próximo.\n\nUma boa oferta diz para quem é, qual problema resolve e qual resultado entrega.\n\nSem enfeite e sem jargão.\n\nEscreve a sua em uma frase nos comentários 👇\n\n#ViverEmpreender #marketing #posicionamento #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 erros ao explicar o que a empresa vende e uma fórmula simples para escrever a oferta em uma frase.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "O cliente entende o que você vende **em 5 segundos?**",
+     "faixas": [
+      "Se precisa de explicação,",
+      "**ele já foi embora.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/05/24/20/00/mockup-5215946_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Falar de **você**, não dele",
+     "faixas": [
+      "\"Somos líder em soluções.\"",
+      "O cliente quer saber **o que ganha.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/07/23/11/search-engine-optimization-4111000_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Usar **palavra bonita**",
+     "faixas": [
+      "Jargão confunde e não vende.",
+      "Fale como **o cliente fala.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/27/electronics-1868708_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Querer atender **todo mundo**",
+     "faixas": [
+      "Oferta para todos não chama ninguém.",
+      "Quem fala com todos **não fala com ninguém.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/09/02/03/26/iphone-5537230_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Escreva sua oferta **assim:**",
+     "itens": [
+      "**1.** Eu ajudo [quem] ...",
+      "**2.** ... a resolver [problema] ...",
+      "**3.** ... para chegar a [resultado]."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/02/21/17/00/freelance-6037031_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual é a sua **oferta em 1 frase?**",
+     "texto": "**Escreve nos comentários** e salva para revisar sua comunicação.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/03/39/handshake-3100563_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
