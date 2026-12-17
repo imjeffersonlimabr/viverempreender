@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-17",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "liderança: decidir com 70% da informação",
+   "inspiracao": "banco de temas",
+   "legenda": "Esperar ter 100% da informação é decidir tarde demais.\n\nEnquanto você pesquisa mais um pouco, o concorrente testa, erra, ajusta e avança.\n\nDecidir bem não é ter certeza. É saber o custo de errar e seguir em frente.\n\nQual decisão você está adiando hoje? Comenta aí 👇\n\n#ViverEmpreender #gestao #empreendedorismo #pequenasempresas #lideranca",
+   "alt": "Carrossel sobre decidir com 70% da informação, com 4 sinais de que você está adiando e 3 passos para decidir melhor.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Qual decisão você **está adiando?**",
+     "faixas": [
+      "Esperar 100% de certeza",
+      "**também é uma decisão.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/21/17/50/king-1846807_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Pede mais um **relatório**",
+     "faixas": [
+      "Os dados já dizem o suficiente.",
+      "O que falta é **coragem de escolher.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/01/14/02/light-bulbs-1875384_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Trata tudo como **irreversível**",
+     "faixas": [
+      "Quase toda decisão pode ser ajustada.",
+      "Separe o que **é porta de mão única.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/31/22/56/balls-407081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Espera todo mundo **concordar**",
+     "faixas": [
+      "Consenso total custa semanas.",
+      "Ouça todos, mas **alguém decide.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/17/05/50/businesswoman-4133404_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Foge de **errar**",
+     "faixas": [
+      "Erro pequeno e rápido ensina barato.",
+      "Decisão parada **custa todo dia.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/21/19/06/woman-2773007_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para decidir **mais rápido:**",
+     "itens": [
+      "**1.** Defina um prazo para a decisão.",
+      "**2.** Pergunte: qual o pior cenário e dá pra reverter?",
+      "**3.** Decida, avise o time e revise em 30 dias."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/19/06/06/geralt-office-10181740_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual decisão **está parada?**",
+     "texto": "**Comenta aqui** e salva este post para decidir ainda hoje.",
+     "img": "https://cdn.pixabay.com/photo/2019/07/17/11/02/neon-sign-4343663_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "finanças: dependência de um cliente só",
+   "inspiracao": "banco de temas",
+   "legenda": "Um cliente que paga 60% da sua receita não é cliente. É chefe.\n\nSe ele atrasa, renegocia ou vai embora, o caixa da empresa inteira treme.\n\nCrescer é também reduzir o risco: mais clientes, nenhum grande demais.\n\nQuanto da sua receita vem do seu maior cliente? Conta nos comentários 👇\n\n#ViverEmpreender #gestao #empreendedorismo #pequenasempresas #financas",
+   "alt": "Carrossel sobre o risco de depender de um único cliente, com 4 riscos e 3 passos para diversificar a receita.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu maior cliente **é seu chefe?**",
+     "faixas": [
+      "Se ele sair amanhã,",
+      "**sua empresa aguenta?**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/10/23/14/55/woman-5679001_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "RISCO 1",
+     "titulo": "Ele **dita o preço**",
+     "faixas": [
+      "Quem paga quase tudo negocia tudo.",
+      "Você aceita desconto por **medo de perder.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/02/16/08/07/design-8576920_1280.png"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "RISCO 2",
+     "titulo": "O atraso **vira o seu problema**",
+     "faixas": [
+      "Uma fatura atrasada dele",
+      "**trava o pagamento da sua equipe.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/03/14/21/14-21-29-633_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "RISCO 3",
+     "titulo": "Você **para de vender**",
+     "faixas": [
+      "Com a agenda cheia de um cliente só,",
+      "ninguém prospecta. **Aí o funil seca.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/06/09/34/people-2590685_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "RISCO 4",
+     "titulo": "Uma saída **vira crise**",
+     "faixas": [
+      "Contrato cancelado não avisa.",
+      "**Sem plano B, só sobra corte.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/32/concept-1868728_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para reduzir o risco, **faça assim:**",
+     "itens": [
+      "**1.** Calcule quanto cada cliente pesa na receita.",
+      "**2.** Meta: nenhum cliente acima de 30%.",
+      "**3.** Reserve horas fixas toda semana para prospectar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/42/startup-849804_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quanto pesa **seu maior cliente?**",
+     "texto": "**Comenta a porcentagem** e manda para quem também depende de um cliente só.",
+     "img": "https://cdn.pixabay.com/photo/2021/02/02/02/34/cafe-5972490_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "pessoas: dar contexto, não só ordens",
+   "inspiracao": "banco de temas",
+   "legenda": "Equipe que só recebe ordem faz o que foi mandado. Nada além.\n\nQuando você explica o porquê, o time decide melhor sozinho e para de te procurar a cada dúvida.\n\nContexto é o que transforma tarefa em responsabilidade.\n\nQual tarefa você passa sem explicar o motivo? Comenta 👇\n\n#ViverEmpreender #gestao #empreendedorismo #pequenasempresas #pessoas",
+   "alt": "Carrossel sobre a importância de dar contexto à equipe, com 4 erros ao delegar ordens e 3 passos para explicar o porquê.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu time sabe **por que** faz o que faz?",
+     "faixas": [
+      "Ordem sem contexto",
+      "**gera obediência, não resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/27/21/46/21-46-17-518_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Mandar **sem explicar**",
+     "faixas": [
+      "\"Faz assim e pronto.\"",
+      "A pessoa **executa, mas não entende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/05/09/16/setting-2473880_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Ensinar só **o passo a passo**",
+     "faixas": [
+      "Quando muda o cenário, ela trava.",
+      "Quem entende o objetivo **se adapta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/04/04/16/24/technology-7111763_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Guardar **a visão pra você**",
+     "faixas": [
+      "Meta que só o dono conhece",
+      "**não mobiliza ninguém.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/04/06/20/54/man-7116367_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Corrigir **sem alinhar**",
+     "faixas": [
+      "Refazer o trabalho do outro",
+      "**ensina a esperar sua aprovação.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/06/07/12/28/target-group-3460039_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Ao passar uma tarefa, **faça assim:**",
+     "itens": [
+      "**1.** Explique o objetivo e o porquê em 2 frases.",
+      "**2.** Defina o que é um bom resultado.",
+      "**3.** Combine quando e como vai acompanhar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/20/08/01/craftsmen-3094035_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você dá **contexto ao time?**",
+     "texto": "**Comenta sim ou não** e compartilha com quem lidera pessoas.",
+     "img": "https://cdn.pixabay.com/photo/2017/07/31/11/21/people-2557399_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: constância vence viral",
+   "inspiracao": "banco de temas",
+   "legenda": "Um post viral é sorte. Uma presença constante é estratégia.\n\nQuem aparece toda semana, com algo útil, vira referência. Quem posta só quando dá tempo vira desconhecido.\n\nPouco, bem feito e sempre vence muito e sumido.\n\nQuantas vezes por semana você publica? Responde nos comentários 👇\n\n#ViverEmpreender #gestao #empreendedorismo #pequenasempresas #marketing",
+   "alt": "Carrossel sobre constância na produção de conteúdo, com 4 erros comuns e 3 passos para criar uma rotina simples.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Viralizar é sorte. **Constância é método.**",
+     "faixas": [
+      "Quem aparece sempre",
+      "**é lembrado na hora de comprar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/12/01/14/36/men-5794501_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Postar **só quando dá tempo**",
+     "faixas": [
+      "Sem rotina, o perfil some do feed.",
+      "Cliente **esquece quem some.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/05/31/13/45/working-791849_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Esperar o **post perfeito**",
+     "faixas": [
+      "Perfeição trava a publicação.",
+      "Um post bom e no ar **vale mais.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/10/04/05/42/workshop-4524838_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Falar **só de você**",
+     "faixas": [
+      "Ninguém segue anúncio todo dia.",
+      "Ensine algo e **o cliente volta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/11/12/23/00/artist-4622221_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Desistir em **30 dias**",
+     "faixas": [
+      "Confiança leva meses para crescer.",
+      "Quem insiste **colhe sozinho.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/44/student-849828_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para criar rotina, **faça assim:**",
+     "itens": [
+      "**1.** Escolha uma frequência que você cumpre.",
+      "**2.** Separe 1 hora por semana para criar.",
+      "**3.** Reaproveite perguntas reais dos clientes."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/22/11/38/u_c48rf6ybx8-business-10186537_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quanto você **posta por semana?**",
+     "texto": "**Comenta o número** e salva para montar sua rotina.",
+     "img": "https://cdn.pixabay.com/photo/2017/11/02/06/37/beautiful-2910260_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
