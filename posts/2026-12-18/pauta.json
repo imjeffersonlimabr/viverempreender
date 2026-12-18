@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-18",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "pessoas: contratar amigo ou parente com regras",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 429)",
+   "legenda": "Contratar quem você conhece pode dar certo. Sem regra, quase sempre dá problema.\n\nQuando o papel não está claro, a cobrança some, o resto do time percebe e a amizade paga a conta.\n\nO combinado no início protege a empresa e a relação.\n\nVocê já contratou alguém próximo? Conta como foi 👇\n\n#ViverEmpreender #gestaodepessoas #empreendedorismo #pequenasempresas #lideranca",
+   "alt": "Carrossel com 4 erros ao contratar amigo ou parente e 3 combinados para fazer antes.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Amigo na equipe? **Combine as regras.**",
+     "faixas": [
+      "Sem regra, a amizade vira desculpa",
+      "**e a empresa paga a conta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/01/10/16/22/team-8499965_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Misturar os **papéis**",
+     "faixas": [
+      "Em casa é parente. Na empresa, é **colaborador.**",
+      "Deixe isso dito logo no primeiro dia."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/02/03/17/38/coffee-break-1177540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Cobrar **menos dele**",
+     "faixas": [
+      "O medo de magoar vira meta frouxa.",
+      "O resto do time **percebe a diferença.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/05/09/31/erwinbosman-job-interview-10559064_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não definir **o cargo**",
+     "faixas": [
+      "Sem função clara, ele faz de tudo um pouco.",
+      "E **ninguém cobra resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/27/10/58/expert-5442081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Adiar **a conversa difícil**",
+     "faixas": [
+      "Problema pequeno cresce quando ninguém fala.",
+      "**Conversa adiada** vira briga."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/27/11/22/business-deal-7954355_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de contratar, **combine isto:**",
+     "itens": [
+      "**1.** Escreva cargo, metas e salário como para qualquer pessoa.",
+      "**2.** Defina quem dá feedback e com que frequência.",
+      "**3.** Combine antes o que acontece se não der certo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/21/12/08/consulting-3031678_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Já contratou **alguém próximo?**",
+     "texto": "**Conta nos comentários** como foi e salva para reler antes da próxima contratação.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/12/08/29/coffee-2306471_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: aprender com as vendas perdidas",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 429)",
+   "legenda": "Todo \"não\" do cliente carrega uma pista. Quase ninguém anota.\n\nSem registro, você só tem palpite. Com registro, você descobre o que ajustar na oferta, no prazo ou na explicação.\n\nUm ajuste por vez, toda semana.\n\nQual motivo mais te faz perder vendas? Comenta aqui 👇\n\n#ViverEmpreender #vendas #empreendedorismo #pequenasempresas #gestao",
+   "alt": "Carrossel com 4 sinais para aprender com vendas perdidas e 3 passos para fazer toda semana.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você sabe por que **perdeu a venda?**",
+     "faixas": [
+      "Quem diz não sempre dá uma pista",
+      "**Você só precisa perguntar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/05/05/18/58/girl-4181395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Anote cada **venda perdida**",
+     "faixas": [
+      "Cliente, valor e o motivo que ele deu.",
+      "Sem registro, **você só tem palpite.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/07/04/19/51/cash-3516803_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Pergunte **sem pressionar**",
+     "faixas": [
+      "\"O que faltou para fechar?\" funciona.",
+      "A resposta é **de graça e honesta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/14/10/56/people-1979261_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Procure **o padrão**",
+     "faixas": [
+      "Três \"nãos\" pelo mesmo motivo já são dado.",
+      "**Aí o ajuste é seu,** não do cliente."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/01/15/15/43/writing-3934298_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Corrija **uma coisa por vez**",
+     "faixas": [
+      "Ajuste oferta, prazo ou explicação.",
+      "Assim você sabe **o que funcionou.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/09/business-1850085_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Toda semana, **faça assim:**",
+     "itens": [
+      "**1.** Liste as vendas perdidas dos últimos 7 dias.",
+      "**2.** Agrupe pelo motivo mais citado.",
+      "**3.** Escolha um ajuste para testar na próxima venda."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/08/03/23/36/marketing-3582974_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual motivo **mais te faz perder?**",
+     "texto": "**Comenta aqui** e manda para quem vende com você.",
+     "img": "https://cdn.pixabay.com/photo/2017/04/19/13/03/coffee-2242213_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "finanças: separar o dinheiro do imposto",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 429)",
+   "legenda": "Nem todo dinheiro que entra na conta é seu.\n\nParte dele já tem destino: o imposto. Quem trata tudo como lucro gasta o que não podia e chega no vencimento sem caixa.\n\nSepare na hora que receber e pergunte ao contador o quanto vale para o seu regime.\n\nVocê separa o imposto na hora? Comenta sim ou não 👇\n\n#ViverEmpreender #financas #fluxodecaixa #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao lidar com impostos e 3 passos para criar um cofre do imposto.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Esse dinheiro **não é seu.** É do imposto.",
+     "faixas": [
+      "Faturou? Parte já tem dono.",
+      "**Separe antes de gastar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/01/18/00/money-256312_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Tratar tudo como **lucro**",
+     "faixas": [
+      "O saldo da conta inclui imposto a pagar.",
+      "Você **gasta o que não era seu.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/06/13/55/calculator-385506_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Pagar com o **caixa do mês**",
+     "faixas": [
+      "Vence a guia e o dinheiro já foi embora.",
+      "Vem o atraso, **a multa e os juros.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/07/08/54/money-2724241_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não saber **o seu regime**",
+     "faixas": [
+      "Cada regime cobra de um jeito.",
+      "**Pergunte ao contador** o que incide sobre você."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/30/07/56/clock-2696234_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Ignorar o imposto **no preço**",
+     "faixas": [
+      "Imposto é custo recorrente da venda.",
+      "Se não entra na conta, **a margem some.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/05/10/21/28/accounting-761599_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Crie o **cofre do imposto:**",
+     "itens": [
+      "**1.** Descubra com o contador quanto do faturamento vai para imposto.",
+      "**2.** A cada venda recebida, transfira essa parte para outra conta.",
+      "**3.** Só mexa nela para pagar a guia."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/03/11/03/chart-6765401_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você separa **o imposto?**",
+     "texto": "**Comenta sim ou não** e salva este post para o fim do mês.",
+     "img": "https://cdn.pixabay.com/photo/2020/08/25/18/28/workplace-5517744_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: lista de contatos própria",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 429)",
+   "legenda": "Seguidor vai e vem. Alcance cai sem aviso. A lista de clientes continua com você.\n\nAnote nome, WhatsApp e o que cada pessoa comprou (com autorização) e mande conteúdo útil de vez em quando.\n\nÉ simples, é seu e costuma render mais que esperar o algoritmo.\n\nQuantos contatos você tem hoje? Comenta o número 👇\n\n#ViverEmpreender #marketing #relacionamento #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 lições sobre construir uma lista própria de clientes e 3 passos para começar.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seguidor passa. **Contato fica.**",
+     "faixas": [
+      "Rede social muda a regra quando quer",
+      "**Sua lista de clientes é sua.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/04/27/03/51/technology-3353701_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 1",
+     "titulo": "Rede social é **terreno alugado**",
+     "faixas": [
+      "O alcance cai sem aviso prévio.",
+      "**Sua lista continua com você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/03/22/22/15/social-media-292988_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 2",
+     "titulo": "Registre **todo contato**",
+     "faixas": [
+      "Nome, WhatsApp e o que a pessoa comprou.",
+      "**Uma planilha simples** já resolve."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 3",
+     "titulo": "Fale com **quem já comprou**",
+     "faixas": [
+      "Cliente antigo conhece e confia em você.",
+      "**Reativar costuma custar menos.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/06/02/17/33/woman-4246954_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 4",
+     "titulo": "Não vire **spam**",
+     "faixas": [
+      "Mande o que é útil: dica, novidade, aviso.",
+      "**Menos mensagens, mais valor.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/09/02/03/26/iphone-5537230_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece **essa semana:**",
+     "itens": [
+      "**1.** Peça autorização para falar com o cliente no WhatsApp.",
+      "**2.** Anote tudo numa planilha única.",
+      "**3.** Mande uma mensagem útil por semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/04/25/22/28/despaired-2261021_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quantos contatos **você tem hoje?**",
+     "texto": "**Comenta o número** e salva para montar sua lista.",
+     "img": "https://cdn.pixabay.com/photo/2023/05/25/08/03/glass-facade-8016589_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
