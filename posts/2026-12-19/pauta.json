@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-19",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "vendas: tratar reclamação como oportunidade",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Cliente que reclama ainda está falando com você.\n\nO perigo é o que some em silêncio e conta a história para os outros.\n\nUma reclamação bem resolvida costuma gerar mais confiança do que uma compra que nunca teve problema.\n\nQual dessas atitudes você precisa melhorar? Comenta o número 👇\n\n#ViverEmpreender #vendas #atendimento #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao lidar com reclamação de cliente e 3 passos para transformar a reclamação em venda futura.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Reclamação é **presente.** Você trata como ataque?",
+     "faixas": [
+      "O cliente que reclama ainda quer ficar",
+      "**Quem some em silêncio já foi embora.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/26/07/45/stress-4156956_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Se **defender** antes de ouvir",
+     "faixas": [
+      "Explicar o motivo antes de entender o problema.",
+      "O cliente sente que **não foi escutado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/12/03/11/00/stress-3853148_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Demorar **para responder**",
+     "faixas": [
+      "Reclamação parada esfria e vira desconfiança.",
+      "**A rapidez já resolve metade** do problema."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/05/11/05/business-people-1572059_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Pedir desculpa **sem resolver**",
+     "faixas": [
+      "\"Sentimos muito\" sem ação soa como desculpa.",
+      "Diga **o que vai fazer e até quando.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/04/14/businessman-3087395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Não **registrar** a reclamação",
+     "faixas": [
+      "Mesmo problema, mesmo erro, de novo e de novo.",
+      "Anote: **reclamação repetida é falha de processo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/26/man-593333_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na próxima reclamação, **faça assim:**",
+     "itens": [
+      "**1.** Ouça até o fim e repita o problema em voz alta.",
+      "**2.** Combine a solução e o prazo na mesma conversa.",
+      "**3.** Volte depois e pergunte se ficou resolvido."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/09/17/yes-3100993_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual erro é **o seu?**",
+     "texto": "**Comenta o número** e salva para treinar quem atende seus clientes.",
+     "img": "https://cdn.pixabay.com/photo/2026/11/22/15/51/15-51-04-674_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "finanças: pagar primeiro a dívida mais cara",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Nem toda dívida pesa igual.\n\nCheque especial, rotativo do cartão e antecipação de recebíveis costumam ter os juros mais altos. Pagar o mínimo deles é alimentar um buraco.\n\nListe tudo o que você deve, ordene pela taxa e ataque a mais cara primeiro.\n\nVocê sabe a taxa da sua dívida mais cara? Conta aqui 👇\n\n#ViverEmpreender #financas #fluxodecaixa #empreendedorismo #gestaofinanceira",
+   "alt": "Carrossel sobre como organizar e quitar primeiro as dívidas mais caras da empresa, com 3 passos práticos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Qual dívida **mais custa** na sua empresa?",
+     "faixas": [
+      "Nem toda dívida pesa igual",
+      "**Pague primeiro a mais cara.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/15/17/38/piggy-bank-1595992_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Dívida não é **tudo igual**",
+     "faixas": [
+      "Juros de capital de giro e de cheque especial",
+      "**são mundos diferentes.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/28/17/58/calendar-3045826_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 1",
+     "titulo": "Você paga **só o mínimo**",
+     "faixas": [
+      "O mínimo mantém a dívida viva e crescendo.",
+      "**Juros sobre juros** comem sua margem."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/08/20/30/haruudu-planning-10563357_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 2",
+     "titulo": "Troca dívida **por outra pior**",
+     "faixas": [
+      "Cobrir buraco com o limite do cartão",
+      "vira **bola de neve em poucos meses.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/31/08/50/coins-1015125_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Veja o **custo real**",
+     "faixas": [
+      "Some juros, tarifas e taxas de cada dívida.",
+      "Ordene da **mais cara para a mais barata.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/15/09/27/calculator-1044173_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para sair do buraco, **faça assim:**",
+     "itens": [
+      "**1.** Liste todas as dívidas com taxa e prazo.",
+      "**2.** Pague o mínimo nas baratas, o máximo na cara.",
+      "**3.** Negocie troca por crédito mais barato."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/06/18/home-office-1867761_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual é **a mais cara?**",
+     "texto": "**Comenta** qual dívida pesa mais aí e salva este post para renegociar.",
+     "img": "https://cdn.pixabay.com/photo/2022/02/26/15/21/team-7035901_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "marketing: mostrar bastidores",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Quem compra de pequena empresa compra de gente.\n\nMostrar como o produto é feito, os erros que você corrige e o dia a dia do time cria algo que anúncio nenhum cria: confiança.\n\nNão precisa de produção cara. Precisa de verdade e constância.\n\nO que da sua rotina você poderia mostrar esta semana? Comenta 👇\n\n#ViverEmpreender #marketing #conteudo #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel explicando por que mostrar os bastidores do negócio gera confiança e como começar com 3 passos simples.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu cliente **nunca viu** como você trabalha.",
+     "faixas": [
+      "E é isso que faz confiar",
+      "**Mostre os bastidores.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/25/10/47/marketing-strategies-3105875_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "POR QUE FUNCIONA",
+     "titulo": "Gente **compra de gente**",
+     "faixas": [
+      "Rosto e rotina reais valem mais que slogan.",
+      "**Confiança vem da transparência.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/03/26/04/30/influencer-4081842_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "IDEIA 1",
+     "titulo": "O **processo** por trás",
+     "faixas": [
+      "Como o produto nasce ou o serviço é entregue.",
+      "Mostre o cuidado que **ninguém vê.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/10/21/49/blogger-2838945_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "IDEIA 2",
+     "titulo": "Os **erros** e a correção",
+     "faixas": [
+      "Contar o que deu errado e como resolveu",
+      "**vira prova de seriedade.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/17/14/43/camera-5055461_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "IDEIA 3",
+     "titulo": "O **time** em ação",
+     "faixas": [
+      "Apresente quem atende, produz e entrega.",
+      "Cliente cria vínculo com **pessoas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/08/07/27/07-27-28-778_1280.png"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Grave 3 momentos simples do seu dia.",
+      "**2.** Conte a história por trás de cada um.",
+      "**3.** Poste sempre no mesmo dia e horário."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/02/03/09/51/geralt-bulletin-board-3127287_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "O que você **mostraria?**",
+     "texto": "**Comenta** uma cena da sua rotina e compartilha com quem vende como você.",
+     "img": "https://cdn.pixabay.com/photo/2017/09/16/17/42/business-woman-2756210_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "gestão: estoque parado é dinheiro parado",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Estoque parado não é patrimônio. É dinheiro que deixou de girar.\n\nCada produto na prateleira há meses ocupa espaço, pode perder valor e tira recurso de algo que venderia.\n\nDê saída ao que encalhou e compre menos, com mais frequência.\n\nQuanto do seu caixa está parado em estoque? Comenta 👇\n\n#ViverEmpreender #gestao #estoque #fluxodecaixa #empreendedorismo",
+   "alt": "Carrossel sobre os riscos do estoque parado e 3 passos para liberar caixa girando melhor os produtos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu estoque é **patrimônio** ou caixa parado?",
+     "faixas": [
+      "Produto na prateleira não paga conta",
+      "**Só vendido vira dinheiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/07/18/15/37/15-37-54-811_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Produto **encalhado**",
+     "faixas": [
+      "O que não vende há meses só ocupa espaço.",
+      "E **perde valor** a cada mês."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/07/bricks-2181920_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Compra **por impulso**",
+     "faixas": [
+      "\"Estava barato\" não é critério de compra.",
+      "**Compre pelo giro,** não pelo desconto."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/15/17/40/executive-532448_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Não sabe **o que gira**",
+     "faixas": [
+      "Sem controle, você repõe o que sobra",
+      "e **falta o que vende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Dê **saída** ao parado",
+     "faixas": [
+      "Combo, promoção e brinde liberam caixa.",
+      "Melhor **recuperar custo** do que acumular."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/04/10/05/checklist-2470549_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para liberar caixa, **faça assim:**",
+     "itens": [
+      "**1.** Liste o que não vende há 90 dias.",
+      "**2.** Crie uma oferta só para esses itens.",
+      "**3.** Compre só o que girou no último mês."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/42/chess-1080533_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quanto está **parado aí?**",
+     "texto": "**Comenta** o que encalhou e salva para fazer o levantamento do estoque.",
+     "img": "https://cdn.pixabay.com/photo/2019/12/17/17/09/woman-4702060_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
