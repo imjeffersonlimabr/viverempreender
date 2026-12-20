@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-20",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "finanças: prazo de receber e de pagar descasados",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Muita empresa lucra no papel e fica sem dinheiro no dia 5.\n\nNão é falta de venda. É prazo: você paga o fornecedor em 15 dias e recebe do cliente em 45.\n\nA diferença sai do seu bolso, todo mês, sem você perceber.\n\nQual desses erros acontece aí? Comenta o número 👇\n\n#ViverEmpreender #financas #fluxodecaixa #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros de prazo entre pagar e receber que deixam a empresa sem caixa e 3 passos para corrigir.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Vendeu bem e **ficou sem caixa?**",
+     "faixas": [
+      "A venda entrou, mas o dinheiro não",
+      "**O prazo é o vilão silencioso.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/05/20/00/accountant-1238598_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Pagar em 15 dias, **receber em 45**",
+     "faixas": [
+      "Você financia o cliente com o seu caixa.",
+      "Cada dia de diferença **custa dinheiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Dar prazo **sem cobrar por ele**",
+     "faixas": [
+      "Parcelar sem juros não é de graça.",
+      "Alguém paga: **e geralmente é você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/02/09/27/income-tax-4097292_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Não saber **quando o dinheiro entra**",
+     "faixas": [
+      "Olhar só o saldo de hoje engana.",
+      "Liste **o que entra e sai** em cada semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/05/12/07/dollars-6771227_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Não negociar **com o fornecedor**",
+     "faixas": [
+      "Muito fornecedor aceita mais prazo se você pedir.",
+      "Quem não pergunta **paga mais cedo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/09/01/17/07/calculator-178127_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Anote o prazo médio que você paga e o que recebe.",
+      "**2.** Peça 15 dias a mais para um fornecedor grande.",
+      "**3.** Ofereça desconto para o cliente pagar à vista."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/23/10/10/dollars-499481_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual erro é **o seu?**",
+     "texto": "**Comenta o número** e salva para rever seus prazos antes do fim do mês.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849821_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: oferecer três opções de pacote",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Quando o cliente tem uma só opção, a decisão é \"sim ou não\".\n\nCom três opções, a pergunta muda para \"qual delas?\".\n\nÉ uma forma simples de vender mais sem baixar preço e sem pressionar ninguém.\n\nVocê já oferece mais de uma opção? Conta nos comentários 👇\n\n#ViverEmpreender #vendas #precificacao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros de quem apresenta uma única opção ao cliente e 3 passos para montar três pacotes.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Uma opção só? **Você convida o \"não\".**",
+     "faixas": [
+      "Quem tem uma oferta decide sim ou não",
+      "**Com três, escolhe qual.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/11/laptops-593296_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Mostrar **uma única oferta**",
+     "faixas": [
+      "O cliente só compara com \"não comprar\".",
+      "Dê **um caminho para escolher.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/07/16/07/shopping-879498_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Opções **muito parecidas**",
+     "faixas": [
+      "Se ninguém vê a diferença, escolhe a mais barata.",
+      "Cada pacote precisa de **um motivo claro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Esconder **a opção do meio**",
+     "faixas": [
+      "Costuma ser a mais equilibrada para o cliente.",
+      "Mostre **o que ele ganha** a mais nela."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/15/40/clothes-1839935_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Montar pelo **seu custo**",
+     "faixas": [
+      "O cliente compara resultado, não planilha.",
+      "Pense em **para quem** cada pacote serve."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/21/57/apparel-1850804_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na próxima proposta, **faça assim:**",
+     "itens": [
+      "**1.** Monte três pacotes: básico, completo e premium.",
+      "**2.** Diga em uma frase para quem é cada um.",
+      "**3.** Pergunte: qual combina mais com você?"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/13/04/30/thecrmagency-start-up-10170982_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual você **vai testar?**",
+     "texto": "**Comenta o número** e manda para quem manda proposta aí.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/11/21/27/desk-3076954_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "pessoas: treinar antes de cobrar",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "\"Ele não se esforça\" muitas vezes quer dizer \"ninguém ensinou direito\".\n\nCobrar resultado sem treinar é frustrante para os dois lados.\n\nTreinar não precisa ser curso caro: é mostrar o jeito certo, acompanhar e corrigir cedo.\n\nQual desses erros você precisa corrigir? Comenta o número 👇\n\n#ViverEmpreender #pessoas #lideranca #gestao #empreendedorismo",
+   "alt": "Carrossel com 4 erros de quem cobra resultado sem treinar a equipe e 3 passos para treinar melhor.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você cobra resultado **sem ter treinado?**",
+     "faixas": [
+      "Cobrar sem ensinar gera medo",
+      "**Ensinar primeiro gera resultado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/02/03/17/38/coffee-break-1177540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Achar que **\"é óbvio\"**",
+     "faixas": [
+      "O que é óbvio para você não é para quem chegou ontem.",
+      "**Escreva o passo a passo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/27/10/58/expert-5442081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Explicar **uma vez só**",
+     "faixas": [
+      "Ninguém aprende tudo na primeira conversa.",
+      "Combine **uma revisão curta** depois."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/02/26/15/21/team-7035901_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Corrigir **só no erro grande**",
+     "faixas": [
+      "Pequenos desvios viram hábito.",
+      "**Corrija cedo,** com calma e exemplo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/12/10/45/man-597178_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Treinar **sem acompanhar**",
+     "faixas": [
+      "Sem retorno, o aprendizado se perde.",
+      "Olhe o trabalho **nas primeiras semanas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/15/01/17/stickies-2852375_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Com quem entrou agora, **faça assim:**",
+     "itens": [
+      "**1.** Mostre uma vez fazendo, e deixe a pessoa fazer.",
+      "**2.** Marque 15 minutos de retorno na semana.",
+      "**3.** Só cobre o que você já ensinou."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/10/14/08/35/woman-7520773_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual erro é **o seu?**",
+     "texto": "**Comenta o número** e manda para quem lidera um time aí.",
+     "img": "https://cdn.pixabay.com/photo/2020/04/01/12/46/city-4991094_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: dominar um canal antes de abrir outros",
+   "inspiracao": "banco de temas (G4 inacessível)",
+   "legenda": "Estar em cinco redes de qualquer jeito dá menos resultado do que estar em uma, bem feita.\n\nEscolha onde seu cliente realmente está, seja constante por 90 dias e só depois abra outro canal.\n\nFoco também é estratégia de marketing.\n\nEm qual canal você está mais forte hoje? Comenta 👇\n\n#ViverEmpreender #marketing #conteudo #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros de quem tenta estar em todos os canais e 3 passos para focar em um só.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Em 5 redes, **mas bom em nenhuma?**",
+     "faixas": [
+      "Espalhar energia enfraquece o resultado",
+      "**Foco em um canal vence.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/25/10/47/marketing-strategies-3105875_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Estar **em todo lugar**",
+     "faixas": [
+      "Cada canal pede tempo e jeito próprios.",
+      "Sem tempo, o **padrão cai** em todos."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/05/10/27/iphone-410311_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Escolher pelo **que está na moda**",
+     "faixas": [
+      "O canal certo é onde seu cliente está.",
+      "Pergunte a **cinco clientes** onde te acham."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/10/09/08/32/digital-marketing-1725340_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Desistir **em poucas semanas**",
+     "faixas": [
+      "Constância costuma pesar mais que um post perfeito.",
+      "**Dê 90 dias** antes de decidir."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/27/electronics-1868708_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Não **medir** nada",
+     "faixas": [
+      "Sem número, tudo vira sensação.",
+      "Olhe **contatos e vendas,** não só curtidas."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/07/23/11/search-engine-optimization-4111000_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para começar, **faça assim:**",
+     "itens": [
+      "**1.** Escolha um único canal onde seu cliente está.",
+      "**2.** Defina uma rotina que você consegue manter.",
+      "**3.** Revise em 90 dias antes de abrir outro."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/05/24/20/00/mockup-5215946_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual é **o seu canal?**",
+     "texto": "**Comenta qual** e salva para rever seu plano de marketing.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/08/office-620817_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
