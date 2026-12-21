@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-21",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "vendas: follow-up consistente",
+   "inspiracao": "banco de temas",
+   "legenda": "A maioria das vendas não fecha no primeiro contato.\n\nFecha quando alguém volta a falar com o cliente, com jeito e com um motivo. Quem some depois do primeiro \"vou pensar\" deixa o dinheiro para o concorrente que ligou de novo.\n\nFollow-up não é insistir. É ajudar o cliente a decidir.\n\nQuantas vezes você volta a falar com um cliente antes de desistir? Conta nos comentários 👇\n\n#ViverEmpreender #vendas #followup #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 sinais de que você desiste cedo demais das vendas e 3 passos para fazer follow-up sem ser chato.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você desiste do cliente **cedo demais?**",
+     "faixas": [
+      "A venda costuma fechar no 3º ou 4º contato",
+      "e **a maioria para no primeiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/02/06/19/37/cash-register-78741_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Você manda **um recado só**",
+     "faixas": [
+      "Mandou o orçamento e esperou.",
+      "Silêncio não é \"não\". É **falta de lembrete.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/15/05/25/boutique-6796399_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Seu follow-up é **\"e aí, fechou?\"**",
+     "faixas": [
+      "Cobrar não ajuda o cliente a decidir.",
+      "Volte com **algo novo e útil.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/04/27/03/51/technology-3353701_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Você não anota **o próximo passo**",
+     "faixas": [
+      "Sem data marcada, o contato esfria.",
+      "**Quem não agenda, esquece.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/18/17/52/calendar-1990453_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Você presume **que ele perdeu o interesse**",
+     "faixas": [
+      "Muita gente só está ocupada.",
+      "Uma mensagem curta **reabre a conversa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/11/chairs-2181960_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para fazer follow-up **sem ser chato:**",
+     "itens": [
+      "**1.** Combine a data do próximo contato antes de desligar.",
+      "**2.** A cada retorno, traga algo novo: caso, dado ou dúvida resolvida.",
+      "**3.** Faça até 4 tentativas. Depois, encerre com educação."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/04/05/11/40/chess-316657_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quantos **retornos você dá?**",
+     "texto": "**Comenta o seu número** e salva este post para montar sua rotina de follow-up.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/11/11/15/workplace-2303851_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "finanças: pró-labore",
+   "inspiracao": "banco de temas",
+   "legenda": "Muito dono de empresa pequena tira dinheiro do caixa conforme a necessidade. Aí não sabe se a empresa dá lucro ou se está só pagando as contas dele.\n\nPró-labore é o seu salário: um valor combinado, que cabe no negócio e sai todo mês na mesma data.\n\nO que sobra depois disso é lucro, e é ele que mostra a saúde da empresa.\n\nVocê tem um pró-labore definido? Responde aqui 👇\n\n#ViverEmpreender #financas #prolabore #empreendedorismo #gestaofinanceira",
+   "alt": "Carrossel explicando por que o dono deve definir um pró-labore e como separar o salário do lucro da empresa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você paga **a empresa ou ela paga você?**",
+     "faixas": [
+      "Sem pró-labore, o caixa vira carteira",
+      "e **você perde o controle do lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/09/20/18/31/coins-948603_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "A MISTURA",
+     "titulo": "Tirar dinheiro **sem regra**",
+     "faixas": [
+      "Hoje 500, amanhã 2 mil, depois o cartão.",
+      "Ninguém sabe **quanto a empresa realmente rende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/08/09/14/25/business-5475664_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "O PROBLEMA",
+     "titulo": "Sem salário, **não há lucro visível**",
+     "faixas": [
+      "Se tudo que entra é seu, nada sobra.",
+      "Lucro só existe **depois do seu pagamento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/06/04/17/money-1885540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "A REGRA",
+     "titulo": "Pró-labore **é um custo da empresa**",
+     "faixas": [
+      "Entra na conta como qualquer despesa fixa.",
+      "Se não cabe, **o negócio precisa melhorar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/11/office-594132_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Previsível **vale mais que alto**",
+     "faixas": [
+      "Um valor certo permite planejar sua vida.",
+      "Quando a empresa crescer, **você reajusta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/29/10/24/10-24-18-172_1280.png"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para definir o seu, **faça assim:**",
+     "itens": [
+      "**1.** Some suas despesas pessoais fixas do mês.",
+      "**2.** Veja o que a empresa aguenta pagar sem apertar o caixa.",
+      "**3.** Transfira o mesmo valor, na mesma data, todo mês."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/06/13/55/calculator-385506_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você tem **pró-labore?**",
+     "texto": "**Responde sim ou não** nos comentários e salva para acertar suas contas.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/07/06/laptop-3087585_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "marketing: conteúdo que ensina e vende",
+   "inspiracao": "banco de temas",
+   "legenda": "Conteúdo que vende não grita \"compre\". Ele resolve um pedacinho do problema do cliente.\n\nQuando você ensina um passo de graça, ele entende que você sabe o que faz. Na hora de contratar, ele lembra de quem o ajudou.\n\nEnsinar um passo por post, de forma simples, vale mais do que dez promoções.\n\nQual dúvida seus clientes mais repetem? Conta aqui 👇\n\n#ViverEmpreender #marketing #conteudo #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel mostrando como criar conteúdo que ensina um passo do problema do cliente e gera confiança para vender.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu conteúdo **ensina ou só pede?**",
+     "faixas": [
+      "Post que só vende cansa quem segue",
+      "e **post que ajuda constrói confiança.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/02/21/17/00/freelance-6037031_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PASSO 1",
+     "titulo": "Ache a **dúvida que se repete**",
+     "faixas": [
+      "Que pergunta o cliente faz antes de comprar?",
+      "Cada dúvida é **um post pronto.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 2",
+     "titulo": "Ensine **um passo só**",
+     "faixas": [
+      "Tentar explicar tudo confunde.",
+      "Um passo claro **vira ação.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/40/strategy-1080527_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PASSO 3",
+     "titulo": "Mostre **um exemplo real**",
+     "faixas": [
+      "Antes e depois do seu cliente ou do seu negócio.",
+      "Prática **convence mais que teoria.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/11/02/06/37/beautiful-2910260_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 4",
+     "titulo": "Feche com **um convite simples**",
+     "faixas": [
+      "\"Quer ajuda com isso? Me chama.\"",
+      "Sem pressão, **sem grito de promoção.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/30/18/38/shopping-mall-509536_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na sua próxima semana, **faça assim:**",
+     "itens": [
+      "**1.** Liste as 3 dúvidas que mais aparecem no atendimento.",
+      "**2.** Transforme cada uma em um post de um passo só.",
+      "**3.** Termine com um convite para conversar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/06/02/17/33/woman-4246954_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **dúvida se repete?**",
+     "texto": "**Conta nos comentários** e salva este post para planejar seus conteúdos.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/17/buildings-1850129_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "liderança: dono que é gargalo, decisões que só você toma",
+   "inspiracao": "banco de temas",
+   "legenda": "Se toda decisão passa por você, a empresa só anda na velocidade da sua agenda.\n\nO gargalo não é a equipe lenta. É a regra que nunca foi dita: o que cada pessoa pode decidir sozinha.\n\nDefinir limites claros libera o seu tempo e faz o time crescer.\n\nQual decisão você ainda toma e poderia passar para alguém? Comenta 👇\n\n#ViverEmpreender #lideranca #gestao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre como o dono vira gargalo da empresa e como definir limites de decisão para a equipe.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sua empresa **espera por você?**",
+     "faixas": [
+      "Se tudo precisa da sua aprovação",
+      "**o gargalo é o dono.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/19/18/46/company-5064997_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Seu **celular não para**",
+     "faixas": [
+      "Dúvida simples vira mensagem para você.",
+      "Equipe sem regra **pergunta tudo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/02/00/49/people-2569234_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Nada anda **nas suas férias**",
+     "faixas": [
+      "Se a empresa para quando você sai,",
+      "ela **depende de você, não de processo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/28/17/58/calendar-3045826_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Você refaz **o que o time entregou**",
+     "faixas": [
+      "Corrigir sempre ensina o time a não decidir.",
+      "**Quem não decide, não aprende.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/12/08/21/25/innovation-561388_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "A equipe **traz problema, não solução**",
+     "faixas": [
+      "Quando o dono resolve tudo,",
+      "o time **aprende a só perguntar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/02/26/15/21/team-7035901_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para destravar, **faça assim:**",
+     "itens": [
+      "**1.** Liste as decisões que só você toma hoje.",
+      "**2.** Defina um limite: até R$ X, a equipe decide sozinha.",
+      "**3.** Peça que traga sempre a dúvida com uma sugestão."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/09/14/14/31/feedback-3677258_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "O que **você pode passar?**",
+     "texto": "**Comenta uma decisão** que você vai delegar e salva este post.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849825_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
