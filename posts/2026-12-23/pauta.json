@@ -1,0 +1,285 @@
+{
+ "data": "2026-12-23",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "finanças: olhar o resultado do mês em uma página",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 302)",
+   "legenda": "Muito dono sabe quanto entrou na conta, mas não sabe quanto sobrou de verdade.\n\nUma página por mês, com o que você vendeu, o que gastou e o que ficou, já muda suas decisões. Não precisa ser contador para começar.\n\nHoje você sabe quanto sobrou no mês passado? Conta nos comentários 👇\n\n#ViverEmpreender #financas #gestaofinanceira #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 sinais de que o dono não conhece o resultado do mês e 3 passos para montar um resumo simples.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você sabe quanto **sobrou** no mês?",
+     "faixas": [
+      "Saldo na conta não é resultado.",
+      "**Uma página resolve.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/15/09/27/calculator-1044173_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Só olha **o saldo**",
+     "faixas": [
+      "Dinheiro na conta pode ser de fornecedor.",
+      "Saldo mostra o hoje, **não o mês.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/31/08/50/coins-1015125_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Mistura **pessoal e empresa**",
+     "faixas": [
+      "Sem separar, o número não diz a verdade.",
+      "Resultado limpo exige **conta separada.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/15/17/38/piggy-bank-1595992_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Fecha o mês **só de cabeça**",
+     "faixas": [
+      "Memória esquece o que foi gasto.",
+      "O que não está no papel **não existe.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/05/20/00/accountant-1238598_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Todo mês, **faça assim:**",
+     "itens": [
+      "**1.** Some tudo o que vendeu no mês.",
+      "**2.** Subtraia todos os custos e despesas.",
+      "**3.** Compare com o mês passado e anote o porquê."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/02/09/27/income-tax-4097292_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quanto **sobrou** no seu mês?",
+     "texto": "**Conta nos comentários** e salve pra fechar o mês com calma.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/08/41/apple-1868496_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: proposta com prazo de validade",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 302)",
+   "legenda": "Proposta sem prazo vira pasta esquecida no e-mail do cliente.\n\nQuando existe data de validade, o cliente decide. E decidir, mesmo dizendo não, é melhor do que esperar para sempre.\n\nVocê coloca prazo nas suas propostas? Responde aqui 👇\n\n#ViverEmpreender #vendas #propostacomercial #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 erros em propostas comerciais e 3 passos para fechar mais rápido.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Sua proposta **tem data** para vencer?",
+     "faixas": [
+      "Sem prazo, o cliente deixa pra depois.",
+      "**E o depois nunca chega.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/25/11/49/stairs-906720_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Enviar **e esperar**",
+     "faixas": [
+      "Mandar o PDF e torcer não é follow-up.",
+      "Combine **a data da resposta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/05/05/18/58/girl-4181395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Proposta **sem prazo**",
+     "faixas": [
+      "Sem data, não existe urgência.",
+      "Valide por **7 a 15 dias.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/07/04/19/51/cash-3516803_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Proposta **longa demais**",
+     "faixas": [
+      "Quem decide quer ver valor e próximo passo.",
+      "Cabe em **uma ou duas páginas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/07/bricks-2181920_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na próxima proposta, **faça assim:**",
+     "itens": [
+      "**1.** Mostre o resultado que o cliente vai ter.",
+      "**2.** Coloque a data de validade no topo.",
+      "**3.** Marque uma conversa para tirar dúvidas."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/07/18/15/37/15-37-54-811_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você usa **prazo** na proposta?",
+     "texto": "**Responde aqui** e manda pra quem cuida das vendas.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/09/office-620822_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "pessoas: teste prático antes de contratar",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 302)",
+   "legenda": "Currículo bonito e boa conversa não mostram como a pessoa trabalha.\n\nUm teste curto, parecido com o trabalho real, mostra muito mais do que a entrevista sozinha. E ajuda o candidato a entender o que vai fazer.\n\nVocê já usou teste prático para contratar? Conta aqui 👇\n\n#ViverEmpreender #contratacao #gestaodepessoas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 limites da entrevista tradicional e 3 passos para aplicar um teste prático.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você contrata pela **conversa** ou pelo **trabalho?**",
+     "faixas": [
+      "Boa entrevista não é boa entrega.",
+      "**Teste antes de decidir.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/05/09/31/erwinbosman-job-interview-10559064_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIMITE 1",
+     "titulo": "Quem fala bem **nem sempre faz bem**",
+     "faixas": [
+      "A entrevista mede conversa, não entrega.",
+      "Peça **uma tarefa real.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/27/11/22/business-deal-7954355_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIMITE 2",
+     "titulo": "Currículo **conta o passado**",
+     "faixas": [
+      "Ele diz onde a pessoa esteve.",
+      "O teste mostra **como ela pensa hoje.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/17/10/05/job-2860035_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIMITE 3",
+     "titulo": "Sem teste, você **adivinha**",
+     "faixas": [
+      "Contratar no escuro custa meses de prejuízo.",
+      "Duas horas de teste **poupam meses.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/11/09/59/09-59-08-166_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de contratar, **faça assim:**",
+     "itens": [
+      "**1.** Crie uma tarefa de 1 a 2 horas, parecida com o dia a dia.",
+      "**2.** Use o mesmo teste para todos os candidatos.",
+      "**3.** Dê retorno, mesmo para quem não foi escolhido."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/21/12/08/consulting-3031678_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você já usou **teste prático?**",
+     "texto": "**Conta nos comentários** e compartilhe com quem está contratando.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/08/office-620817_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "gestão: uma hora por semana para planejar",
+   "inspiracao": "banco de temas (G4 inacessível: HTTP 302)",
+   "legenda": "Dono que só apaga incêndio nunca sobra para planejar.\n\nUma hora fixa por semana, com a agenda bloqueada, para olhar números, definir prioridades e decidir o que vem. É pouco tempo e muda a semana inteira.\n\nQual dia e horário você reservaria? Escreve aqui 👇\n\n#ViverEmpreender #gestao #planejamento #produtividade #pequenasempresas",
+   "alt": "Carrossel com 3 motivos para reservar uma hora semanal de planejamento e 3 passos para começar.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você tem **uma hora** para pensar na empresa?",
+     "faixas": [
+      "Quem só reage vive apagando incêndio.",
+      "**Planejar também é trabalho.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/25/22/52/control-427510_1280.png"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "MOTIVO 1",
+     "titulo": "Sem hora, **não acontece**",
+     "faixas": [
+      "O urgente sempre ocupa o espaço.",
+      "Bloqueie **na agenda, como reunião.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/42/chess-1080533_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "MOTIVO 2",
+     "titulo": "Os números **mostram o caminho**",
+     "faixas": [
+      "Olhar vendas e caixa toda semana evita susto.",
+      "Problema visto cedo **custa menos.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/02/03/09/51/geralt-bulletin-board-3127287_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "MOTIVO 3",
+     "titulo": "Prioridade **vira decisão**",
+     "faixas": [
+      "Escolher 3 coisas faz o time andar junto.",
+      "O resto **espera sua vez.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/04/14/businessman-3087395_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na próxima segunda, **faça assim:**",
+     "itens": [
+      "**1.** Bloqueie 1 hora fixa na agenda.",
+      "**2.** Olhe vendas, caixa e pendências.",
+      "**3.** Defina as 3 prioridades da semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/26/man-593333_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **horário** você reservaria?",
+     "texto": "**Escreve nos comentários** e salve pra começar na segunda.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/12/08/29/coffee-2306471_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
