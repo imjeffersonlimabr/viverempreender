@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-24",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "finanças: antecipar recebíveis só como último recurso",
+   "inspiracao": "banco de temas",
+   "legenda": "Antecipar recebível resolve o caixa de hoje e come o lucro de amanhã.\n\nO desconto parece pequeno, mas se repete todo mês e vira um custo fixo escondido.\n\nO caminho é prever o buraco antes dele aparecer e usar a antecipação só como exceção.\n\nVocê já antecipou recebíveis? Conta nos comentários 👇\n\n#ViverEmpreender #fluxodecaixa #financas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre os riscos de antecipar recebíveis e 3 passos para evitar depender disso.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Antecipar recebível **virou rotina?**",
+     "faixas": [
+      "Você paga para receber o que já é seu",
+      "**e o lucro vai embora.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/09/01/17/07/calculator-178127_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "O desconto **parece pequeno**",
+     "faixas": [
+      "Uma taxa de poucos por cento ao mês.",
+      "Repetida todo mês, **vira um custo fixo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/05/12/07/dollars-6771227_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 1",
+     "titulo": "O caixa sempre **fecha apertado**",
+     "faixas": [
+      "Você paga a conta antes de o cliente pagar.",
+      "O problema é **prazo, não faturamento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/23/10/10/dollars-499481_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 2",
+     "titulo": "Você não sabe **quanto já pagou**",
+     "faixas": [
+      "Ninguém soma as taxas do ano.",
+      "O que não se mede **se esconde na margem.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Antecipar é **exceção, não plano**",
+     "faixas": [
+      "Use quando a oportunidade vale mais que a taxa.",
+      "Nunca para **tapar buraco recorrente.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/06/13/55/calculator-385506_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para não depender, **faça assim:**",
+     "itens": [
+      "**1.** Projete o caixa das próximas 8 semanas.",
+      "**2.** Negocie prazo menor com quem deve a você.",
+      "**3.** Some o que pagou de taxa nos últimos 12 meses."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/04/10/05/checklist-2470549_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você **já antecipou?**",
+     "texto": "**Conta nos comentários** e salva este post para olhar o caixa com calma.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/03/39/handshake-3100563_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: reativar clientes inativos",
+   "inspiracao": "banco de temas",
+   "legenda": "Conquistar cliente novo custa caro. Reativar quem já comprou, nem tanto.\n\nA lista de ex-clientes é a base mais barata que você tem, e quase ninguém olha para ela.\n\nUma mensagem simples, sem desconto desesperado, já reabre muita conversa.\n\nQuando foi a última vez que você chamou um ex-cliente? Comenta aí 👇\n\n#ViverEmpreender #vendas #posvenda #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre reativar clientes inativos com 3 passos práticos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seus melhores clientes **já te conhecem.**",
+     "faixas": [
+      "Você corre atrás de gente nova",
+      "**e esquece quem já comprou.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/21/57/apparel-1850804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Cliente novo **custa mais**",
+     "faixas": [
+      "Anúncio, tempo e confiança do zero.",
+      "Quem já comprou **já passou dessa etapa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/15/40/clothes-1839935_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 1",
+     "titulo": "Nunca olhar **a lista antiga**",
+     "faixas": [
+      "Planilha parada há meses, sem contato.",
+      "Cada nome ali é **uma venda em potencial.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 2",
+     "titulo": "Voltar só **com desconto**",
+     "faixas": [
+      "Desconto ensina o cliente a esperar.",
+      "Traga **um motivo, não só um preço.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/13/04/30/thecrmagency-start-up-10170982_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Perguntar **antes de vender**",
+     "faixas": [
+      "\"Como foi sua experiência com a gente?\"",
+      "Quem se sente ouvido **volta a comprar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/11/laptops-593296_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Separe 20 clientes que sumiram há 3 meses ou mais.",
+      "**2.** Mande uma mensagem pessoal, sem texto pronto.",
+      "**3.** Registre as respostas e volte a falar com quem pediu."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/10/23/14/55/woman-5679001_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quem você **vai chamar hoje?**",
+     "texto": "**Comenta o nome do segmento** do seu ex-cliente e compartilha com quem vende.",
+     "img": "https://cdn.pixabay.com/photo/2017/04/19/13/03/coffee-2242213_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "gestão: o que parar de fazer",
+   "inspiracao": "banco de temas",
+   "legenda": "Toda empresa pequena tenta fazer coisa demais.\n\nProduto que não dá lucro, cliente que só dá trabalho, tarefa que ninguém pediu: tudo isso consome o tempo que falta para o que importa.\n\nCrescer também é saber o que cortar.\n\nO que você precisa parar de fazer em 2027? Comenta 👇\n\n#ViverEmpreender #gestao #foco #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre o que parar de fazer na empresa e 3 passos para cortar o que não dá resultado.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "E se o problema **for fazer demais?**",
+     "faixas": [
+      "Sua empresa não precisa de mais tarefas",
+      "**precisa de menos.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/23/09/17/yes-3100993_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Tudo parece **importante**",
+     "faixas": [
+      "Cada coisa nova tem um motivo bom.",
+      "Juntas, elas **tiram o foco do principal.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/08/20/30/haruudu-planning-10563357_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 1",
+     "titulo": "Produto que **não dá lucro**",
+     "faixas": [
+      "Ocupa estoque, tempo e atenção.",
+      "Confira a margem **antes de manter.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/10/21/49/blogger-2838945_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 2",
+     "titulo": "Cliente que **só dá trabalho**",
+     "faixas": [
+      "Paga pouco, cobra muito, atrasa sempre.",
+      "Ele custa **mais do que parece.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/06/18/home-office-1867761_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 3",
+     "titulo": "Tarefa que **ninguém questiona**",
+     "faixas": [
+      "\"Sempre fizemos assim\" não é motivo.",
+      "Pergunte quem **se prejudica se parar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/04/05/11/40/chess-316657_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de 2027, **faça assim:**",
+     "itens": [
+      "**1.** Liste tudo o que a empresa faz hoje.",
+      "**2.** Marque o que traz lucro ou cliente de verdade.",
+      "**3.** Escolha 1 coisa para parar já na primeira semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/28/07/16/man-7956041_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "O que você **vai cortar?**",
+     "texto": "**Comenta o que você vai parar** e salva para revisar no começo do ano.",
+     "img": "https://cdn.pixabay.com/photo/2020/08/25/18/28/workplace-5517744_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: avaliações no Google",
+   "inspiracao": "banco de temas",
+   "legenda": "Antes de ligar ou visitar, o cliente pesquisa você no Google.\n\nE o que ele lê ali pesa mais do que qualquer anúncio.\n\nPedir avaliação é simples, não custa nada e vira vendas todos os meses.\n\nSua empresa tem avaliações recentes? Comenta se já pediu 👇\n\n#ViverEmpreender #marketing #googlemeunegocio #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre como avaliações no Google ajudam a vender e 3 passos para conseguir mais.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "O cliente te **pesquisa antes de comprar.**",
+     "faixas": [
+      "E o que ele lê no Google",
+      "**decide a venda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/03/26/04/30/influencer-4081842_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Antes do contato, **vem a busca**",
+     "faixas": [
+      "Muita gente confere a nota da empresa primeiro.",
+      "Sem avaliação, **você parece arriscado.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/17/14/43/camera-5055461_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 1",
+     "titulo": "Esperar **o cliente lembrar**",
+     "faixas": [
+      "Quem gostou raramente avalia sozinho.",
+      "Quem reclamou **costuma ser o primeiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/10/09/08/32/digital-marketing-1725340_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 2",
+     "titulo": "Ignorar **as respostas**",
+     "faixas": [
+      "Avaliação sem resposta parece abandono.",
+      "Responder bem **mostra que alguém cuida.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/07/23/11/search-engine-optimization-4111000_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Pedir **na hora certa**",
+     "faixas": [
+      "Logo depois da entrega, com o cliente satisfeito.",
+      "O pedido certo **vale mais que mil posts.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/27/electronics-1868708_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Crie o link direto de avaliação do seu perfil.",
+      "**2.** Mande para os 10 últimos clientes satisfeitos.",
+      "**3.** Responda cada avaliação em até 2 dias."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/02/16/08/07/design-8576920_1280.png"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você **já pediu avaliação?**",
+     "texto": "**Comenta sim ou não** e compartilha com quem tem negócio local.",
+     "img": "https://cdn.pixabay.com/photo/2023/05/25/08/03/glass-facade-8016589_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
