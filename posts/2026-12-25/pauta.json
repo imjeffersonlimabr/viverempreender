@@ -1,0 +1,296 @@
+{
+ "data": "2026-12-25",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "finanças: despesas recorrentes que crescem sem você notar",
+   "inspiracao": "banco de temas",
+   "legenda": "Nenhuma despesa pequena derruba uma empresa sozinha.\n\nO problema é a soma: assinatura esquecida, serviço que ninguém usa, contrato que renovou sozinho.\n\nUma vez por trimestre, abra o extrato e pergunte de cada gasto fixo: se não existisse hoje, eu contrataria?\n\nQual gasto você descobriu que nem usava? Conta nos comentários 👇\n\n#ViverEmpreender #financas #gestaofinanceira #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre despesas fixas esquecidas que drenam o caixa e 3 passos para revisar os gastos.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Quanto você paga todo mês **sem usar?**",
+     "faixas": [
+      "Assinatura, taxa, contrato renovado",
+      "**Pouco a pouco, o caixa vaza.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/09/20/18/31/coins-948603_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Ninguém sabe **quanto é o total**",
+     "faixas": [
+      "Cada gasto é pequeno, então ninguém soma.",
+      "Some tudo: o número **costuma assustar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/08/09/14/25/business-5475664_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Contrato que **renova sozinho**",
+     "faixas": [
+      "Plano anual vira o terceiro ano sem revisão.",
+      "Ninguém negocia, **todo mundo paga.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/06/04/17/money-1885540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Serviço que **ninguém usa**",
+     "faixas": [
+      "Ferramenta paga para um time que a abandonou.",
+      "Pergunte: **quem usou no último mês?**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/07/08/54/money-2724241_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Gasto que **cresce mais que a venda**",
+     "faixas": [
+      "Se a despesa sobe 20% e o faturamento 5%,",
+      "**a margem está encolhendo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/30/07/56/clock-2696234_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Uma vez por trimestre, **faça assim:**",
+     "itens": [
+      "**1.** Liste todo gasto fixo do extrato dos últimos 90 dias.",
+      "**2.** Pergunte: se não existisse, eu contrataria hoje?",
+      "**3.** Cancele ou renegocie um item por semana."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/05/10/21/28/accounting-761599_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual gasto você **achou sem querer?**",
+     "texto": "**Comenta aqui** e salva este post para a próxima revisão.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/11/21/27/desk-3076954_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "vendas: pedir indicação ao cliente satisfeito",
+   "inspiracao": "banco de temas",
+   "legenda": "O cliente satisfeito quer ajudar, mas quase ninguém pede.\n\nIndicação chega com confiança pronta e custa quase nada. O segredo é pedir no momento certo e de um jeito fácil de responder.\n\nNão pergunte \"conhece alguém?\". Pergunte quem, nesta semana, tem o mesmo problema que você resolveu.\n\nQuando foi a última vez que você pediu uma indicação? Conta aqui 👇\n\n#ViverEmpreender #vendas #indicacao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre por que empreendedores não pedem indicação e 3 passos para pedir do jeito certo.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu melhor vendedor é **o cliente satisfeito.**",
+     "faixas": [
+      "Você já pediu para ele **vender por você?**",
+      "Quase ninguém pede."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/07/16/07/shopping-879498_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "POR QUE NÃO PEDE 1",
+     "titulo": "Medo de **parecer pedinte**",
+     "faixas": [
+      "Pedir indicação não é favor.",
+      "É dar ao cliente **a chance de ajudar um amigo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/02/06/19/37/cash-register-78741_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "POR QUE NÃO PEDE 2",
+     "titulo": "Pergunta **genérica demais**",
+     "faixas": [
+      "\"Conhece alguém?\" gera um \"vou pensar\".",
+      "Pergunta vaga **recebe resposta vaga.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/15/05/25/boutique-6796399_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "POR QUE NÃO PEDE 3",
+     "titulo": "Pede no **momento errado**",
+     "faixas": [
+      "Antes da entrega, o cliente ainda não viu o resultado.",
+      "Peça **quando ele elogiar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/30/18/38/shopping-mall-509536_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para pedir indicação, **faça assim:**",
+     "itens": [
+      "**1.** Espere o elogio ou o resultado aparecer.",
+      "**2.** Pergunte: quem você conhece com esse mesmo problema?",
+      "**3.** Ofereça mandar uma mensagem pronta para ele encaminhar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/14/10/56/people-1979261_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quando foi a **última vez que pediu?**",
+     "texto": "**Comenta aqui** e manda para quem vive de indicação.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849821_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "gestão: poucas prioridades por trimestre",
+   "inspiracao": "banco de temas",
+   "legenda": "Quem tem dez prioridades não tem nenhuma.\n\nO dono ocupado confunde movimento com avanço: começa muita coisa e termina pouca.\n\nEscolha até três prioridades por trimestre, escreva onde todos vejam e diga não ao resto, mesmo que seja uma boa ideia.\n\nQuais são as suas três prioridades? Escreve nos comentários 👇\n\n#ViverEmpreender #gestao #foco #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre o excesso de prioridades na pequena empresa e 3 passos para escolher o que importa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Dez prioridades **são nenhuma.**",
+     "faixas": [
+      "Sua empresa corre muito",
+      "**e chega a lugar nenhum?**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/40/strategy-1080527_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O PROBLEMA",
+     "titulo": "Tudo é **urgente**",
+     "faixas": [
+      "O dia vira apagar incêndio.",
+      "O que é **importante nunca entra na agenda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/12/08/21/25/innovation-561388_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A ARMADILHA",
+     "titulo": "Boa ideia **demais**",
+     "faixas": [
+      "Toda ideia boa custa tempo e dinheiro.",
+      "Dizer sim a tudo é **dizer não ao essencial.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/11/office-594132_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "A VIRADA",
+     "titulo": "Escolha **até três**",
+     "faixas": [
+      "Três metas cabem na cabeça do time.",
+      "Cinco já viram **lista de desejos.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/01/18/17/52/calendar-1990453_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Neste trimestre, **faça assim:**",
+     "itens": [
+      "**1.** Escolha no máximo 3 prioridades e escreva em uma frase.",
+      "**2.** Deixe à vista de todo o time.",
+      "**3.** Toda nova ideia entra na fila: só vira tarefa se trocar uma prioridade."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/28/17/58/calendar-3045826_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quais são **suas 3 prioridades?**",
+     "texto": "**Comenta aqui** e salva para revisar em março.",
+     "img": "https://cdn.pixabay.com/photo/2020/04/01/12/46/city-4991094_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "pessoas: primeiros 30 dias do funcionário novo",
+   "inspiracao": "banco de temas",
+   "legenda": "Muita gente pede demissão nos primeiros meses, e a causa costuma ser um começo mal planejado.\n\nChegou o funcionário novo, deram um computador e disseram \"se vira\". Aí a gente reclama que ele não rende.\n\nUm bom começo tem plano: o que aprender na semana 1, o que entregar no dia 30 e quem ajuda no meio do caminho.\n\nComo foi o seu primeiro dia em um emprego? Conta nos comentários 👇\n\n#ViverEmpreender #pessoas #lideranca #contratacao #pequenasempresas",
+   "alt": "Carrossel sobre os erros no início de um funcionário novo e 3 passos para um plano dos primeiros 30 dias.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu funcionário novo **começou sem plano?**",
+     "faixas": [
+      "Primeiro dia: computador e \"se vira\"",
+      "**Aí a culpa é dele.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/10/05/17/34/cv-3726428_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Ninguém **explica o básico**",
+     "faixas": [
+      "Onde fica tudo, quem faz o quê, como se decide.",
+      "O novato **tem vergonha de perguntar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/27/21/46/21-46-17-518_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Sem **meta clara** no início",
+     "faixas": [
+      "\"Vai pegando o jeito\" não é um plano.",
+      "Sem alvo, ele **não sabe se está indo bem.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/05/09/16/setting-2473880_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Falta de **feedback cedo**",
+     "faixas": [
+      "Esperar três meses para falar do que não vai bem",
+      "**custa caro para os dois.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/04/06/20/54/man-7116367_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Nos primeiros 30 dias, **faça assim:**",
+     "itens": [
+      "**1.** Semana 1: apresente o time e o jeito de trabalhar.",
+      "**2.** Defina uma entrega pequena para o dia 30.",
+      "**3.** Marque conversas curtas toda sexta para ajustar o rumo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/04/04/16/24/technology-7111763_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Como foi **seu primeiro dia?**",
+     "texto": "**Comenta aqui** e manda para quem está contratando.",
+     "img": "https://cdn.pixabay.com/photo/2016/03/26/13/09/workspace-1280538_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
