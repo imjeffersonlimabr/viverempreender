@@ -1,0 +1,248 @@
+{
+ "data": "2026-12-26",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "liderança: admitir erro na frente do time",
+   "inspiracao": "banco de temas",
+   "legenda": "Líder que nunca erra não existe. Existe líder que esconde o erro.\n\nE erro escondido vira boato, medo e aviso que ninguém te dá a tempo.\n\nAssumir rápido, mostrar o que está sendo corrigido e combinar o que muda ensina o time a fazer o mesmo.\n\nQuando foi a última vez que você assumiu um erro para o seu time? Comenta 👇\n\n#ViverEmpreender #lideranca #empreendedorismo #pequenasempresas #gestao",
+   "alt": "Carrossel sobre por que o líder deve admitir os próprios erros, com 4 sinais e 3 passos para fazer isso bem.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você admite quando **erra** na frente do time?",
+     "faixas": [
+      "Líder que nunca erra **não existe.**",
+      "Existe líder que **esconde o erro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/17/05/50/businesswoman-4133404_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Erro escondido **vira boato**",
+     "faixas": [
+      "O time percebe antes de você contar.",
+      "Esconder **custa mais que assumir.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2024/01/10/16/22/team-8499965_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Culpar alguém **para se proteger**",
+     "faixas": [
+      "O time aprende a esconder os próprios erros.",
+      "Medo cala **o aviso que salvaria você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/03/19/06/06/geralt-office-10181740_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "LIÇÃO 3",
+     "titulo": "Dizer **\"errei\"** gera respeito",
+     "faixas": [
+      "Assumir é rápido e desarma a tensão.",
+      "Quem admite **ensina o time a admitir.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/12/01/14/02/light-bulbs-1875384_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 4",
+     "titulo": "Erro assumido **vira aprendizado**",
+     "faixas": [
+      "Pergunte: o que muda para não repetir?",
+      "Erro sem lição **se repete.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/21/17/50/king-1846807_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Quando errar, **faça assim:**",
+     "itens": [
+      "**1.** Diga o erro em uma frase, sem rodeio.",
+      "**2.** Mostre o que já está sendo corrigido.",
+      "**3.** Combine com o time o que muda daqui pra frente."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/31/22/56/balls-407081_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Quando foi a **última vez?**",
+     "texto": "**Comenta** quando você assumiu um erro pro time e manda pra quem lidera aí.",
+     "img": "https://cdn.pixabay.com/photo/2017/09/21/19/06/woman-2773007_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "13:00",
+   "tema": "pessoas: comunicar mudanças com clareza",
+   "inspiracao": "banco de temas",
+   "legenda": "Mudança sem explicação vira boato. E boato desmotiva mais do que a própria mudança.\n\nAvisar com antecedência, explicar o porquê e abrir espaço para perguntas faz o time caminhar junto.\n\nComo você avisa mudanças na sua empresa? Conta nos comentários 👇\n\n#ViverEmpreender #pessoas #lideranca #gestao #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao comunicar mudanças para a equipe e 3 passos para fazer melhor.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu time soube da mudança **pelo corredor?**",
+     "faixas": [
+      "Mudança sem explicação vira **boato.**",
+      "E boato **desmotiva mais** que a mudança."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/19/05/47/05-47-35-539_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Avisar **em cima da hora**",
+     "faixas": [
+      "Quem sabe na véspera não consegue se preparar.",
+      "Surpresa gera **resistência.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/06/17/13/59/office-5309654_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Contar o quê, **nunca o porquê**",
+     "faixas": [
+      "Sem motivo, cada um inventa o seu.",
+      "O porquê **conquista a adesão.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/06/07/12/28/target-group-3460039_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Falar uma vez **e achar que bastou**",
+     "faixas": [
+      "As pessoas precisam ouvir mais de uma vez.",
+      "Repetir não é insistir, **é cuidar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/20/08/01/craftsmen-3094035_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Não abrir espaço **para perguntas**",
+     "faixas": [
+      "Dúvida engolida vira desconfiança.",
+      "Ouvir agora **evita problema depois.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/06/09/34/people-2590685_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Ao mudar algo, **faça assim:**",
+     "itens": [
+      "**1.** Explique o porquê antes do como.",
+      "**2.** Avise com antecedência e por escrito.",
+      "**3.** Abra um momento para dúvidas e ajustes."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/07/31/11/21/people-2557399_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Como você **avisa mudanças?**",
+     "texto": "**Comenta** como é na sua empresa e manda pra quem lidera pessoas aí.",
+     "img": "https://cdn.pixabay.com/photo/2015/05/31/13/45/working-791849_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "19:00",
+   "tema": "empreendedorismo: validar a ideia antes de investir",
+   "inspiracao": "banco de temas",
+   "legenda": "Gostar da ideia não é prova de que ela funciona. Cliente pagando é.\n\nAntes de investir tudo, converse com possíveis clientes, venda uma versão simples e amplie só o que for pedido de novo.\n\nQual ideia você vai testar primeiro? Comenta 👇\n\n#ViverEmpreender #empreendedorismo #negocios #startup #pequenasempresas",
+   "alt": "Carrossel com 4 erros de quem investe antes de validar a ideia e 3 passos para testar com clientes.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Validou antes de **investir tudo?**",
+     "faixas": [
+      "Meses de trabalho e dinheiro",
+      "em algo que **ninguém pediu.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/04/03/14/21/14-21-29-633_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Investir **antes de perguntar**",
+     "faixas": [
+      "Você ama a ideia. Isso não é prova.",
+      "Cliente pagando **é a prova.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/42/startup-849804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Esperar o **produto perfeito**",
+     "faixas": [
+      "Perfeição atrasa o aprendizado.",
+      "Lance simples e **aprenda com o uso.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/32/concept-1868728_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Ouvir só **elogio de amigo**",
+     "faixas": [
+      "Amigo quer te agradar, não te contrariar.",
+      "Procure quem **compraria de verdade.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/10/04/05/42/workshop-4524838_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Gastar **antes da primeira venda**",
+     "faixas": [
+      "Estrutura grande com zero cliente pesa.",
+      "Venda primeiro, **estruture depois.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/04/25/22/28/despaired-2261021_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de investir, **faça assim:**",
+     "itens": [
+      "**1.** Converse com 5 possíveis clientes.",
+      "**2.** Venda uma versão simples para os 3 primeiros.",
+      "**3.** Amplie só o que o cliente pedir de novo."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/11/12/23/00/artist-4622221_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual ideia você **vai testar?**",
+     "texto": "**Comenta** a ideia que quer validar e manda pra quem sonha em empreender.",
+     "img": "https://cdn.pixabay.com/photo/2021/02/02/02/34/cafe-5972490_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
