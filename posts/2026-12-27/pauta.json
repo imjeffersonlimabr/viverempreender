@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-27",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "atendimento: organizar o WhatsApp da empresa",
+   "inspiracao": "banco de temas",
+   "legenda": "Seu WhatsApp é a vitrine mais movimentada do negócio.\n\nE muita venda esfria ali: mensagem perdida no meio da conversa, cliente sem resposta, ninguém sabendo em que pé está cada negociação.\n\nNão precisa de sistema caro. Precisa de rotina e de um jeito simples de acompanhar.\n\nQual desses erros acontece aí? Comenta o número 👇\n\n#ViverEmpreender #whatsapp #vendas #atendimento #pequenasempresas",
+   "alt": "Carrossel com 4 erros no uso do WhatsApp nas vendas e 3 passos para organizar o atendimento.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu WhatsApp **vende ou só acumula conversa?**",
+     "faixas": [
+      "Cliente pergunta, você responde e some.",
+      "**Quem organiza, fecha mais.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/05/10/27/iphone-410311_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Misturar **pessoal e empresa**",
+     "faixas": [
+      "Conversa de família no meio de orçamento.",
+      "O cliente some **na bagunça.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/04/27/03/51/technology-3353701_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Sem **lista de quem espera**",
+     "faixas": [
+      "Cada negociação está na sua memória.",
+      "Memória falha, **venda esfria.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/05/24/20/00/mockup-5215946_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Responder tudo **do zero**",
+     "faixas": [
+      "Mesma pergunta 20 vezes por semana.",
+      "**Mensagem pronta** poupa horas."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Deixar o **áudio longo** vencer",
+     "faixas": [
+      "Cliente ocupado não ouve 3 minutos.",
+      "**Texto curto** é respondido mais rápido."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/25/10/47/marketing-strategies-3105875_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para organizar hoje, **faça assim:**",
+     "itens": [
+      "**1.** Separe o número ou a conta da empresa.",
+      "**2.** Use etiquetas: novo, negociando, fechado.",
+      "**3.** Salve 5 respostas prontas para as dúvidas comuns."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/06/02/17/33/woman-4246954_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual **erro é o seu?**",
+     "texto": "**Comenta o número** e salva pra arrumar o WhatsApp ainda hoje.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/11/11/15/workplace-2303851_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "finanças: negociar prazo e preço com fornecedores",
+   "inspiracao": "banco de temas",
+   "legenda": "A maioria dos donos negocia com o cliente e aceita o fornecedor sem discutir.\n\nSó que o que você economiza na compra vai direto para o lucro. E prazo maior para pagar é caixa que fica com você.\n\nNegociar não é brigar. É preparar a conversa e pedir.\n\nQuando foi a última vez que você renegociou com um fornecedor? Conta aqui 👇\n\n#ViverEmpreender #financas #fornecedores #negociacao #empreendedorismo",
+   "alt": "Carrossel com 4 erros ao lidar com fornecedores e 3 passos para negociar melhor preço e prazo.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Quando você renegociou **com o fornecedor?**",
+     "faixas": [
+      "Aceitar o preço é a negociação mais cara.",
+      "**O que você poupa vira lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/11/22/15/51/15-51-04-674_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Nunca **pedir desconto**",
+     "faixas": [
+      "Muito fornecedor tem margem para ceder.",
+      "Quem **não pergunta,** não ganha."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/11/02/06/37/beautiful-2910260_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Cotar **com um só**",
+     "faixas": [
+      "Sem comparação, você não sabe o preço justo.",
+      "Peça **três cotações** de vez em quando."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/15/17/40/executive-532448_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Olhar só **o preço**",
+     "faixas": [
+      "Prazo, frete e qualidade também custam.",
+      "Barato que atrasa **sai caro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/11/chairs-2181960_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Negociar **sem volume**",
+     "faixas": [
+      "Compra picada não dá poder de barganha.",
+      "Junte pedidos e **tenha argumento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes da próxima compra, **faça assim:**",
+     "itens": [
+      "**1.** Liste seus 5 maiores fornecedores.",
+      "**2.** Peça cotação a mais dois concorrentes.",
+      "**3.** Negocie prazo de pagamento, não só o preço."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/09/16/17/42/business-woman-2756210_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Com quem você **vai negociar?**",
+     "texto": "**Comenta o fornecedor** que merece uma conversa e salva pra lembrar.",
+     "img": "https://cdn.pixabay.com/photo/2015/07/17/22/43/student-849825_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "pessoas: perguntar à equipe o que atrapalha o trabalho",
+   "inspiracao": "banco de temas",
+   "legenda": "Quem faz o trabalho todo dia sabe onde o processo emperra.\n\nO dono, muitas vezes, só descobre quando o problema já virou prejuízo. Uma conversa simples com o time mostra gargalos que você não enxerga.\n\nO difícil é perguntar e ouvir de verdade.\n\nO que você faria se descobrisse hoje o que mais atrapalha seu time? Comenta 👇\n\n#ViverEmpreender #lideranca #equipe #gestao #pequenasempresas",
+   "alt": "Carrossel sobre como perguntar à equipe o que atrapalha o trabalho e agir sobre as respostas.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você sabe o que **atrapalha o seu time?**",
+     "faixas": [
+      "Quem faz sabe onde emperra.",
+      "**Só falta alguém perguntar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/05/11/05/business-people-1572059_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "O dono **vê de longe**",
+     "faixas": [
+      "Você enxerga o resultado, não a rotina.",
+      "O atrito diário **fica escondido.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/07/27/10/58/expert-5442081_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A PERGUNTA",
+     "titulo": "Pergunte **uma coisa só**",
+     "faixas": [
+      "\"O que mais te atrapalha aqui?\"",
+      "Pergunta simples gera **resposta honesta.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/02/03/17/38/coffee-break-1177540_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CUIDADO",
+     "titulo": "Ouça **sem se defender**",
+     "faixas": [
+      "Se você rebate, ninguém fala de novo.",
+      "Anote, agradeça e **depois decida.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/12/10/45/man-597178_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Resolva **uma, já**",
+     "faixas": [
+      "Corrigir uma coisa pequena prova que valeu.",
+      "Aí o time **passa a falar mais.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/10/14/08/35/woman-7520773_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Nesta semana, **faça assim:**",
+     "itens": [
+      "**1.** Pergunte a cada pessoa o que mais atrapalha.",
+      "**2.** Escolha o problema mais citado.",
+      "**3.** Resolva e avise o time do que mudou."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/15/01/17/stickies-2852375_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "O que **seu time diria?**",
+     "texto": "**Comenta aqui** o que você acha que mais atrapalha e marque seu sócio.",
+     "img": "https://cdn.pixabay.com/photo/2018/01/17/07/06/laptop-3087585_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "gestão: automatizar tarefas repetitivas",
+   "inspiracao": "banco de temas",
+   "legenda": "Se você faz a mesma tarefa toda semana do mesmo jeito, ela provavelmente pode ser automática.\n\nCobrança, agendamento, resposta de dúvida, relatório: cada hora economizada é hora para vender, atender e pensar.\n\nNão é tecnologia complicada. É começar pela tarefa mais chata.\n\nQual tarefa você repete e queria nunca mais fazer? Comenta 👇\n\n#ViverEmpreender #produtividade #gestao #automacao #empreendedorismo",
+   "alt": "Carrossel sobre como identificar e automatizar tarefas repetitivas na pequena empresa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Quantas horas você gasta **no repetitivo?**",
+     "faixas": [
+      "Tarefa igual toda semana tem jeito.",
+      "**Automatize e ganhe tempo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/12/03/11/00/stress-3853148_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Você faz **sempre igual**",
+     "faixas": [
+      "Mesmos passos, mesma ordem, toda vez.",
+      "Isso é **candidato a automação.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/26/07/45/stress-4156956_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Só **você sabe fazer**",
+     "faixas": [
+      "Ficou na sua cabeça e no seu dia.",
+      "Documentar já é **meio caminho.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/02/21/17/00/freelance-6037031_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Dá **erro de distração**",
+     "faixas": [
+      "Esquecer cobrança ou resposta custa caro.",
+      "Máquina **não esquece.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/29/10/24/10-24-18-172_1280.png"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 4",
+     "titulo": "Rouba **hora de vender**",
+     "faixas": [
+      "Tempo no operacional é tempo fora do cliente.",
+      "Liberar agenda **é lucro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/12/01/14/36/men-5794501_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Para começar, **faça assim:**",
+     "itens": [
+      "**1.** Anote por uma semana o que se repete.",
+      "**2.** Escolha a tarefa que mais pesa.",
+      "**3.** Teste uma ferramenta simples para ela."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/09/14/14/31/feedback-3677258_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual tarefa **você largaria?**",
+     "texto": "**Comenta aqui** e salva pra montar seu plano de automação.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/17/buildings-1850129_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
