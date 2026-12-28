@@ -1,0 +1,333 @@
+{
+ "data": "2026-12-28",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "vendas: dizer o preço com segurança",
+   "inspiracao": "banco de temas",
+   "legenda": "Muita gente perde a venda no segundo em que diz o preço.\n\nNão é o número que assusta. É o pedido de desculpa que vem junto: a voz que cai, o \"mas dá pra negociar\" antes de qualquer pergunta.\n\nQuem conhece o valor que entrega fala o preço olhando nos olhos e fica em silêncio. O cliente percebe a diferença.\n\nQual desses erros você comete ao falar de preço? Comenta o número 👇\n\n#ViverEmpreender #vendas #precificacao #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao falar o preço para o cliente e 3 passos para passar mais segurança na venda.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Você pede **desculpa pelo preço?**",
+     "faixas": [
+      "Quem hesita ao falar o valor",
+      "**ensina o cliente a duvidar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/04/19/13/39/store-1338629_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Justificar **antes de ser questionado**",
+     "faixas": [
+      "\"Sei que está caro, mas...\" vira o primeiro argumento.",
+      "Você **planta a dúvida** sozinho."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/19/09/business-1850085_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Dar o preço **sem contar o valor**",
+     "faixas": [
+      "Número solto vira comparação com o mais barato.",
+      "Antes do preço, mostre **o que o cliente ganha.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/08/03/23/36/marketing-3582974_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Falar rápido **e já oferecer desconto**",
+     "faixas": [
+      "Pressa na voz soa como medo da resposta.",
+      "Fale **devagar** e espere."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/01/15/15/43/writing-3934298_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Preencher **o silêncio**",
+     "faixas": [
+      "O cliente está pensando, e você se atropela.",
+      "Depois do preço, **quem fala primeiro cede.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/08/25/11/49/stairs-906720_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Na hora do preço, **faça assim:**",
+     "itens": [
+      "**1.** Diga o valor em uma frase, sem pedir desculpa.",
+      "**2.** Logo depois, cite o resultado que ele recebe.",
+      "**3.** Fique em silêncio e deixe o cliente responder."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/03/28/12/07/bricks-2181920_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "tema": "dark",
+     "titulo": "Qual erro **é o seu?**",
+     "texto": "**Comenta o número** e salva este post para a próxima negociação.",
+     "img": "https://cdn.pixabay.com/photo/2015/01/09/11/09/meeting-594091_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "finanças: provisionar gastos anuais",
+   "inspiracao": "banco de temas",
+   "legenda": "Janeiro chega e a empresa descobre que existe IPTU, licença, seguro, contador e 13º.\n\nNão é gasto surpresa. É gasto que você sabia e não separou.\n\nGuardar um pouco por mês dói bem menos do que pagar tudo de uma vez com o caixa apertado.\n\nQual gasto anual mais pesa no seu negócio? Conta nos comentários 👇\n\n#ViverEmpreender #financas #fluxodecaixa #gestaofinanceira #empreendedorismo",
+   "alt": "Carrossel sobre como provisionar gastos anuais da empresa mês a mês para não faltar caixa.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Gasto anual **não é surpresa.**",
+     "faixas": [
+      "Você sabia que ia chegar",
+      "**e não separou o dinheiro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/01/18/00/money-256312_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O PROBLEMA",
+     "titulo": "Pagar tudo **de uma vez**",
+     "faixas": [
+      "Licença, seguro e imposto caem no mesmo mês.",
+      "O caixa que dava no dia a dia **não dá.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/03/11/03/chart-6765401_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 1",
+     "titulo": "Liste **o que vence no ano**",
+     "faixas": [
+      "Abra o extrato dos últimos 12 meses.",
+      "Anote **tudo que não é mensal.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/31/08/50/coins-1015125_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PASSO 2",
+     "titulo": "Divida **por 12**",
+     "faixas": [
+      "Gasto de R$ 6.000 no ano vira R$ 500 por mês.",
+      "Esse valor entra **como custo fixo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/11/15/09/27/calculator-1044173_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 3",
+     "titulo": "Guarde **em conta separada**",
+     "faixas": [
+      "Misturado com o caixa, o dinheiro some.",
+      "Separado, **ele espera o vencimento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/03/05/20/00/accountant-1238598_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Liste os gastos anuais dos últimos 12 meses.",
+      "**2.** Divida cada um por 12 e some o total.",
+      "**3.** Programe a transferência mensal para outra conta."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/08/15/17/38/piggy-bank-1595992_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "tema": "dark",
+     "titulo": "Qual gasto **mais pesa?**",
+     "texto": "**Conta nos comentários** e manda pra quem cuida do seu financeiro.",
+     "img": "https://cdn.pixabay.com/photo/2017/08/01/23/51/apple-2568755_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "pessoas: o funcionário mediano",
+   "inspiracao": "banco de temas",
+   "legenda": "O funcionário ruim você resolve. O ótimo você promove.\n\nO mediano é o que fica anos sem que ninguém converse com ele, porque nunca dá problema. E um time com muita gente \"mais ou menos\" vira uma empresa \"mais ou menos\".\n\nMediano quase sempre é falta de clareza, não de capacidade.\n\nQuem no seu time está nessa zona? Pense sem citar nome e comenta o que você vai fazer 👇\n\n#ViverEmpreender #pessoas #lideranca #gestaodepessoas #pequenasempresas",
+   "alt": "Carrossel sobre como lidar com o funcionário mediano: dar clareza, cobrar e decidir.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "E o funcionário **mais ou menos?**",
+     "faixas": [
+      "Ele não dá problema",
+      "**e por isso ninguém olha para ele.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/12/10/45/man-597178_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "O mediano **passa batido**",
+     "faixas": [
+      "Entrega o básico, no prazo mínimo.",
+      "Sem queixa, **sem conversa, sem evolução.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/02/26/15/21/team-7035901_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 1",
+     "titulo": "Ele **não sabe o que é ótimo**",
+     "faixas": [
+      "Ninguém mostrou como é um bom resultado.",
+      "Sem referência, **ele entrega o mínimo.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2022/10/14/08/35/woman-7520773_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 2",
+     "titulo": "Você **nunca cobrou mais**",
+     "faixas": [
+      "Quem não é desafiado não se estica.",
+      "Meta clara muda **o ritmo do time.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/12/21/12/08/consulting-3031678_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "A VIRADA",
+     "titulo": "Converse **com franqueza**",
+     "faixas": [
+      "Diga o que espera e o que falta hoje.",
+      "Combine **um prazo para a mudança.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2023/04/27/11/22/business-deal-7954355_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Com cada pessoa, **faça assim:**",
+     "itens": [
+      "**1.** Defina como é um ótimo resultado no cargo dela.",
+      "**2.** Marque 30 minutos e mostre a distância.",
+      "**3.** Reveja em 60 dias e decida com base no que mudou."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/08/11/09/59/09-59-08-166_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "tema": "dark",
+     "titulo": "Você **já conversou?**",
+     "texto": "**Comenta o que vai fazer** esta semana e salva para a próxima conversa.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/08/office-620817_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: parceria com negócios vizinhos",
+   "inspiracao": "banco de temas",
+   "legenda": "Anunciar custa caro quando você começa do zero.\n\nMas o cliente que você quer já compra de alguém perto de você: a academia, o salão, o contador, a loja ao lado. Eles não são concorrentes, são parceiros em potencial.\n\nIndicação cruzada traz cliente com confiança já emprestada.\n\nCom qual negócio perto de você valeria fazer uma parceria? Comenta 👇\n\n#ViverEmpreender #marketing #parcerias #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel sobre como fazer parcerias com negócios que atendem o mesmo cliente para trazer indicações.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu próximo cliente **já é de outro.**",
+     "faixas": [
+      "Ele compra de um negócio perto de você",
+      "**e não é seu concorrente.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/03/22/22/15/social-media-292988_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "O CONTEXTO",
+     "titulo": "Anúncio **começa do zero**",
+     "faixas": [
+      "Cada cliente novo paga a desconfiança.",
+      "Indicação **chega com confiança.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/01/25/10/47/marketing-strategies-3105875_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 1",
+     "titulo": "Ache quem **atende o mesmo cliente**",
+     "faixas": [
+      "Pense em quem vende antes ou depois de você.",
+      "Quem **não vende a mesma coisa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/09/02/03/26/iphone-5537230_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PASSO 2",
+     "titulo": "Ofereça **antes de pedir**",
+     "faixas": [
+      "Indique o parceiro para um cliente seu.",
+      "Quem recebe primeiro **quer retribuir.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/10/09/08/32/digital-marketing-1725340_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 3",
+     "titulo": "Combine **regras simples**",
+     "faixas": [
+      "Cupom, brinde ou desconto mútuo.",
+      "Algo fácil de **explicar em uma frase.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/09/27/electronics-1868708_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Esta semana, **faça assim:**",
+     "itens": [
+      "**1.** Liste 3 negócios que atendem o seu cliente.",
+      "**2.** Mande uma mensagem curta propondo a troca.",
+      "**3.** Teste por 30 dias e meça quantos vieram."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/03/26/04/30/influencer-4081842_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "tema": "dark",
+     "titulo": "Com quem **você faria?**",
+     "texto": "**Comenta o tipo de negócio** e manda pra um possível parceiro.",
+     "img": "https://cdn.pixabay.com/photo/2015/02/02/11/09/office-620822_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
