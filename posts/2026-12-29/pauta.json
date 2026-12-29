@@ -1,0 +1,329 @@
+{
+ "data": "2026-12-29",
+ "carrosseis": [
+  {
+   "id": "01",
+   "horario": "09:00",
+   "tema": "vendas: orçamento enviado sem conversa",
+   "inspiracao": "banco de temas",
+   "legenda": "Orçamento solto no WhatsApp quase nunca vende.\n\nO cliente compara só o número, esquece o que está incluso e some. Quem conduz a conversa, fecha mais.\n\nLigue antes, detalhe o que ele recebe, coloque prazo e marque o retorno.\n\nQuantos orçamentos seus ficaram sem resposta? Comenta e salva para o próximo envio 👇\n\n#ViverEmpreender #vendas #orcamento #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 4 erros ao enviar orçamentos e 3 passos para fechar mais vendas.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Mandou o orçamento e o cliente **sumiu?**",
+     "faixas": [
+      "Orçamento solto no WhatsApp **não vende.**",
+      "Vende quem **conduz** a conversa."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/05/05/18/58/girl-4181395_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Mandar preço **sem conversar**",
+     "faixas": [
+      "Valor sem contexto vira só um número.",
+      "O cliente compara **só pelo preço.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/07/04/19/51/cash-3516803_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Não explicar **o que está incluso**",
+     "faixas": [
+      "O seu trabalho invisível não aparece.",
+      "Mostre **o que ele recebe,** não só o que paga."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2026/07/18/15/37/15-37-54-811_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Deixar a proposta **sem prazo**",
+     "faixas": [
+      "Sem data, não existe urgência.",
+      "Combine **até quando** o valor vale."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/22/21/57/apparel-1850804_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 4",
+     "titulo": "Esperar o cliente **voltar sozinho**",
+     "faixas": [
+      "Silêncio quase nunca é um \"não\".",
+      "Costuma ser **correria e esquecimento.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/01/08/18/11/laptops-593296_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Ao enviar **um orçamento:**",
+     "itens": [
+      "**1.** Converse antes e confirme a necessidade.",
+      "**2.** Envie com prazo e o que está incluso.",
+      "**3.** Marque o retorno: **\"te chamo quinta, 10h?\"**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2016/11/19/15/40/clothes-1839935_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "**Qual orçamento** vai retomar?",
+     "texto": "**Comenta aqui** e salva para revisar antes do próximo envio.",
+     "img": "https://cdn.pixabay.com/photo/2017/05/12/08/29/coffee-2306471_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "horario": "12:00",
+   "tema": "finanças: faturamento sobe, lucro não",
+   "inspiracao": "banco de temas",
+   "legenda": "Vender mais não é o mesmo que ganhar mais.\n\nQuando o desconto vira regra e os custos crescem no mesmo ritmo, a receita sobe e a sobra desce.\n\nMeça a margem de cada venda, não só o faturamento.\n\nSua margem subiu ou caiu este ano? Comenta como você acompanha o lucro 👇\n\n#ViverEmpreender #financas #lucro #gestao #pequenasempresas",
+   "alt": "Carrossel com 3 sinais de que o faturamento cresce mas o lucro não e 3 passos para corrigir.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Faturou mais e **sobrou menos?**",
+     "faixas": [
+      "Crescer a receita **não é crescer o lucro.**",
+      "Custo e desconto também **crescem junto.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/02/09/27/income-tax-4097292_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 1",
+     "titulo": "Vende mais, **mas sobra menos**",
+     "faixas": [
+      "A receita sobe, o saldo não acompanha.",
+      "Algo no caminho **está comendo a margem.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/07/06/13/55/calculator-385506_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "SINAL 2",
+     "titulo": "Desconto virou **regra da casa**",
+     "faixas": [
+      "Cada desconto sai direto do seu lucro.",
+      "Ele exige **muito mais vendas** para se pagar."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2013/09/01/17/07/calculator-178127_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "SINAL 3",
+     "titulo": "Custo cresce **no mesmo ritmo**",
+     "faixas": [
+      "Mais clientes, mais gente, mais ferramentas.",
+      "Ninguém revisou **o que ficou caro.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/11/05/12/07/dollars-6771227_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 4",
+     "titulo": "Meça o lucro, **não só a receita**",
+     "faixas": [
+      "Faturamento mostra movimento.",
+      "Margem mostra **quanto sobra de cada venda.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2018/03/27/12/16/analytics-3265840_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Antes de buscar **mais vendas:**",
+     "itens": [
+      "**1.** Calcule a margem de cada produto ou serviço.",
+      "**2.** Revise os descontos dados no último mês.",
+      "**3.** Corte um custo que **não gera cliente.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/10/23/10/10/dollars-499481_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Sua **margem** subiu ou caiu?",
+     "texto": "**Comenta** como você acompanha o lucro e salva este post.",
+     "img": "https://cdn.pixabay.com/photo/2016/11/29/08/41/apple-1868496_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "horario": "16:00",
+   "tema": "liderança: devolver a decisão ao time",
+   "inspiracao": "banco de temas",
+   "legenda": "Se você sempre dá a resposta, o time para de pensar.\n\nResolver rápido parece ajuda, mas cria dependência. O líder que cresce o time pergunta: \"o que você faria?\"\n\nDevolva a decisão, com limites claros, e deixe a pessoa executar.\n\nQue decisão você já pode devolver ao seu time? Comenta aí 👇\n\n#ViverEmpreender #lideranca #gestaodepessoas #empreendedorismo #pequenasempresas",
+   "alt": "Carrossel com 3 erros de quem resolve tudo pelo time e 3 passos para devolver a decisão.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu time traz problema e **espera resposta?**",
+     "faixas": [
+      "Se você sempre responde, **ninguém aprende.**",
+      "Pergunte antes: **o que você faria?**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/12/17/17/09/woman-4702060_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 1",
+     "titulo": "Dar a resposta **na hora**",
+     "faixas": [
+      "É rápido, mas **vira vício.**",
+      "O time passa a **depender de você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/19/18/46/company-5064997_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "ERRO 2",
+     "titulo": "Resolver **no lugar da pessoa**",
+     "faixas": [
+      "Assumir o problema tira a responsabilidade.",
+      "Quem não decide, **não cresce.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/08/02/00/49/people-2569234_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "ERRO 3",
+     "titulo": "Punir a **decisão errada**",
+     "faixas": [
+      "Quem leva bronca para de se arriscar.",
+      "Erro com aprendizado **vale mais que silêncio.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2017/10/27/16/31/team-2894828_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "LIÇÃO 4",
+     "titulo": "Devolva a decisão **com limites**",
+     "faixas": [
+      "Diga até onde a pessoa pode ir sozinha.",
+      "Dentro do limite, **ela decide e avisa.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/02/08/15/06/hierarchy-261985_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Quando pedirem **ajuda:**",
+     "itens": [
+      "**1.** Pergunte: **\"o que você faria?\"**",
+      "**2.** Peça uma sugestão, não só o problema.",
+      "**3.** Aprove ou ajuste e **deixe executar.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/11/17/03/15/business-idea-534228_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Você **resolve** ou ensina?",
+     "texto": "**Comenta** uma decisão que você já pode devolver ao time.",
+     "img": "https://cdn.pixabay.com/photo/2015/12/07/10/58/architect-1080592_1280.jpg"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "horario": "19:00",
+   "tema": "marketing: transformar dúvidas dos clientes em conteúdo",
+   "inspiracao": "banco de temas",
+   "legenda": "Cada dúvida repetida do seu cliente é uma ideia de post pronta.\n\nResponda uma vez, bem explicado, e ajude centenas de pessoas. Quem entende, confia. Quem confia, compra.\n\nComece anotando as perguntas que mais chegam no atendimento.\n\nQual dúvida mais se repete no seu negócio? Comenta aqui 👇\n\n#ViverEmpreender #marketing #conteudo #marketingdigital #pequenasempresas",
+   "alt": "Carrossel com 4 passos para transformar as dúvidas dos clientes em conteúdo que vende.",
+   "slides": [
+    {
+     "t": "capa",
+     "tema": "dark",
+     "titulo": "Seu cliente pergunta sempre **a mesma coisa?**",
+     "faixas": [
+      "Cada dúvida repetida **é uma ideia de post.**",
+      "Responda uma vez, **ajude centenas.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/05/24/20/00/mockup-5215946_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PASSO 1",
+     "titulo": "Liste as **perguntas mais comuns**",
+     "faixas": [
+      "Olhe o WhatsApp e os comentários.",
+      "Anote **as dez que mais aparecem.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2019/04/07/23/11/search-engine-optimization-4111000_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 2",
+     "titulo": "Responda **uma por post**",
+     "faixas": [
+      "Uma dúvida, uma resposta, sem enrolar.",
+      "Quem entende **confia mais.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2020/04/17/14/43/camera-5055461_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "light",
+     "rotulo": "PASSO 3",
+     "titulo": "Quebre **as objeções**",
+     "faixas": [
+      "Preço, prazo, garantia: responda de frente.",
+      "Objeção respondida **é venda destravada.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2021/02/21/17/00/freelance-6037031_1280.jpg"
+    },
+    {
+     "t": "topico",
+     "tema": "dark",
+     "rotulo": "PASSO 4",
+     "titulo": "Reaproveite **em todo canal**",
+     "faixas": [
+      "Vira carrossel, resposta fixa e roteiro.",
+      "Conteúdo útil **trabalha por você.**"
+     ],
+     "img": "https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_1280.jpg"
+    },
+    {
+     "t": "lista",
+     "tema": "light",
+     "titulo": "Comece **esta semana:**",
+     "itens": [
+      "**1.** Anote toda dúvida que chegar de clientes.",
+      "**2.** Escolha a mais repetida e faça um post.",
+      "**3.** Salve a resposta para usar no atendimento."
+     ],
+     "img": "https://cdn.pixabay.com/photo/2014/08/05/10/27/iphone-410311_1280.jpg"
+    },
+    {
+     "t": "cta",
+     "titulo": "Qual dúvida **mais se repete?**",
+     "texto": "**Comenta** aqui e manda pra quem cuida do seu conteúdo.",
+     "img": "https://cdn.pixabay.com/photo/2020/08/25/18/28/workplace-5517744_1280.jpg"
+    }
+   ]
+  }
+ ]
+}
